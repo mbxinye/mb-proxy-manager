@@ -1,0 +1,7142 @@
+---
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: warning
+proxies:
+- name: 🇺🇸 US 01 [703]
+  type: vless
+  server: pol.appict.vip
+  port: '3443'
+  udp: true
+  uuid: 6b9e1acd-643a-446a-be0b-a59f85d8e9dc
+  flow: xtls-rprx-vision
+  servername: pol.appict.vip
+  tls: true
+  reality-opts:
+    public-key: 8vrfebXwswqYHW9h2ow520lF9zPiiIwItTYukK8UzmI
+    short-id: 79967aaf8d65ffbf
+  client-fingerprint: firefox
+  skip-cert-verify: false
+- name: 🇺🇸 US 02 [1010]
+  type: vless
+  server: 48.102.216.95
+  port: '8444'
+  udp: true
+  uuid: 2fb565a6-5f13-4342-a4b9-8fbeb72cdb0c
+  flow: xtls-rprx-vision
+  servername: www.samsung.com
+  tls: true
+  reality-opts:
+    public-key: ZKd5bjQ8ACciPQo_0ol7WEkUYUjGXaK9fMciQkFurF4
+    short-id: b4c823
+  client-fingerprint: edge
+  skip-cert-verify: false
+- name: 🇰🇷 KR 01 [660]
+  type: hysteria2
+  server: kd1.kr.fastline0927.com
+  port: '443'
+  udp: true
+  password: LYJ3SvPxkqdHy1HvgeJcPfFU
+  sni: kd1.kr.fastline0927.com
+  skip-cert-verify: true
+- name: 🇰🇷 KR 02 [707]
+  type: vless
+  server: kd1.kr.fastline0927.com
+  port: '443'
+  udp: true
+  uuid: 3904fbb9-6981-4269-9ee3-a05ca187f964
+  flow: xtls-rprx-vision
+  servername: erp.earsheen.com
+  tls: true
+  reality-opts:
+    public-key: Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U
+    short-id: 0a8811f9c2090394
+  client-fingerprint: chrome
+  skip-cert-verify: false
+- name: 🇯🇵 JP 01 [541]
+  type: hysteria2
+  server: cn2.jp.fastline0927.com
+  port: '443'
+  udp: true
+  password: h_JYIv3UPQtWnndOyzshsUNJ
+  sni: cn2.jp.fastline0927.com
+- name: 🇯🇵 JP 02 [524]
+  type: vless
+  server: se1.jp.fastline0927.com
+  port: '443'
+  udp: true
+  uuid: 7858b795-6585-4b85-974b-2130209d16a8
+  flow: xtls-rprx-vision
+  servername: www.hhgaa.cc
+  tls: true
+  reality-opts:
+    public-key: owQR7S8Ey1NwRJhwYD8qXnbtPPL305CaQTsPsvuaHiE
+    short-id: c5967a84c78d02d3
+  client-fingerprint: chrome
+  skip-cert-verify: false
+- name: 🇸🇬 SG 01 [713]
+  type: hysteria2
+  server: 156.59.254.122
+  port: '443'
+  udp: true
+  password: UTMHi2CdZDhmWKEeBcdL9r3q
+  sni: sg.zen.fastline0927.com
+  skip-cert-verify: true
+- name: 🇸🇬 SG 02 [1034]
+  type: vless
+  server: 43.170.8.95
+  port: '443'
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  servername: jp3.yohototo.top
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🇹🇼 TW 01 [598]
+  type: hysteria2
+  server: sky1.tw.fastline0927.com
+  port: '443'
+  udp: true
+  password: YlijfGmWucFyK7CWFSvhzNw9
+  sni: sky1.tw.fastline0927.com
+- name: 🇩🇪 DE 01 [615]
+  type: hysteria2
+  server: 49.12.106.247
+  port: '8443'
+  udp: true
+  password: psTOQC1Rs6ZB2B69qPpZjopKqI_uiy6BA9VLJYHx3bY
+  sni: 49.12.106.247
+  obfs: salamander
+  obfs-password: bGsXvXtL2Zg6qOCqIm1G9-sqr9qOcpsxZdnohYMUJdI
+- name: 🇦🇪 AE 01 [673]
+  type: hysteria2
+  server: 128.254.186.113
+  port: '13337'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  sni: mother-earth.fyi
+- name: 🇩🇪 DE 02 [779]
+  type: hysteria2
+  server: api.live-weather.cloud
+  port: '42672'
+  udp: true
+  password: mGNjLC25Ma
+  sni: api.live-weather.cloud
+  obfs: salamander
+  obfs-password: 01f5c8f2d10e8cc359a207b56f88295abc59ee0250257b73b4491e6bafaa570c
+- name: 🇬🇧 GB 01 [597]
+  type: vless
+  server: 195.72.166.251
+  port: '443'
+  udp: true
+  uuid: 64c05afc-ce81-4ba0-b697-afa04da1427e
+  flow: xtls-rprx-vision
+  servername: www.lloydsbankinggroup.com
+  tls: true
+  reality-opts:
+    public-key: RKDT6fVgcZS8Qfzhv5rbeHRIflA3UTKD_HNLJyOoUwk
+    short-id: 25349b36802f
+  client-fingerprint: firefox
+  skip-cert-verify: false
+- name: 🇦🇪 AE 02 [625]
+  type: vless
+  server: 217.60.57.76
+  port: '8443'
+  udp: true
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  flow: xtls-rprx-vision
+  servername: glyphs.larchstatic.com
+  tls: true
+  reality-opts:
+    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+    short-id: c41e35299956dfb4
+  client-fingerprint: chrome
+  skip-cert-verify: false
+- name: 🇷🇺 RU 01 [629]
+  type: vless
+  server: edge.bookmai.com
+  port: '443'
+  udp: true
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  flow: xtls-rprx-vision
+  servername: mother-earth.fyi
+  tls: true
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  client-fingerprint: chrome
+  skip-cert-verify: false
+- name: 🇦🇪 AE 03 [640]
+  type: vless
+  server: 31.57.211.76
+  port: '8443'
+  udp: true
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  flow: xtls-rprx-vision
+  servername: thumbs.larchstatic.com
+  tls: true
+  reality-opts:
+    public-key: fEhncEschVKaOwFN1EEOabwKqc-zaq_3MdHoxYNJim8
+    short-id: 441f606393768ae4
+  client-fingerprint: firefox
+  skip-cert-verify: false
+- name: 🇸🇪 SE 01 [727]
+  type: vless
+  server: 94.185.83.38
+  port: '443'
+  udp: true
+  uuid: e7fcb8cf-318b-0002-bf77-890dda2ca769
+  flow: xtls-rprx-vision
+  servername: key-master-saver.com
+  tls: true
+  reality-opts:
+    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+    short-id: 1c3e8241a8743df9
+  client-fingerprint: chrome
+  skip-cert-verify: false
+- name: 🇸🇪 SE 02 [752]
+  type: vless
+  server: 196.196.148.227
+  port: '443'
+  udp: true
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  servername: 6d0d3ct.se5.h1clayd.shop
+  tls: true
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+  client-fingerprint: firefox
+  skip-cert-verify: false
+- name: 🇳🇱 NL 01 [762]
+  type: vless
+  server: 8d3887t.nl25.h1clayd.shop
+  port: '443'
+  udp: true
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  servername: 8d3887t.nl25.h1clayd.shop
+  tls: true
+  reality-opts:
+    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+    short-id: 3c32e1d148f1b29c
+  client-fingerprint: firefox
+  skip-cert-verify: false
+- name: 🇬🇧 GB 02 [889]
+  type: vless
+  server: 194.147.88.91
+  port: '20116'
+  udp: true
+  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+  flow: xtls-rprx-vision
+  servername: betmenvpn.store
+  tls: true
+  reality-opts:
+    public-key: vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA
+    short-id: c8ac2d3510a3907b
+  client-fingerprint: ios
+  skip-cert-verify: false
+- name: IE 01 [900]
+  type: vless
+  server: 83.141.70.167
+  port: '443'
+  udp: true
+  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
+  flow: xtls-rprx-vision
+  servername: ch.primarymaster.online
+  tls: true
+  reality-opts:
+    public-key: rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY
+    short-id: 8b8dd8a1c0c468d3
+  client-fingerprint: firefox
+  skip-cert-verify: false
+- name: 🇹🇷 TR 01 [991]
+  type: vless
+  server: c2a3fcg.de27.hopnode.icu
+  port: '443'
+  udp: true
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  servername: c2a3fcg.de27.hopnode.icu
+  tls: true
+  reality-opts:
+    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
+    short-id: 54a479e84023e8c0
+  client-fingerprint: firefox
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 7b9452553f64
+- name: 🇩🇪 DE 03 [1151]
+  type: vless
+  server: 71b840t.de7.h1clayd.click
+  port: '443'
+  udp: true
+  uuid: 26843758-24de-4f76-b5d0-624038e353c4
+  servername: 71b840t.de7.h1clayd.click
+  tls: true
+  reality-opts:
+    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+    short-id: e572b6579ea525d4
+  client-fingerprint: random
+  skip-cert-verify: false
+- name: SC 01 [1209]
+  type: vless
+  server: 1cdc5at.es4.nodegate.club
+  port: '443'
+  udp: true
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  flow: xtls-rprx-vision
+  servername: 1cdc5at.es4.nodegate.club
+  tls: true
+  reality-opts:
+    public-key: R3qz4EGhV19ZuadMRyVOLYYDS2HAVOKYIBfwdVps8EA
+    short-id: d0507e0658fdb450
+  client-fingerprint: chrome
+  skip-cert-verify: false
+- name: 🇩🇪 DE 04 [1263]
+  type: vless
+  server: 46.247.109.135
+  port: '443'
+  udp: true
+  uuid: e5827b6d-aa77-4ab8-a670-24193cfd1ec5
+  servername: graff.cosmograff.com
+  tls: true
+  reality-opts:
+    public-key: K41mxSIT1WcM8QEiZQxs7n_qOroaPucFMHamzWICKVQ
+  client-fingerprint: firefox
+  skip-cert-verify: false
+- name: CY 01 [1342]
+  type: vless
+  server: 45.15.179.54
+  port: '443'
+  udp: true
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  servername: bdc5a0t.lt4.h1clayd.click
+  tls: true
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
+  client-fingerprint: firefox
+  skip-cert-verify: false
+- name: SC 02 [626]
+  type: vless
+  server: nl.alpheratzz.org
+  port: '8443'
+  udp: true
+  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
+  flow: xtls-rprx-vision
+  servername: api-v1-6b10251e.vmagnum.win
+  tls: true
+  skip-cert-verify: false
+- name: 🇩🇪 DE 05 [436]
+  type: ss
+  server: 107.151.141.238
+  port: '443'
+  udp: true
+  cipher: 2022-blake3-chacha20-poly1305
+  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
+- name: 🇩🇪 DE 06 [1153]
+  type: ss
+  server: 47.254.149.88
+  port: '443'
+  udp: true
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇺🇸 US 03 [60]
+  type: hysteria2
+  server: 38.76.150.108
+  port: '36712'
+  password: AIcYjw5Oc9Rrrr9SGDUBbBIC
+  sni: 'off'
+  skip-cert-verify: true
+- name: 🇺🇸 US 04 [64]
+  type: hysteria2
+  server: 172.87.24.53
+  port: '8443'
+  password: fce629d692a7b1ad71a17dae29d8b3c6
+  sni: 172.87.24.53
+  skip-cert-verify: true
+- name: 🇺🇸 US 05 [65]
+  type: hysteria2
+  server: 38.76.150.108
+  port: '36712'
+  password: AIcYjw5Oc9Rrrr9SGDUBbBIC
+  sni: 38.76.150.108
+  skip-cert-verify: true
+- name: 🇺🇸 US 06 [67]
+  type: hysteria2
+  server: 172.87.24.53
+  port: '8443'
+  password: fce629d692a7b1ad71a17dae29d8b3c6
+  skip-cert-verify: true
+- name: 🇺🇸 US 07 [97]
+  type: hysteria2
+  server: 47.89.232.46
+  port: '8443'
+  password: 4afd4e1b1b0edd429b10d800a1cf64a7
+  skip-cert-verify: true
+- name: 🇺🇸 US 08 [98]
+  type: hysteria2
+  server: 47.89.232.46
+  port: '8443'
+  password: 4afd4e1b1b0edd429b10d800a1cf64a7
+  sni: 47.89.232.46
+  skip-cert-verify: true
+- name: 🇺🇸 US 09 [102]
+  type: hysteria2
+  server: 47.89.232.46
+  port: '8443'
+  password: 4afd4e1b1b0edd429b10d800a1cf64a7
+  sni: hysteria2.local
+  skip-cert-verify: true
+- name: 🇺🇸 US 10 [234]
+  type: hysteria2
+  server: 47.85.173.222
+  port: '8444'
+  password: self:x6uDCwbYrdqPUcmotDvuGXOi
+  sni: vps.wannian.fun
+- name: 🇺🇸 US 11 [331]
+  type: hysteria2
+  server: vps.wannian.fun
+  port: '8444'
+  udp: true
+  password: self:x6uDCwbYrdqPUcmotDvuGXOi
+  sni: vps.wannian.fun
+- name: 🇺🇸 US 12 [1130]
+  type: hysteria2
+  server: 48.102.130.17
+  port: '443'
+  password: PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4
+  sni: de2.substituteme.space
+  skip-cert-verify: true
+- name: 🇺🇸 US 13 [54]
+  type: trojan
+  server: 66.212.28.12
+  port: '8620'
+  udp: true
+  password: afb659e0-ffab-471e-b682-696f8c5b3c47
+  sni: t07.emfast.top
+- name: 🇺🇸 US 14 [62]
+  type: trojan
+  server: 66.212.28.12
+  port: '3756'
+  udp: true
+  password: afb659e0-ffab-471e-b682-696f8c5b3c47
+  sni: t06.emfast.top
+- name: 🇺🇸 US 15 [84]
+  type: trojan
+  server: t06.emfast.top
+  port: '3756'
+  udp: true
+  password: afb659e0-ffab-471e-b682-696f8c5b3c47
+  sni: t06.emfast.top
+- name: 🇺🇸 US 16 [100]
+  type: trojan
+  server: t07.emfast.top
+  port: '8620'
+  udp: true
+  password: afb659e0-ffab-471e-b682-696f8c5b3c47
+  sni: t07.emfast.top
+- name: 🇺🇸 US 17 [52]
+  type: vless
+  server: 38.145.220.193
+  port: '443'
+  udp: true
+  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
+    short-id: 446efed1ff571486
+  client-fingerprint: chrome
+- name: 🇺🇸 US 18 [53]
+  type: vless
+  server: 192.255.149.219
+  port: '443'
+  udp: true
+  uuid: 9346a2f7-193d-4a9f-a64a-2386f530068e
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: 18bEDNtj1ORlPc0Sc7QhS0HCNLjwrY4vB3jpOxpmWDk
+    short-id: 96c3071ad2ae0e73
+  client-fingerprint: chrome
+- name: 🇺🇸 US 19 [54]
+  type: vless
+  server: 38.145.220.193
+  port: '443'
+  udp: true
+  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
+    short-id: 446efed1ff571486
+  client-fingerprint: firefox
+- name: 🇺🇸 US 20 [56]
+  type: vless
+  server: 67.216.218.54
+  port: '443'
+  udp: true
+  uuid: 2e16571a-9285-4d9a-af71-1d0ec69cf0e1
+  flow: xtls-rprx-vision
+  servername: www.amazon.com
+  tls: true
+  reality-opts:
+    public-key: XzzXkUSriypVW2uJqErAsFyKqDpx3iPk2RnJ_AfaHmc
+    short-id: e657110f8183
+  client-fingerprint: chrome
+- name: 🇺🇸 US 21 [58]
+  type: vless
+  server: 192.255.149.219
+  port: '443'
+  udp: true
+  uuid: 9346a2f7-193d-4a9f-a64a-2386f530068e
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: 18bEDNtj1ORlPc0Sc7QhS0HCNLjwrY4vB3jpOxpmWDk
+    short-id: 96c3071ad2ae0e73
+  client-fingerprint: chrome
+- name: 🇺🇸 US 22 [63]
+  type: vless
+  server: 67.209.184.133
+  port: '443'
+  udp: true
+  uuid: 96ebc166-565c-474f-9712-7990b55c368a
+  flow: xtls-rprx-vision
+  servername: www.bing.com
+  tls: true
+  reality-opts:
+    public-key: Tp015Ga5LodBwKs4z7Wz4hTvqeh8-4q1EQPZqvZfWR0
+    short-id: ad09494d431b2b92
+  client-fingerprint: firefox
+- name: 🇺🇸 US 23 [67]
+  type: vless
+  server: 67.209.184.133
+  port: '443'
+  udp: true
+  uuid: 96ebc166-565c-474f-9712-7990b55c368a
+  flow: xtls-rprx-vision
+  servername: www.bing.com
+  tls: true
+  reality-opts:
+    public-key: Tp015Ga5LodBwKs4z7Wz4hTvqeh8-4q1EQPZqvZfWR0
+    short-id: ad09494d431b2b92
+  client-fingerprint: chrome
+- name: 🇺🇸 US 24 [74]
+  type: vless
+  server: 172.96.192.167
+  port: '8443'
+  udp: true
+  uuid: 8bb77b5e-1570-403f-b83c-829c4e455f77
+  servername: www.cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: c00UqbEvKwmOxuFrUDwtDUc_pkaSWIJdnNB9oR4j_WU
+    short-id: c9de415d4fbfe49f
+  client-fingerprint: chrome
+- name: 🇺🇸 US 25 [104]
+  type: vless
+  server: 18.144.176.31
+  port: '443'
+  udp: true
+  uuid: 8251213a-d8d8-4386-990e-eb278943292d
+  flow: xtls-rprx-vision
+  servername: www.amd.com
+  tls: true
+  reality-opts:
+    public-key: fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o
+    short-id: 99d2b87fbd
+  client-fingerprint: chrome
+- name: 🇺🇸 US 26 [119]
+  type: vless
+  server: 18.144.176.31
+  port: '443'
+  udp: true
+  uuid: 8251213a-d8d8-4386-990e-eb278943292d
+  flow: xtls-rprx-vision
+  servername: www.amd.com
+  tls: true
+  reality-opts:
+    public-key: fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o
+    short-id: 99d2b87fbd
+  client-fingerprint: firefox
+- name: 🇺🇸 US 27 [225]
+  type: vless
+  server: 38.128.66.32
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+- name: 🇺🇸 US 28 [227]
+  type: vless
+  server: 38.91.106.247
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: firefox
+- name: 🇺🇸 US 29 [239]
+  type: vless
+  server: api.videolenta.cc
+  port: '443'
+  udp: true
+  uuid: 13e28e93-190c-47af-a4e6-4d3feb5ed949
+  flow: xtls-rprx-vision
+  servername: api.videolenta.cc
+  tls: true
+  reality-opts:
+    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
+    short-id: a8
+  client-fingerprint: firefox
+- name: 🇺🇸 US 30 [249]
+  type: vless
+  server: 38.83.114.83
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 31 [250]
+  type: vless
+  server: 38.121.43.108
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 32 [265]
+  type: vless
+  server: 207.244.243.12
+  port: '443'
+  udp: true
+  uuid: a33f9fb8-51bb-46d0-8d3a-6b54fdc15943
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: 7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg
+    short-id: d5f348390b201e86
+  client-fingerprint: random
+- name: 🇺🇸 US 33 [266]
+  type: vless
+  server: 38.121.43.102
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 34 [272]
+  type: vless
+  server: 38.91.101.196
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: firefox
+- name: 🇺🇸 US 35 [274]
+  type: vless
+  server: 38.91.101.135
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: edge
+- name: 🇺🇸 US 36 [276]
+  type: vless
+  server: 149.40.57.135
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 37 [291]
+  type: vless
+  server: 2.24.124.64
+  port: '443'
+  udp: true
+  uuid: 719b9354-45e2-4718-8709-d965b64554db
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: zpXR6Y36C8qUCIVk2p_j8C9KGeBk5xisLw66j3WFOls
+    short-id: 9f1fc5a631ef3126
+  client-fingerprint: firefox
+- name: 🇺🇸 US 38 [347]
+  type: vless
+  server: 45.144.112.55
+  port: '443'
+  udp: true
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  flow: xtls-rprx-vision
+  servername: yahoo.com
+  tls: true
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  client-fingerprint: random
+- name: 🇺🇸 US 39 [361]
+  type: vless
+  server: 207.244.243.12
+  port: '443'
+  udp: true
+  uuid: a33f9fb8-51bb-46d0-8d3a-6b54fdc15943
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: 7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg
+    short-id: d5f348390b201e86
+  client-fingerprint: chrome
+- name: 🇺🇸 US 40 [369]
+  type: vless
+  server: xray2-direct-mci1-fs-ce.freesocks.work
+  port: '443'
+  udp: true
+  uuid: a907099a-23d0-4475-b781-3878216bca75
+  flow: xtls-rprx-vision
+  servername: dl.google.com
+  tls: true
+  reality-opts:
+    public-key: 7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI
+    short-id: ''
+  client-fingerprint: chrome
+- name: 🇺🇸 US 41 [373]
+  type: vless
+  server: xray2-direct-mci1-fs-ce.freesocks.work
+  port: '443'
+  udp: true
+  uuid: 779826d4-be05-4662-b998-6c72dbe2c3d7
+  flow: xtls-rprx-vision
+  servername: dl.google.com
+  tls: true
+  reality-opts:
+    public-key: 7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI
+    short-id: ''
+  client-fingerprint: chrome
+- name: 🇺🇸 US 42 [588]
+  type: vless
+  server: 104.164.82.74
+  port: '443'
+  udp: true
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  flow: xtls-rprx-vision
+  servername: mother-earth.fyi
+  tls: true
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: ''
+  client-fingerprint: firefox
+- name: 🇺🇸 US 43 [72]
+  type: vless
+  server: 144.34.171.49
+  port: '443'
+  udp: true
+  uuid: 9e8ad642-c786-489a-b9b1-22379821fce8
+  servername: vpn.pokertool.site
+  tls: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: vpn.pokertool.site
+    path: /ws-70a22f9c78d4cfa9
+- name: 🇺🇸 US 44 [110]
+  type: vless
+  server: 216.106.185.158
+  port: '443'
+  udp: true
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  servername: kuruish.org
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 US 45 [131]
+  type: vless
+  server: 38.107.236.166
+  port: '8443'
+  uuid: 48572af1-d091-457b-a86e-4a457e99927f
+  servername: 3h-unitedstates3.09vpn.com
+  tls: true
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: 3h-unitedstates3.09vpn.com
+- name: 🇺🇸 US 46 [134]
+  type: vless
+  server: 198.46.152.61
+  port: '8444'
+  udp: true
+  uuid: 20c84c6b-a290-4509-a61f-df91a053f6d6
+  servername: www.microsoft.com
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 US 47 [139]
+  type: vless
+  server: 129.153.71.28
+  port: '28863'
+  uuid: 775409d5-1183-463c-8f12-e5778cbec078
+  servername: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
+- name: 🇺🇸 US 48 [97]
+  type: vmess
+  server: 43.173.67.42
+  port: '47116'
+  udp: true
+  uuid: fc3347e2-007d-4cad-fe28-3d80672c3ccc
+  alterId: 0
+  cipher: auto
+- name: 🇺🇸 US 49 [98]
+  type: vmess
+  server: 169.197.142.68
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 50 [100]
+  type: vmess
+  server: 169.197.142.68
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 51 [102]
+  type: vmess
+  server: 169.197.142.68
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 US 52 [102]
+  type: vmess
+  server: 169.197.142.68
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: 169.197.142.68
+  skip-cert-verify: true
+- name: 🇺🇸 US 53 [112]
+  type: vmess
+  server: 169.197.142.22
+  port: '18000'
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇺🇸 US 54 [116]
+  type: vmess
+  server: 84.17.41.2
+  port: '18000'
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇺🇸 US 55 [116]
+  type: vmess
+  server: 169.197.142.68
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: <nil>
+  skip-cert-verify: true
+- name: 🇺🇸 US 56 [143]
+  type: vmess
+  server: 38.143.66.142
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 57 [146]
+  type: vmess
+  server: 38.143.66.142
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 US 58 [148]
+  type: vmess
+  server: 38.143.66.142
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 59 [166]
+  type: vmess
+  server: 67.220.95.3
+  port: '18000'
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇺🇸 US 60 [168]
+  type: vmess
+  server: 38.110.1.246
+  port: '18000'
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇺🇸 US 61 [169]
+  type: vmess
+  server: 38.110.1.246
+  port: '18000'
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇺🇸 US 62 [169]
+  type: vmess
+  server: 38.91.107.49
+  port: '18000'
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇺🇸 US 63 [171]
+  type: vmess
+  server: 38.91.107.49
+  port: '18000'
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇺🇸 US 64 [180]
+  type: vmess
+  server: 67.220.95.3
+  port: '18000'
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇺🇸 US 65 [186]
+  type: vmess
+  server: 67.220.85.46
+  port: '18000'
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇺🇸 US 66 [186]
+  type: vmess
+  server: 172.111.36.123
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 67 [186]
+  type: vmess
+  server: 172.111.36.137
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 68 [187]
+  type: vmess
+  server: 67.220.85.46
+  port: '18000'
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇺🇸 US 69 [187]
+  type: vmess
+  server: 167.88.63.39
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 70 [187]
+  type: vmess
+  server: 38.22.17.64
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 71 [191]
+  type: vmess
+  server: 172.111.36.123
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 72 [192]
+  type: vmess
+  server: 172.111.36.137
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 73 [192]
+  type: vmess
+  server: 172.111.36.137
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 US 74 [192]
+  type: vmess
+  server: 172.111.36.147
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 US 75 [192]
+  type: vmess
+  server: 38.22.17.251
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 US 76 [192]
+  type: vmess
+  server: 38.22.17.64
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 US 77 [193]
+  type: vmess
+  server: 172.111.36.244
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 US 78 [193]
+  type: vmess
+  server: 38.22.17.251
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 79 [193]
+  type: vmess
+  server: 167.88.63.47
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 US 80 [193]
+  type: vmess
+  server: 38.22.17.251
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 81 [194]
+  type: vmess
+  server: 38.22.17.197
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 82 [194]
+  type: vmess
+  server: 167.88.63.99
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 US 83 [194]
+  type: vmess
+  server: 167.88.63.39
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 84 [194]
+  type: vmess
+  server: 167.88.63.39
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 US 85 [195]
+  type: vmess
+  server: 167.88.63.47
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 86 [195]
+  type: vmess
+  server: 167.88.63.99
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 87 [196]
+  type: vmess
+  server: 172.111.36.244
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 88 [196]
+  type: vmess
+  server: 167.88.63.37
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 89 [198]
+  type: vmess
+  server: 172.111.36.123
+  port: '1270'
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 US 90 [198]
+  type: vmess
+  server: 167.88.63.47
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 91 [198]
+  type: vmess
+  server: 167.88.63.37
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 92 [199]
+  type: vmess
+  server: 38.22.17.64
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 93 [199]
+  type: vmess
+  server: 172.111.36.123
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: <nil>
+  skip-cert-verify: true
+- name: 🇺🇸 US 94 [200]
+  type: vmess
+  server: 172.111.36.147
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 95 [206]
+  type: vmess
+  server: 172.111.36.253
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 US 96 [207]
+  type: vmess
+  server: 172.111.36.253
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 US 97 [207]
+  type: vmess
+  server: 172.111.36.126
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 98 [208]
+  type: vmess
+  server: 38.22.17.89
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 99 [210]
+  type: vmess
+  server: 38.128.66.249
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 US 100 [210]
+  type: vmess
+  server: 38.128.66.241
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 101 [210]
+  type: vmess
+  server: 172.111.36.126
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 102 [211]
+  type: vmess
+  server: 38.64.138.187
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 US 103 [211]
+  type: vmess
+  server: 38.64.138.135
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 104 [212]
+  type: vmess
+  server: 38.64.138.135
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 US 105 [213]
+  type: vmess
+  server: 38.64.138.135
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 106 [213]
+  type: vmess
+  server: 38.128.66.212
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 107 [213]
+  type: vmess
+  server: 162.251.61.46
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 108 [214]
+  type: vmess
+  server: 38.64.138.187
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 109 [214]
+  type: vmess
+  server: 38.64.138.187
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 110 [214]
+  type: vmess
+  server: 162.251.60.97
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: 162.251.60.97
+  skip-cert-verify: true
+- name: 🇺🇸 US 111 [215]
+  type: vmess
+  server: 162.251.60.97
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 US 112 [216]
+  type: vmess
+  server: 38.128.66.212
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: 38.128.66.212
+  skip-cert-verify: true
+- name: 🇺🇸 US 113 [217]
+  type: vmess
+  server: 38.128.66.212
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 114 [217]
+  type: vmess
+  server: 162.251.61.46
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 115 [217]
+  type: vmess
+  server: 67.220.95.49
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 US 116 [217]
+  type: vmess
+  server: 172.111.38.246
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 117 [218]
+  type: vmess
+  server: 38.64.138.135
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: 38.64.138.135
+  skip-cert-verify: true
+- name: 🇺🇸 US 118 [219]
+  type: vmess
+  server: 38.91.107.188
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 US 119 [220]
+  type: vmess
+  server: 67.220.95.49
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 120 [220]
+  type: vmess
+  server: 38.107.226.5
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 121 [221]
+  type: vmess
+  server: 38.128.66.249
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 122 [221]
+  type: vmess
+  server: 38.91.106.159
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 123 [221]
+  type: vmess
+  server: 38.107.226.5
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 124 [222]
+  type: vmess
+  server: 172.111.38.246
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 125 [222]
+  type: vmess
+  server: 38.91.107.57
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 126 [222]
+  type: vmess
+  server: 162.251.62.44
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 127 [222]
+  type: vmess
+  server: 38.91.106.182
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 128 [222]
+  type: vmess
+  server: 162.251.60.97
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 129 [223]
+  type: vmess
+  server: 162.251.60.97
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 130 [223]
+  type: vmess
+  server: 216.106.182.225
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 131 [224]
+  type: vmess
+  server: 162.251.62.42
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 132 [225]
+  type: vmess
+  server: 38.91.107.57
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 133 [225]
+  type: vmess
+  server: 38.91.107.84
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 134 [225]
+  type: vmess
+  server: 66.163.125.149
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 135 [225]
+  type: vmess
+  server: 216.106.182.225
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 136 [226]
+  type: vmess
+  server: 162.251.61.46
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 US 137 [228]
+  type: vmess
+  server: 38.91.106.159
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 138 [229]
+  type: vmess
+  server: 66.163.125.51
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 139 [231]
+  type: vmess
+  server: 162.251.62.35
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 US 140 [232]
+  type: vmess
+  server: 66.163.125.149
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 141 [232]
+  type: vmess
+  server: 162.251.62.42
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 US 142 [234]
+  type: vmess
+  server: 162.251.62.31
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 US 143 [234]
+  type: vmess
+  server: 67.220.74.250
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 144 [236]
+  type: vmess
+  server: 84.17.41.2
+  port: '18000'
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇺🇸 US 145 [236]
+  type: vmess
+  server: 162.251.62.35
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 146 [236]
+  type: vmess
+  server: 67.220.74.188
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 147 [239]
+  type: vmess
+  server: 67.220.74.188
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 148 [243]
+  type: vmess
+  server: 142.202.48.87
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 US 149 [244]
+  type: vmess
+  server: 142.202.48.87
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 150 [246]
+  type: vmess
+  server: 38.91.100.16
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 151 [249]
+  type: vmess
+  server: 38.91.100.16
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 152 [249]
+  type: vmess
+  server: 38.91.100.69
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 US 153 [981]
+  type: vmess
+  server: 169.197.142.22
+  port: '18000'
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇺🇸 US 154 [1129]
+  type: vmess
+  server: 141.193.213.21
+  port: '8443'
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      host: matrix.phonicsindia.mobi
+- name: 🇺🇸 US 155 [1168]
+  type: vmess
+  server: 141.193.213.20
+  port: '8443'
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      host: matrix.phonicsindia.mobi
+- name: 🇺🇸 US 156 [42]
+  type: ss
+  server: 108.181.9.202
+  port: '443'
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: G5p6ww4o67HB
+- name: 🇺🇸 US 157 [48]
+  type: ss
+  server: 107.151.182.197
+  port: '8080'
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇺🇸 US 158 [48]
+  type: ss
+  server: 23.150.152.38
+  port: '19999'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US 159 [49]
+  type: ss
+  server: 95.215.201.18
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US 160 [50]
+  type: ss
+  server: 173.244.56.6
+  port: '443'
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: 🇺🇸 US 161 [51]
+  type: ss
+  server: 173.244.56.9
+  port: '443'
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: 🇺🇸 US 162 [55]
+  type: ss
+  server: 79.110.54.250
+  port: '8080'
+  udp: true
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇺🇸 US 163 [72]
+  type: ss
+  server: 137.184.89.151
+  port: '19999'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US 164 [77]
+  type: ss
+  server: 169.197.142.68
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US 165 [80]
+  type: ss
+  server: 79.110.53.169
+  port: '8080'
+  udp: true
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇺🇸 US 166 [89]
+  type: ss
+  server: 108.181.88.2
+  port: '443'
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: 6yzcGxLalx0T
+- name: 🇺🇸 US 167 [93]
+  type: ss
+  server: 107.155.57.51
+  port: '8080'
+  udp: true
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇺🇸 US 168 [95]
+  type: ss
+  server: 107.155.57.11
+  port: '8080'
+  udp: true
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇺🇸 US 169 [115]
+  type: ss
+  server: 38.143.66.146
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US 170 [137]
+  type: ss
+  server: 185.215.132.18
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US 171 [139]
+  type: ss
+  server: 38.22.17.129
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US 172 [139]
+  type: ss
+  server: 172.111.36.123
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US 173 [139]
+  type: ss
+  server: 38.121.43.225
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US 174 [141]
+  type: ss
+  server: 23.251.121.242
+  port: '8080'
+  udp: true
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇺🇸 US 175 [144]
+  type: ss
+  server: 38.121.43.231
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US 176 [144]
+  type: ss
+  server: 167.88.63.99
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US 177 [145]
+  type: ss
+  server: 38.22.17.214
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US 178 [145]
+  type: ss
+  server: 185.215.132.9
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US 179 [147]
+  type: ss
+  server: 38.121.43.18
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US 180 [147]
+  type: ss
+  server: 38.22.17.139
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US 181 [148]
+  type: ss
+  server: 38.22.17.219
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US 182 [161]
+  type: ss
+  server: 38.64.138.135
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US 183 [162]
+  type: ss
+  server: 67.220.73.247
+  port: '443'
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: DGjtV63aPW3E
+- name: 🇺🇸 US 184 [164]
+  type: ss
+  server: 45.86.51.18
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US 185 [165]
+  type: ss
+  server: 38.107.226.140
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US 186 [166]
+  type: ss
+  server: 38.91.107.188
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US 187 [167]
+  type: ss
+  server: 193.151.160.18
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US 188 [168]
+  type: ss
+  server: 162.251.62.31
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US 189 [168]
+  type: ss
+  server: 67.220.73.178
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US 190 [169]
+  type: ss
+  server: 216.106.178.169
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US 191 [169]
+  type: ss
+  server: 38.91.107.19
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US 192 [170]
+  type: ss
+  server: 66.163.125.120
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US 193 [171]
+  type: ss
+  server: 38.128.66.32
+  port: '19999'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US 194 [173]
+  type: ss
+  server: 38.91.107.57
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US 195 [176]
+  type: ss
+  server: 108.181.133.138
+  port: '443'
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: H12pAAJYL
+- name: 🇺🇸 US 196 [178]
+  type: ss
+  server: 149.40.57.138
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US 197 [178]
+  type: ss
+  server: 193.151.160.9
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US 198 [182]
+  type: ss
+  server: 69.10.61.54
+  port: '18854'
+  udp: true
+  cipher: aes-128-gcm
+  password: Ec3+m3PsJxJrUQ7QZ5CLC90NV634egsE
+- name: 🇺🇸 US 199 [182]
+  type: ss
+  server: 38.99.82.34
+  port: '443'
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: TyWIy6paiFUX
+- name: 🇺🇸 US 200 [185]
+  type: ss
+  server: 193.151.163.18
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US 201 [187]
+  type: ss
+  server: 38.91.100.39
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US 202 [191]
+  type: ss
+  server: 138.197.89.234
+  port: '28960'
+  cipher: chacha20-ietf-poly1305
+  password: DZRy4Q3QH0jUGfKFl2jDCZ
+- name: 🇺🇸 US 203 [194]
+  type: ss
+  server: 15.204.246.132
+  port: '7307'
+  cipher: aes-256-gcm
+  password: FoOiGlkAA9yPEGP
+- name: 🇺🇸 US 204 [197]
+  type: ss
+  server: 15.204.247.244
+  port: '443'
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
+- name: 🇺🇸 US 205 [200]
+  type: ss
+  server: 198.98.53.130
+  port: '443'
+  cipher: chacha20-ietf-poly1305
+  password: eDfN7SODQceIOmIAbtJJtK
+- name: 🇺🇸 US 206 [202]
+  type: ss
+  server: 40.160.86.43
+  port: '8388'
+  udp: true
+  cipher: aes-256-gcm
+  password: itzvpn@321
+- name: 🇺🇸 US 207 [203]
+  type: ss
+  server: 149.40.57.134
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US 208 [205]
+  type: ss
+  server: 149.40.57.133
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US 209 [210]
+  type: ss
+  server: 200.102.179.179
+  port: '8388'
+  udp: true
+  cipher: aes-256-gcm
+  password: itzvpn@321
+- name: 🇺🇸 US 210 [211]
+  type: ss
+  server: 149.40.57.135
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US 211 [222]
+  type: ss
+  server: 15.204.246.108
+  port: '8881'
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+- name: 🇺🇸 US 212 [250]
+  type: ss
+  server: 15.204.233.41
+  port: '8882'
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+- name: 🇺🇸 US 213 [251]
+  type: ss
+  server: 138.199.42.68
+  port: '8080'
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇺🇸 US 214 [265]
+  type: ss
+  server: 84.20.27.183
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US 215 [265]
+  type: ss
+  server: 98.98.79.198
+  port: '8080'
+  udp: true
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇺🇸 US 216 [273]
+  type: ss
+  server: 15.204.247.244
+  port: '4444'
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
+- name: 🇺🇸 US 217 [342]
+  type: ss
+  server: 138.199.43.159
+  port: '8080'
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇺🇸 US 218 [423]
+  type: ss
+  server: 216.172.144.199
+  port: '40643'
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: Xd4G9xn7AgT88msCYC9MZfavMUqd3dWFNAvswi6KfaD9YcexptMbPn4cSECEMzDgvAMomAWJHyweqJer99ssMVYGH6TK8k4c
+- name: 🇺🇸 US 219 [469]
+  type: ss
+  server: 202.50.253.18
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US 220 [601]
+  type: ss
+  server: 15.204.246.107
+  port: '8888'
+  cipher: aes-256-gcm
+  password: Y6R9pAtvxxzmGC
+- name: 🇺🇸 US 221 [1182]
+  type: ss
+  server: 23.230.52.119
+  port: '42878'
+  cipher: chacha20-ietf-poly1305
+  password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
+- name: 🇺🇸 US 222 [178]
+  type: socks5
+  server: 66.253.2.69
+  port: '62000'
+  username: u_rb1dba2
+  password: l1tlrdx52v
+  skip-cert-verify: true
+- name: 🇺🇸 US 223 [425]
+  type: socks5
+  server: 216.132.114.27
+  port: '62000'
+  username: JzufiJ62
+  password: 75bPoRcB
+  skip-cert-verify: true
+- name: 🇺🇸 US 224 [58]
+  type: http
+  server: 138.199.35.198
+  port: '9002'
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 US 225 [59]
+  type: http
+  server: 138.199.35.209
+  port: '9002'
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 US 226 [67]
+  type: http
+  server: 138.199.35.219
+  port: '9002'
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 US 227 [75]
+  type: http
+  server: 138.199.35.214
+  port: '9002'
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 US 228 [439]
+  type: http
+  server: brd.superproxy.io
+  port: '44445'
+  username: brd-customer-hl_609ff5c8-zone-isp_proxy1-ip-178.171.61.26
+  password: r8rv5cfp013l
+  tls: true
+  skip-cert-verify: true
+- name: 🇰🇷 KR 03 [602]
+  type: hysteria2
+  server: 132.226.226.189
+  port: '50160'
+  password: 1671a252e2a97dc2bda4e515475931da
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇰🇷 KR 04 [620]
+  type: hysteria2
+  server: 132.226.226.189
+  port: '50160'
+  password: 1671a252e2a97dc2bda4e515475931da
+  sni: 132.226.226.189
+  skip-cert-verify: true
+- name: 🇰🇷 KR 05 [628]
+  type: hysteria2
+  server: 152.70.237.123
+  port: '2053'
+  password: maintell
+  sni: 152.70.237.123
+  skip-cert-verify: true
+- name: 🇰🇷 KR 06 [633]
+  type: hysteria2
+  server: 152.70.237.123
+  port: '2053'
+  password: maintell
+  sni: bing.comsocks5://152.70.237.238:3128
+  skip-cert-verify: true
+- name: 🇰🇷 KR 07 [634]
+  type: hysteria2
+  server: 132.226.226.189
+  port: '50160'
+  password: 1671a252e2a97dc2bda4e515475931da
+  skip-cert-verify: true
+- name: 🇰🇷 KR 08 [634]
+  type: hysteria2
+  server: 152.70.237.123
+  port: '2053'
+  password: maintell
+  sni: 'off'
+  skip-cert-verify: true
+- name: 🇰🇷 KR 09 [638]
+  type: hysteria2
+  server: 152.70.237.123
+  port: '2053'
+  password: maintell
+  skip-cert-verify: true
+- name: 🇰🇷 KR 10 [638]
+  type: hysteria2
+  server: 152.70.237.123
+  port: '2053'
+  password: maintell
+  sni: bing.comsocks5%3a%2f%2f152.70.237.238%3a3128
+  skip-cert-verify: true
+- name: 🇰🇷 KR 11 [639]
+  type: hysteria2
+  server: 152.70.237.123
+  port: '2053'
+  password: maintell
+  sni: bing.com
+  skip-cert-verify: true
+- name: 🇰🇷 KR 12 [672]
+  type: hysteria2
+  server: 132.226.226.189
+  port: '50160'
+  password: 1671a252e2a97dc2bda4e515475931da
+  sni: 'off'
+  skip-cert-verify: true
+- name: 🇰🇷 KR 13 [681]
+  type: hysteria2
+  server: 152.67.200.82
+  port: '50160'
+  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  sni: vk.com
+  skip-cert-verify: true
+- name: 🇰🇷 KR 14 [717]
+  type: hysteria2
+  server: 152.67.200.82
+  port: '50160'
+  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  sni: 152-67-200-82.liao.kdns.fr
+  skip-cert-verify: true
+- name: 🇰🇷 KR 15 [749]
+  type: hysteria2
+  server: 152.67.200.82
+  port: '50160'
+  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  sni: css.rbxcdn.com
+  skip-cert-verify: true
+- name: 🇰🇷 KR 16 [836]
+  type: hysteria2
+  server: 152.67.200.82
+  port: '50160'
+  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  skip-cert-verify: true
+- name: 🇰🇷 KR 17 [1028]
+  type: hysteria2
+  server: 152.67.200.82
+  port: '50160'
+  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  sni: 152.67.200.82
+  skip-cert-verify: true
+- name: 🇰🇷 KR 18 [1095]
+  type: hysteria2
+  server: 152.67.200.82
+  port: '50160'
+  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  sni: t.me
+  skip-cert-verify: true
+- name: 🇰🇷 KR 19 [1267]
+  type: hysteria2
+  server: 152.67.200.82
+  port: '50160'
+  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  sni: speedtest.tinkoff.ru
+  skip-cert-verify: true
+- name: 🇰🇷 KR 20 [1359]
+  type: hysteria2
+  server: 152.67.200.82
+  port: '50160'
+  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  sni: google.com
+  skip-cert-verify: true
+- name: 🇰🇷 KR 21 [638]
+  type: vless
+  server: 27.102.129.91
+  port: '443'
+  udp: true
+  uuid: 3904fbb9-6981-4269-9ee3-a05ca187f964
+  flow: xtls-rprx-vision
+  servername: erp.earsheen.com
+  tls: true
+  reality-opts:
+    public-key: Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U
+    short-id: 0a8811f9c2090394
+  client-fingerprint: firefox
+- name: 🇰🇷 KR 22 [723]
+  type: vless
+  server: 152.69.226.63
+  port: '25555'
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇰🇷 KR 23 [509]
+  type: vmess
+  server: 140.238.2.250
+  port: '443'
+  udp: true
+  uuid: 41a7089a-040b-4538-8b8d-010902405bde
+  alterId: 0
+  cipher: auto
+- name: 🇰🇷 KR 24 [522]
+  type: vmess
+  server: 140.238.2.250
+  port: '443'
+  udp: true
+  uuid: 41a7089a-040b-4538-8b8d-010902405bde
+  alterId: 0
+  cipher: auto
+- name: 🇰🇷 KR 25 [632]
+  type: vmess
+  server: 140.238.2.250
+  port: '443'
+  udp: true
+  uuid: 41a7089a-040b-4538-8b8d-010902405bde
+  alterId: 0
+  cipher: auto
+- name: 🇰🇷 KR 26 [551]
+  type: ss
+  server: 49.254.204.133
+  port: '1774'
+  udp: true
+  cipher: aes-256-cfb
+  password: 1234!@#$
+- name: 🇰🇷 KR 27 [951]
+  type: ss
+  server: 211.233.33.228
+  port: '8388'
+  cipher: aes-256-gcm
+  password: qpowi_vip_tunnel_2026_secure
+- name: 🇯🇵 JP 03 [451]
+  type: hysteria2
+  server: 8.211.175.236
+  port: '8443'
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  sni: 8.211.175.236
+  skip-cert-verify: true
+- name: 🇯🇵 JP 04 [454]
+  type: hysteria2
+  server: 8.211.175.236
+  port: '8443'
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  sni: bing.com
+  skip-cert-verify: true
+- name: 🇯🇵 JP 05 [454]
+  type: hysteria2
+  server: 8.211.175.236
+  port: '8443'
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  sni: 'off'
+  skip-cert-verify: true
+- name: 🇯🇵 JP 06 [529]
+  type: hysteria2
+  server: jpk.wentibuxiaobuda.xyz
+  port: '443'
+  password: 36187bef1c708c82fd4099b9d70116ffd8c0f1f5bfd19cbb319eeb67899714f6
+  skip-cert-verify: true
+- name: 🇯🇵 JP 07 [653]
+  type: hysteria2
+  server: 129.225.181.46
+  port: '8443'
+  password: oracle_hy2_pass_2026
+  sni: 'off'
+  skip-cert-verify: true
+- name: 🇯🇵 JP 08 [707]
+  type: hysteria2
+  server: 129.225.181.46
+  port: '8443'
+  password: oracle_hy2_pass_2026
+  skip-cert-verify: true
+- name: 🇯🇵 JP 09 [723]
+  type: hysteria2
+  server: 129.225.181.46
+  port: '8443'
+  password: oracle_hy2_pass_2026
+  sni: bing.com
+  skip-cert-verify: true
+- name: 🇯🇵 JP 10 [490]
+  type: trojan
+  server: jpk.wentibuxiaobuda.xyz
+  port: '9443'
+  udp: true
+  password: gfVP588mN_WKDUVTnHq18uO7fCdlDW76Wu0Zbd7vtzs
+  sni: jpk.wentibuxiaobuda.xyz
+- name: 🇯🇵 JP 11 [585]
+  type: trojan
+  server: jpk.wentibuxiaobuda.xyz
+  port: '9443'
+  udp: true
+  password: gfVP588mN_WKDUVTnHq18uO7fCdlDW76Wu0Zbd7vtzs
+- name: 🇯🇵 JP 12 [453]
+  type: vless
+  server: 158.101.151.157
+  port: '443'
+  udp: true
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+  flow: xtls-rprx-vision
+  servername: www.microsoft.com
+  tls: true
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+  client-fingerprint: random
+- name: 🇯🇵 JP 13 [453]
+  type: vless
+  server: 158.101.151.157
+  port: '443'
+  udp: true
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+  flow: xtls-rprx-vision
+  servername: www.microsoft.com
+  tls: true
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+  client-fingerprint: firefox
+- name: 🇯🇵 JP 14 [762]
+  type: vless
+  server: 193.111.30.37
+  port: '443'
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  servername: jp3.yohototo.top
+  tls: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: jp3.yohototo.top
+    path: /tyxyws
+- name: 🇯🇵 JP 15 [1301]
+  type: vless
+  server: 8.219.155.125
+  port: '443'
+  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+  servername: vp10.pages.dev
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: vp10.pages.dev
+- name: 🇯🇵 JP 16 [341]
+  type: ss
+  server: 8.216.18.139
+  port: '5555'
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 JP 17 [341]
+  type: ss
+  server: 47.91.2.13
+  port: '5555'
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 JP 18 [342]
+  type: ss
+  server: 8.216.8.176
+  port: '5555'
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 JP 19 [342]
+  type: ss
+  server: 8.209.253.213
+  port: '5555'
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 JP 20 [343]
+  type: ss
+  server: 8.216.4.158
+  port: '5555'
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 JP 21 [343]
+  type: ss
+  server: 8.216.18.189
+  port: '5555'
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 JP 22 [343]
+  type: ss
+  server: 8.216.17.19
+  port: '5555'
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 JP 23 [344]
+  type: ss
+  server: 8.216.9.15
+  port: '5555'
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 JP 24 [344]
+  type: ss
+  server: 8.216.18.170
+  port: '5555'
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 JP 25 [345]
+  type: ss
+  server: 47.91.15.175
+  port: '5555'
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 JP 26 [345]
+  type: ss
+  server: 8.211.130.59
+  port: '5555'
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 JP 27 [346]
+  type: ss
+  server: 47.91.18.202
+  port: '5555'
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 JP 28 [347]
+  type: ss
+  server: 8.209.249.205
+  port: '5555'
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 JP 29 [348]
+  type: ss
+  server: 103.106.228.33
+  port: '17938'
+  udp: true
+  cipher: aes-128-gcm
+  password: 2YhnADP7vEcr6f+FAtiZS7Fr801gbcX3
+- name: 🇯🇵 JP 30 [352]
+  type: ss
+  server: 8.216.9.41
+  port: '5555'
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 JP 31 [360]
+  type: ss
+  server: 47.74.9.21
+  port: '5555'
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 JP 32 [363]
+  type: ss
+  server: 167.17.179.141
+  port: '443'
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: wZMrP9NAAYp7RVDmqUjnEg
+- name: 🇯🇵 JP 33 [548]
+  type: ss
+  server: 8.209.199.75
+  port: '5555'
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 JP 34 [558]
+  type: ss
+  server: 47.91.15.111
+  port: '5555'
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 JP 35 [559]
+  type: ss
+  server: 8.209.197.190
+  port: '5555'
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 JP 36 [559]
+  type: ss
+  server: 8.211.174.191
+  port: '5555'
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 JP 37 [562]
+  type: ss
+  server: 8.216.17.52
+  port: '5555'
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 JP 38 [562]
+  type: ss
+  server: 47.245.42.226
+  port: '5555'
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 JP 39 [757]
+  type: ss
+  server: 47.74.18.249
+  port: '5555'
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 JP 40 [763]
+  type: ss
+  server: 8.216.9.151
+  port: '5555'
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 JP 41 [764]
+  type: ss
+  server: 8.216.5.230
+  port: '5555'
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 JP 42 [768]
+  type: ss
+  server: 8.216.15.55
+  port: '5555'
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 JP 43 [833]
+  type: ss
+  server: jpa.123069.xyz
+  port: '53758'
+  udp: true
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
+- name: 🇯🇵 JP 44 [962]
+  type: ss
+  server: 8.216.8.135
+  port: '5555'
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 JP 45 [970]
+  type: ss
+  server: 8.216.18.173
+  port: '5555'
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 JP 46 [971]
+  type: ss
+  server: 8.216.18.167
+  port: '5555'
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 JP 47 [993]
+  type: ss
+  server: 8.209.249.190
+  port: '5555'
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 JP 48 [1000]
+  type: ss
+  server: 47.74.41.139
+  port: '5555'
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 JP 49 [1002]
+  type: ss
+  server: 8.216.17.189
+  port: '5555'
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 JP 50 [1009]
+  type: ss
+  server: 8.209.221.90
+  port: '5555'
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 JP 51 [1107]
+  type: ss
+  server: 8.216.17.86
+  port: '6666'
+  udp: true
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 JP 52 [847]
+  type: socks5
+  server: 103.248.150.238
+  port: '42000'
+  username: tB4vN7qP
+  password: J5rM2xL9
+  skip-cert-verify: true
+- name: 🇸🇬 SG 03 [720]
+  type: hysteria2
+  server: f0dc2b4c-tpneo0-u1dz9j-12hj8.sg7.hyhuawei.com
+  port: '443'
+  password: 5acc7a7c-d7ea-11eb-8673-f23c9164ca5d
+  skip-cert-verify: true
+- name: 🇸🇬 SG 04 [750]
+  type: hysteria2
+  server: 54f99e88-tpsyo0-unh4sc-xm0q.sg7.hyhuawei.com
+  port: '443'
+  password: 3437f34e-1b77-11eb-8684-f23c913c8d2b
+  sni: 54f99e88-tpsyo0-unh4sc-xm0q.sg7.hyhuawei.com
+  skip-cert-verify: true
+- name: 🇸🇬 SG 05 [753]
+  type: hysteria2
+  server: 138.2.73.238
+  port: '50160'
+  password: f87376e17da040ed04c9665ce8972930
+  sni: 138.2.73.238
+  skip-cert-verify: true
+- name: 🇸🇬 SG 06 [755]
+  type: hysteria2
+  server: abb12ec5-tmm5c0-tmg311-141tv.sg7.hyhuawei.com
+  port: '443'
+  password: bd77bfe8-e0f3-11ec-bd7c-f23c913c8d2b
+  sni: abb12ec5-tmm5c0-tmg311-141tv.sg7.hyhuawei.com
+  skip-cert-verify: true
+- name: 🇸🇬 SG 07 [784]
+  type: hysteria2
+  server: 138.2.73.238
+  port: '50160'
+  password: f87376e17da040ed04c9665ce8972930
+  skip-cert-verify: true
+- name: 🇸🇬 SG 08 [793]
+  type: hysteria2
+  server: 67aa07d1-tpsyo0-u1vxv2-v3c2.sg7.hyhuawei.com
+  port: '443'
+  password: 5f091cbe-fb34-11ea-9777-f23c9164ca5d
+- name: 🇸🇬 SG 09 [803]
+  type: hysteria2
+  server: 138.2.89.249
+  port: '443'
+  password: d042d150716709bb778cc73889cddb02
+  sni: www.bing.com
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: 309502c4a8df10b46fb976d4a8c43f42
+- name: 🇸🇬 SG 10 [832]
+  type: hysteria2
+  server: 138.2.73.238
+  port: '50160'
+  password: f87376e17da040ed04c9665ce8972930
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇸🇬 SG 11 [731]
+  type: trojan
+  server: 173.234.15.84
+  port: '48994'
+  udp: true
+  password: Z5lvhmLqSc
+  skip-cert-verify: true
+- name: 🇸🇬 SG 12 [719]
+  type: vless
+  server: 206.206.78.36
+  port: '443'
+  udp: true
+  uuid: e3f0c894-0f76-4683-a751-6a93da8fd14d
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: UOLfRKeEoVxkp-APTF2OlvFkKSoiR2mWzUuhSWxcVmQ
+    short-id: 133a3f10a1581047
+  client-fingerprint: random
+- name: 🇸🇬 SG 13 [720]
+  type: vless
+  server: 149.88.106.72
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+- name: 🇸🇬 SG 14 [721]
+  type: vless
+  server: 47.84.226.221
+  port: '443'
+  udp: true
+  uuid: 49b91402-f8e3-4390-9d7b-b7eddc2684a4
+  flow: xtls-rprx-vision
+  servername: www.samsung.com
+  tls: true
+  reality-opts:
+    public-key: gVQsvRtzd77zlvKW4Gk0dAOJNPRa7cfN1-jVe_AJ8Bo
+    short-id: e1c483f9d4437d42
+  client-fingerprint: chrome
+- name: 🇸🇬 SG 15 [730]
+  type: vless
+  server: 47.84.226.221
+  port: '443'
+  udp: true
+  uuid: 49b91402-f8e3-4390-9d7b-b7eddc2684a4
+  flow: xtls-rprx-vision
+  servername: www.samsung.com
+  tls: true
+  reality-opts:
+    public-key: gVQsvRtzd77zlvKW4Gk0dAOJNPRa7cfN1-jVe_AJ8Bo
+    short-id: e1c483f9d4437d42
+  client-fingerprint: firefox
+- name: 🇸🇬 SG 16 [731]
+  type: vless
+  server: 156.59.254.122
+  port: '443'
+  udp: true
+  uuid: 35c12d8c-1bcd-48b1-a0fa-fa49e2bea388
+  flow: xtls-rprx-vision
+  servername: www.apple.com
+  tls: true
+  reality-opts:
+    public-key: 0ff63cqYj-fTKZIwTYYiDecJe94zck8C-eNozU_MtSY
+    short-id: d52e40c2a77db5ce
+  client-fingerprint: chrome
+- name: 🇸🇬 SG 17 [732]
+  type: vless
+  server: 149.88.106.72
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+- name: 🇸🇬 SG 18 [739]
+  type: vless
+  server: 206.206.78.36
+  port: '443'
+  udp: true
+  uuid: e3f0c894-0f76-4683-a751-6a93da8fd14d
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: UOLfRKeEoVxkp-APTF2OlvFkKSoiR2mWzUuhSWxcVmQ
+    short-id: 133a3f10a1581047
+  client-fingerprint: chrome
+- name: 🇸🇬 SG 19 [759]
+  type: vless
+  server: 134.185.81.5
+  port: '47881'
+  udp: true
+  uuid: 59b203b2-b1bc-4e9c-a9e5-ccb8f691bf72
+  flow: xtls-rprx-vision
+  servername: www.tesla.com
+  tls: true
+  reality-opts:
+    public-key: 6XmXX1QXGodmtqU37Zx9CDHnCnPtonRdq8ieLmt__g4
+    short-id: 38d72071
+  client-fingerprint: firefox
+- name: 🇸🇬 SG 20 [807]
+  type: vless
+  server: my-kajang-01.822997.xyz
+  port: '50022'
+  udp: true
+  uuid: 31860780-52e5-4778-883f-899b6a478a0e
+  flow: xtls-rprx-vision
+  servername: apple.com
+  tls: true
+  reality-opts:
+    public-key: o6_4HHC06qJ9MF1Yzion8DfUR61ssZHD1OfQ0vIfPGs
+    short-id: 0e27c135
+  client-fingerprint: chrome
+- name: 🇸🇬 SG 21 [855]
+  type: vless
+  server: my-kajang-01.822997.xyz
+  port: '50022'
+  udp: true
+  uuid: 31860780-52e5-4778-883f-899b6a478a0e
+  flow: xtls-rprx-vision
+  servername: apple.com
+  tls: true
+  reality-opts:
+    public-key: o6_4HHC06qJ9MF1Yzion8DfUR61ssZHD1OfQ0vIfPGs
+    short-id: 0e27c135
+  client-fingerprint: firefox
+- name: 🇸🇬 SG 22 [1021]
+  type: vless
+  server: 140.245.113.33
+  port: '443'
+  udp: true
+  uuid: f4ca59b2-767d-3425-8dfc-95a96a0e6802
+  flow: xtls-rprx-vision
+  servername: learn.microsoft.com
+  tls: true
+  reality-opts:
+    public-key: tF9nKF6amexok5wKbieQ2QRKQI5_ZTFE6MUj1hUBBkY
+    short-id: c940a3b6d60b8611
+  client-fingerprint: chrome
+- name: 🇸🇬 SG 23 [1023]
+  type: vless
+  server: 103.106.229.177
+  port: '21002'
+  udp: true
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+  servername: www.cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: d9a6b52e98121db2
+  client-fingerprint: chrome
+- name: 🇸🇬 SG 24 [1026]
+  type: vless
+  server: 103.106.229.177
+  port: '21004'
+  udp: true
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+  servername: www.cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: 4e0418d648f86141
+  client-fingerprint: chrome
+- name: 🇸🇬 SG 25 [1029]
+  type: vless
+  server: 103.106.229.177
+  port: '21001'
+  udp: true
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+  servername: www.cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: a51c3ccb2320024a
+  client-fingerprint: chrome
+- name: 🇸🇬 SG 26 [1033]
+  type: vless
+  server: 103.106.229.177
+  port: '21003'
+  udp: true
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+  servername: www.cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: f3602a3a1cf928b7
+  client-fingerprint: chrome
+- name: 🇸🇬 SG 27 [1047]
+  type: vless
+  server: 103.106.229.177
+  port: '21004'
+  udp: true
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+  servername: www.cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: 4e0418d648f86141
+  client-fingerprint: chrome
+- name: 🇸🇬 SG 28 [1116]
+  type: vless
+  server: 510.150333.xyz
+  port: '21004'
+  udp: true
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+  servername: www.cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: 4e0418d648f86141
+  client-fingerprint: chrome
+- name: 🇸🇬 SG 29 [1120]
+  type: vless
+  server: 510.150333.xyz
+  port: '21002'
+  udp: true
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+  servername: www.cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: d9a6b52e98121db2
+  client-fingerprint: random
+- name: 🇸🇬 SG 30 [1131]
+  type: vless
+  server: 510.150333.xyz
+  port: '21004'
+  udp: true
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+  servername: www.cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: 4e0418d648f86141
+  client-fingerprint: random
+- name: 🇸🇬 SG 31 [1133]
+  type: vless
+  server: 510.150333.xyz
+  port: '21003'
+  udp: true
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+  servername: www.cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: f3602a3a1cf928b7
+  client-fingerprint: random
+- name: 🇸🇬 SG 32 [1135]
+  type: vless
+  server: 510.150333.xyz
+  port: '21001'
+  udp: true
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+  servername: www.cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: a51c3ccb2320024a
+  client-fingerprint: random
+- name: 🇸🇬 SG 33 [967]
+  type: vless
+  server: 45.77.241.190
+  port: '8441'
+  uuid: 3011e40c-228f-4f2e-9dbf-5b256887e071
+  servername: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
+- name: 🇸🇬 SG 34 [1308]
+  type: vless
+  server: cdn.plumstatic.com
+  port: '443'
+  udp: true
+  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+  servername: cdn.plumstatic.com
+  tls: true
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: cdn.plumstatic.com
+- name: 🇸🇬 SG 35 [537]
+  type: vmess
+  server: 149.88.23.207
+  port: '18000'
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇸🇬 SG 36 [540]
+  type: vmess
+  server: 149.88.23.207
+  port: '18000'
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇸🇬 SG 37 [544]
+  type: vmess
+  server: 149.88.23.202
+  port: '18000'
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇸🇬 SG 38 [548]
+  type: vmess
+  server: 149.88.23.202
+  port: '18000'
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇸🇬 SG 39 [710]
+  type: vmess
+  server: 149.88.107.51
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+- name: 🇸🇬 SG 40 [715]
+  type: vmess
+  server: 149.88.107.51
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇸🇬 SG 41 [718]
+  type: vmess
+  server: 149.88.107.51
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 SG 42 [742]
+  type: vmess
+  server: 149.88.107.51
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: 149.88.107.51
+  skip-cert-verify: true
+- name: 🇸🇬 SG 43 [545]
+  type: ss
+  server: 149.88.106.74
+  port: '19999'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬 SG 44 [555]
+  type: ss
+  server: 149.88.106.73
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬 SG 45 [559]
+  type: ss
+  server: 149.88.107.74
+  port: '19999'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬 SG 46 [572]
+  type: ss
+  server: leviko-sg8131.shopingggg.ir
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬 SG 47 [717]
+  type: ss
+  server: 68.183.227.236
+  port: '8080'
+  udp: true
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 SG 48 [718]
+  type: ss
+  server: 128.1.186.73
+  port: '8080'
+  udp: true
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 SG 49 [720]
+  type: ss
+  server: 68.183.235.122
+  port: '8080'
+  udp: true
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 SG 50 [723]
+  type: ss
+  server: 68.183.235.240
+  port: '8080'
+  udp: true
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 SG 51 [724]
+  type: ss
+  server: 68.183.227.4
+  port: '8080'
+  udp: true
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 SG 52 [727]
+  type: ss
+  server: 128.199.172.224
+  port: '8080'
+  udp: true
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 SG 53 [728]
+  type: ss
+  server: 68.183.227.45
+  port: '8080'
+  udp: true
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 SG 54 [734]
+  type: ss
+  server: 128.1.186.132
+  port: '8080'
+  udp: true
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇭🇰 HK 01 [645]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%253a%252f%252ft.me%252fwangcai2%25e2%2581%25bf%25c3%259f
+  skip-cert-verify: true
+- name: 🇭🇰 HK 02 [646]
+  type: hysteria2
+  server: 202.146.222.174
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fwangcai2
+  skip-cert-verify: true
+- name: 🇭🇰 HK 03 [647]
+  type: hysteria2
+  server: 202.146.222.174
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: 202.146.222.174
+  skip-cert-verify: true
+- name: 🇭🇰 HK 04 [648]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇭🇰 HK 05 [648]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: google.com
+  skip-cert-verify: true
+- name: 🇭🇰 HK 06 [648]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fwangcai2%c3%b0%c2%9f%c2%87
+  skip-cert-verify: true
+- name: 🇭🇰 HK 07 [648]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%253a%252f%252ft.me%252fwangcai2%25e2%2581%25bf%25c3%259f%25c2%25ab%25e2%2581%25bf%25c3%259f
+  skip-cert-verify: true
+- name: 🇭🇰 HK 08 [648]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fwangcai2%c3%bc%c3%a1%c2%ae%c3%bc%c3%a1
+  skip-cert-verify: true
+- name: 🇭🇰 HK 09 [649]
+  type: hysteria2
+  server: 202.146.222.54
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-hk-004.fastervpn.world
+  skip-cert-verify: true
+- name: 🇭🇰 HK 10 [649]
+  type: hysteria2
+  server: 202.146.222.174
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%253a%252f%252ft.me%252fwangcai2
+  skip-cert-verify: true
+- name: 🇭🇰 HK 11 [649]
+  type: hysteria2
+  server: 202.146.222.174
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%253a%252f%252ft.me%252foneclickvpnkeys
+  skip-cert-verify: true
+- name: 🇭🇰 HK 12 [649]
+  type: hysteria2
+  server: 202.146.222.174
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%253a%252f%252ft.me%252fwangcai2%25f0%259f%2587%25a8%25f0%259f%2587%25b3
+  skip-cert-verify: true
+- name: 🇭🇰 HK 13 [649]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/wangcai2üá®üá
+  skip-cert-verify: true
+- name: 🇭🇰 HK 14 [649]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%253a%252f%252ft.me%252fwangcai2%25d1%2580%25d2%25b9%25d2%25af%25d1%2591%25d1%2580%25d2%25b9%25d2%25af%25d1%2596
+  skip-cert-verify: true
+- name: 🇭🇰 HK 15 [651]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: css.rbxcdn.com
+  skip-cert-verify: true
+- name: 🇭🇰 HK 16 [651]
+  type: hysteria2
+  server: 202.146.222.174
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/wangcai2🇨🇳
+  skip-cert-verify: true
+- name: 🇭🇰 HK 17 [652]
+  type: hysteria2
+  server: 202.146.222.89
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/clashv8🇨🇳
+  skip-cert-verify: true
+- name: 🇭🇰 HK 18 [652]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fwangcai2%c3%bc%c3%a1
+  skip-cert-verify: true
+- name: 🇭🇰 HK 19 [653]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/wangcai2рҹүҹү
+  skip-cert-verify: true
+- name: 🇭🇰 HK 20 [654]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fwangcai2%d1%80%d2%b9%d2%af%d1%80%d2%b9%d2%af
+  skip-cert-verify: true
+- name: 🇭🇰 HK 21 [654]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fwangcai2%d1%80%d2%b9%d2%af
+  skip-cert-verify: true
+- name: 🇭🇰 HK 22 [655]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/wangcai2
+  skip-cert-verify: true
+- name: 🇭🇰 HK 23 [656]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/wangcai2рҹүёрҹүі
+  skip-cert-verify: true
+- name: 🇭🇰 HK 24 [657]
+  type: hysteria2
+  server: 202.146.222.174
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: t.me
+  skip-cert-verify: true
+- name: 🇭🇰 HK 25 [658]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fwangcai2%d1%80%d2%b9%d2%af%d2%b9%d2%af
+  skip-cert-verify: true
+- name: 🇭🇰 HK 26 [659]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/wangcai2рҹү
+  skip-cert-verify: true
+- name: 🇭🇰 HK 27 [660]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fwangcai2%e2%81%bf%c3%9f
+  skip-cert-verify: true
+- name: 🇭🇰 HK 28 [661]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fwangcai2%ef%bf%bd%ef%bf%bd%ef%bf%bd%ef%bf%bd
+  skip-cert-verify: true
+- name: 🇭🇰 HK 29 [661]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fwangcai2%ef%bf%bd%ef%bf%bd
+  skip-cert-verify: true
+- name: 🇭🇰 HK 30 [664]
+  type: hysteria2
+  server: 202.146.222.174
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/oneclickvpnkeys
+  skip-cert-verify: true
+- name: 🇭🇰 HK 31 [665]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: "https://t.me/wangcai2ð\x9F\x87¨ð\x9F\x87³"
+  skip-cert-verify: true
+- name: 🇭🇰 HK 32 [665]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: "https://t.me/wangcai2ð\x9F\x87"
+  skip-cert-verify: true
+- name: 🇭🇰 HK 33 [665]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: t.me
+  skip-cert-verify: true
+- name: 🇭🇰 HK 34 [666]
+  type: hysteria2
+  server: 202.146.222.174
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/wangcai2
+  skip-cert-verify: true
+- name: 🇭🇰 HK 35 [667]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fwangcai2%ef%a3%bf%c3%bc%c3%a1%c2%ae%ef%a3%bf%c3%bc%c3%a1%e2%89%a5
+  skip-cert-verify: true
+- name: 🇭🇰 HK 36 [667]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%253a%252f%252ft.me%252fwangcai2%25e2%2589%25a1%25c6%2592%25c3%25a7
+  skip-cert-verify: true
+- name: 🇭🇰 HK 37 [667]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/wangcai2ð¨ð³
+  skip-cert-verify: true
+- name: 🇭🇰 HK 38 [667]
+  type: hysteria2
+  server: 202.146.222.174
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  skip-cert-verify: true
+- name: 🇭🇰 HK 39 [668]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https3a2f2ft.me2fwangcai2efa3bfc3bcc3a1
+  skip-cert-verify: true
+- name: 🇭🇰 HK 40 [669]
+  type: hysteria2
+  server: 202.146.222.174
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/WangCai2🇨🇳
+  skip-cert-verify: true
+- name: 🇭🇰 HK 41 [669]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vk.com
+  skip-cert-verify: true
+- name: 🇭🇰 HK 42 [669]
+  type: hysteria2
+  server: 202.146.222.89
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fclashv8%f0%9f%87%a8%f0%9f%87%b3
+  skip-cert-verify: true
+- name: 🇭🇰 HK 43 [671]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: 202.146.222.29
+  skip-cert-verify: true
+- name: 🇭🇰 HK 44 [671]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/wangcai2≡ƒç¿≡ƒç│
+  skip-cert-verify: true
+- name: 🇭🇰 HK 45 [672]
+  type: hysteria2
+  server: 202.146.222.89
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: t.me
+  skip-cert-verify: true
+- name: 🇭🇰 HK 46 [672]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fwangcai2%c3%b0%c2%a8%c3%b0%c2%b3
+  skip-cert-verify: true
+- name: 🇭🇰 HK 47 [673]
+  type: hysteria2
+  server: 202.146.222.89
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: 202.146.222.89
+  skip-cert-verify: true
+- name: 🇭🇰 HK 48 [673]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: "https://t.me/wangcai2ð\x9F\x87ð\x9F\x87"
+  skip-cert-verify: true
+- name: 🇭🇰 HK 49 [673]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fwangcai2%c3%b0%c2%9f%c2%87%c3%b0%c2%9f%c2%87
+  skip-cert-verify: true
+- name: 🇭🇰 HK 50 [673]
+  type: hysteria2
+  server: 202.146.222.89
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%253a%252f%252ft.me%252fclashv8%25f0%259f%2587%25a8%25f0%259f%2587%25b3
+  skip-cert-verify: true
+- name: 🇭🇰 HK 51 [673]
+  type: hysteria2
+  server: 202.146.222.174
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: 'off'
+  skip-cert-verify: true
+- name: 🇭🇰 HK 52 [673]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/wangcai2��
+  skip-cert-verify: true
+- name: 🇭🇰 HK 53 [675]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fwangcai2%ef%a3%bf%c3%bc%c3%a1
+  skip-cert-verify: true
+- name: 🇭🇰 HK 54 [677]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fwangcai2%ef%a3%bf%c3%bc%c3%a1%ef%a3%bf%c3%bc%c3%a1
+  skip-cert-verify: true
+- name: 🇭🇰 HK 55 [677]
+  type: hysteria2
+  server: 202.146.222.89
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  skip-cert-verify: true
+- name: 🇭🇰 HK 56 [678]
+  type: hysteria2
+  server: 202.146.222.89
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fclashv8%5cu0001f1e8%5cu0001f1f3
+  skip-cert-verify: true
+- name: 🇭🇰 HK 57 [678]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/wangcai2�
+  skip-cert-verify: true
+- name: 🇭🇰 HK 58 [678]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fwangcai2%ef%bf%bd
+  skip-cert-verify: true
+- name: 🇭🇰 HK 59 [678]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%253a%252f%252ft.me%252fwangcai2%25ef%25a3%25bf%25c3%25bc%25c3%25a1
+  skip-cert-verify: true
+- name: 🇭🇰 HK 60 [679]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/WangCai2🇨🇳
+  skip-cert-verify: true
+- name: 🇭🇰 HK 61 [679]
+  type: hysteria2
+  server: 202.146.222.89
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vk.com
+  skip-cert-verify: true
+- name: 🇭🇰 HK 62 [681]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fwangcai2%e2%89%a1%c6%92%c3%a7
+  skip-cert-verify: true
+- name: 🇭🇰 HK 63 [683]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/wangcai2üáüá
+  skip-cert-verify: true
+- name: 🇭🇰 HK 64 [683]
+  type: hysteria2
+  server: 202.146.222.174
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2foneclickvpnkeys
+  skip-cert-verify: true
+- name: 🇭🇰 HK 65 [683]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fwangcai2%c3%b0%5cx9f%5cx87%c2%a8%c3%b0%5cx9f%5cx87%c2%b3
+  skip-cert-verify: true
+- name: 🇭🇰 HK 66 [685]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/wangcai2üá
+  skip-cert-verify: true
+- name: 🇭🇰 HK 67 [685]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fwangcai2%e2%81%bf%c3%9f%c2%ab%e2%81%bf%c3%9f
+  skip-cert-verify: true
+- name: 🇭🇰 HK 68 [685]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fwangcai2%e2%89%a1%c6%92%c3%a7%c2%bf%e2%89%a1%c6%92%c3%a7%e2%94%82
+  skip-cert-verify: true
+- name: 🇭🇰 HK 69 [685]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fwangcai2%d1%80%d2%b9%d2%af%d1%91%d1%80%d2%b9%d2%af%d1%96
+  skip-cert-verify: true
+- name: 🇭🇰 HK 70 [686]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/wangcai2üá®üá≥
+  skip-cert-verify: true
+- name: 🇭🇰 HK 71 [686]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: httpst.mewangcai2
+  skip-cert-verify: true
+- name: 🇭🇰 HK 72 [688]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fwangcai2%c3%b0%c2%9f%c2%87%c2%a8%c3%b0%c2%9f%c2%87%c2%b3
+  skip-cert-verify: true
+- name: 🇭🇰 HK 73 [688]
+  type: hysteria2
+  server: 202.146.222.89
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/clashv8\u0001f1e8\u0001f1f3
+  skip-cert-verify: true
+- name: 🇭🇰 HK 74 [688]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fwangcai2
+  skip-cert-verify: true
+- name: 🇭🇰 HK 75 [688]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/wangcai2üá
+  skip-cert-verify: true
+- name: 🇭🇰 HK 76 [689]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/wangcai2🇨🇳
+  skip-cert-verify: true
+- name: 🇭🇰 HK 77 [689]
+  type: hysteria2
+  server: 202.146.222.89
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/clashv8
+  skip-cert-verify: true
+- name: 🇭🇰 HK 78 [689]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%25253a%25252f%25252ft.me%25252fwangcai2%2525ef%2525a3%2525bf%2525c3%2525bc%2525c3%2525a1
+  skip-cert-verify: true
+- name: 🇭🇰 HK 79 [691]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: whatsapp.com
+  skip-cert-verify: true
+- name: 🇭🇰 HK 80 [692]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/wangcai2����
+  skip-cert-verify: true
+- name: 🇭🇰 HK 81 [693]
+  type: hysteria2
+  server: 202.146.222.174
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fwangcai2%f0%9f%87%a8%f0%9f%87%b3
+  skip-cert-verify: true
+- name: 🇭🇰 HK 82 [696]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/wangcai2ôøωôøωôøωôøω
+  skip-cert-verify: true
+- name: 🇭🇰 HK 83 [698]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%253a%252f%252ft.me%252fwangcai2%25f0%259f%2587%25a8%25f0%259f%2587%25b3
+  skip-cert-verify: true
+- name: 🇭🇰 HK 84 [698]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: 'off'
+  skip-cert-verify: true
+- name: 🇭🇰 HK 85 [700]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: speedtest.tinkoff.ru
+  skip-cert-verify: true
+- name: 🇭🇰 HK 86 [707]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%253a%252f%252ft.me%252fwangcai2%25d1%2580%25d2%25b9%25d2%25af%25d1%2580%25d2%25b9%25d2%25af
+  skip-cert-verify: true
+- name: 🇭🇰 HK 87 [711]
+  type: hysteria2
+  server: 202.146.222.89
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: 'off'
+  skip-cert-verify: true
+- name: 🇭🇰 HK 88 [716]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/wangcai2рҹүрҹү
+  skip-cert-verify: true
+- name: 🇭🇰 HK 89 [723]
+  type: hysteria2
+  server: 203.198.86.142
+  port: '443'
+  password: bdf3e15e-c64c-11ea-82ef-f23c9164ca5d
+  sni: 72755f9b-tpneo0-tsdg75-tlhh.nw4.hyhuawei.com
+- name: 🇭🇰 HK 90 [723]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/wangcai2ⁿß
+  skip-cert-verify: true
+- name: 🇭🇰 HK 91 [736]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/wangcai2≡ƒç
+  skip-cert-verify: true
+- name: 🇭🇰 HK 92 [739]
+  type: hysteria2
+  server: 202.146.222.29
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/wangcai2ð\x9f\x87¨ð\x9f\x87³
+  skip-cert-verify: true
+- name: 🇭🇰 HK 93 [747]
+  type: hysteria2
+  server: vpn-hk-004.fastervpn.world
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-hk-004.fastervpn.world
+  skip-cert-verify: true
+- name: 🇭🇰 HK 94 [781]
+  type: hysteria2
+  server: ca150a01-tmm5c0-twjnjx-1q9g2.nw4.hyhuawei.com
+  port: '443'
+  password: 9d80dd14-ac44-11ee-a116-f23c9164ca5d
+  sni: ca150a01-tmm5c0-twjnjx-1q9g2.nw4.hyhuawei.com
+  skip-cert-verify: true
+- name: 🇭🇰 HK 95 [782]
+  type: hysteria2
+  server: 28e6f67c-tpsyo0-tqgocx-1plv4.nw4.hyhuawei.com
+  port: '443'
+  password: 28213b50-7ed5-11ee-add6-f23c91369f2d
+  sni: 28e6f67c-tpsyo0-tqgocx-1plv4.nw4.hyhuawei.com
+  skip-cert-verify: true
+- name: 🇭🇰 HK 96 [797]
+  type: hysteria2
+  server: 5192c2e2-tpsyo0-tr7ru7-141tv.nw4.hyhuawei.com
+  port: '443'
+  password: bd77bfe8-e0f3-11ec-bd7c-f23c913c8d2b
+  skip-cert-verify: true
+- name: 🇭🇰 HK 97 [805]
+  type: hysteria2
+  server: 5192c2e2-tpsyo0-tr7ru7-141tv.nw4.hyhuawei.com
+  port: '443'
+  password: bd77bfe8-e0f3-11ec-bd7c-f23c913c8d2b
+  sni: 5192c2e2-tpsyo0-tr7ru7-141tv.nw4.hyhuawei.com
+- name: 🇭🇰 HK 98 [858]
+  type: hysteria2
+  server: 07f4cef4-tpsyo0-tsvp7t-1kcpe.nw4.hyhuawei.com
+  port: '443'
+  password: 3f514ea2-4662-11ed-a8bf-f23c91cfbbc9
+  sni: 07f4cef4-tpsyo0-tsvp7t-1kcpe.nw4.hyhuawei.com
+  skip-cert-verify: true
+- name: 🇭🇰 HK 99 [873]
+  type: hysteria2
+  server: cf4ac191-tpsyo0-ts3rye-mrtr.nw4.hyhuawei.com
+  port: '443'
+  password: 28a8a4d0-3e02-11eb-a8bf-f23c91cfbbc9
+  sni: cf4ac191-tpsyo0-ts3rye-mrtr.nw4.hyhuawei.com
+- name: 🇭🇰 HK 100 [935]
+  type: hysteria2
+  server: 24.233.8.109
+  port: '443'
+  password: 8294f130408299df8cab08c80bf6f819
+  sni: www.bing.com
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: c8827ab99e316c5bd414e21afa915ddf
+- name: 🇭🇰 HK 101 [651]
+  type: trojan
+  server: 218.102.165.5
+  port: '16706'
+  udp: true
+  password: 2229a0db-0fc1-4523-bc85-94c1c8dd3b83
+  sni: hk05-z.ylxblkyndjj.sbs
+  skip-cert-verify: true
+- name: 🇭🇰 HK 102 [658]
+  type: vless
+  server: 210.0.244.253
+  port: '443'
+  udp: true
+  uuid: 4f802645-ef89-4ad4-8bb9-92304a7dafe5
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: LoQ94tKxPFGwG_q9BaiNK8M4O0Hgal7ypDq_k7ViWk4
+    short-id: ccbf79e34616
+  client-fingerprint: chrome
+- name: 🇭🇰 HK 103 [1014]
+  type: vless
+  server: 103.238.227.211
+  port: '21004'
+  udp: true
+  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
+  servername: www.cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
+    short-id: 2f34703f16523c80
+  client-fingerprint: chrome
+- name: 🇭🇰 HK 104 [1022]
+  type: vless
+  server: 103.238.227.211
+  port: '21002'
+  udp: true
+  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
+  servername: www.cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
+    short-id: f0e6a8bb98db3efd
+  client-fingerprint: firefox
+- name: 🇭🇰 HK 105 [1026]
+  type: vless
+  server: 103.238.227.211
+  port: '21001'
+  udp: true
+  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
+  servername: www.cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
+    short-id: b6dfd5c750351c57
+  client-fingerprint: chrome
+- name: 🇭🇰 HK 106 [1064]
+  type: vless
+  server: 103.238.227.211
+  port: '21003'
+  udp: true
+  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
+  servername: www.cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
+    short-id: eb9539689690d35c
+  client-fingerprint: chrome
+- name: 🇭🇰 HK 107 [928]
+  type: vmess
+  server: 156.245.232.239
+  port: '35043'
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇹🇼 TW 02 [574]
+  type: hysteria2
+  server: 103.115.109.49
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  skip-cert-verify: true
+- name: 🇹🇼 TW 03 [575]
+  type: hysteria2
+  server: 103.115.109.49
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fwangcai2%f0%9f%87%a8%f0%9f%87%b3
+  skip-cert-verify: true
+- name: 🇹🇼 TW 04 [576]
+  type: hysteria2
+  server: 103.115.109.49
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%253a%252f%252ft.me%252fwangcai2
+  skip-cert-verify: true
+- name: 🇹🇼 TW 05 [578]
+  type: hysteria2
+  server: 103.115.109.49
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a
+  skip-cert-verify: true
+- name: 🇹🇼 TW 06 [579]
+  type: hysteria2
+  server: 160.187.100.109
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: 127.0.0.1
+  skip-cert-verify: true
+- name: 🇹🇼 TW 07 [579]
+  type: hysteria2
+  server: vpn-tw-002.fastervpn.world
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: whatsapp.com
+  skip-cert-verify: true
+- name: 🇹🇼 TW 08 [580]
+  type: hysteria2
+  server: vpn-tw-002.fastervpn.world
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: t.me
+  skip-cert-verify: true
+- name: 🇹🇼 TW 09 [580]
+  type: hysteria2
+  server: 103.115.109.49
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2foneclickvpnkeys
+  skip-cert-verify: true
+- name: 🇹🇼 TW 10 [581]
+  type: hysteria2
+  server: 103.115.109.49
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: t.me
+  skip-cert-verify: true
+- name: 🇹🇼 TW 11 [582]
+  type: hysteria2
+  server: 103.115.109.49
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/WangCai2🇨🇳
+  skip-cert-verify: true
+- name: 🇹🇼 TW 12 [582]
+  type: hysteria2
+  server: vpn-tw-002.fastervpn.world
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: google.com
+  skip-cert-verify: true
+- name: 🇹🇼 TW 13 [584]
+  type: hysteria2
+  server: 103.115.109.49
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: 103.115.109.49
+  skip-cert-verify: true
+- name: 🇹🇼 TW 14 [584]
+  type: hysteria2
+  server: vpn-tw-002.fastervpn.world
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-tw-002.fastervpn.world%5cu0026insecure%3d1%5cu0026allowinsecure%3d1
+  skip-cert-verify: true
+- name: 🇹🇼 TW 15 [587]
+  type: hysteria2
+  server: 103.115.109.49
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/WangCai2
+  skip-cert-verify: true
+- name: 🇹🇼 TW 16 [588]
+  type: hysteria2
+  server: 103.115.109.49
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/oneclickvpnkeys
+  skip-cert-verify: true
+- name: 🇹🇼 TW 17 [589]
+  type: hysteria2
+  server: 103.115.109.49
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/wangcai2
+  skip-cert-verify: true
+- name: 🇹🇼 TW 18 [596]
+  type: hysteria2
+  server: 160.187.100.109
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-tw-002.fastervpn.world
+  skip-cert-verify: true
+- name: 🇹🇼 TW 19 [597]
+  type: hysteria2
+  server: 103.115.109.49
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: 'https:'
+  skip-cert-verify: true
+- name: 🇹🇼 TW 20 [597]
+  type: hysteria2
+  server: 103.115.109.49
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%25253a
+  skip-cert-verify: true
+- name: 🇹🇼 TW 21 [601]
+  type: hysteria2
+  server: vpn-tw-002.fastervpn.world
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: css.rbxcdn.com
+  skip-cert-verify: true
+- name: 🇹🇼 TW 22 [604]
+  type: hysteria2
+  server: vpn-tw-002.fastervpn.world
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: 127.0.0.1
+  skip-cert-verify: true
+- name: 🇹🇼 TW 23 [604]
+  type: hysteria2
+  server: vpn-tw-002.fastervpn.world
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-tw-002.fastervpn.world\u0026insecure=1\u0026allowinsecure=1
+  skip-cert-verify: true
+- name: 🇹🇼 TW 24 [605]
+  type: hysteria2
+  server: vpn-tw-002.fastervpn.world
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-tw-002.fastervpn.world
+  skip-cert-verify: true
+- name: 🇹🇼 TW 25 [605]
+  type: hysteria2
+  server: 103.115.109.49
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%253a%252f%252ft.me%252fwangcai2%25f0%259f%2587%25a8%25f0%259f%2587%25b3
+  skip-cert-verify: true
+- name: 🇹🇼 TW 26 [606]
+  type: hysteria2
+  server: 103.115.109.49
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: 'off'
+  skip-cert-verify: true
+- name: 🇹🇼 TW 27 [607]
+  type: hysteria2
+  server: 160.187.100.109
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: 'off'
+  skip-cert-verify: true
+- name: 🇹🇼 TW 28 [608]
+  type: hysteria2
+  server: 160.187.100.109
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: 160.187.100.109
+  skip-cert-verify: true
+- name: 🇹🇼 TW 29 [609]
+  type: hysteria2
+  server: vpn-tw-002.fastervpn.world
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: 'off'
+  skip-cert-verify: true
+- name: 🇹🇼 TW 30 [615]
+  type: hysteria2
+  server: 103.115.109.49
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/wangcai2🇨🇳
+  skip-cert-verify: true
+- name: 🇹🇼 TW 31 [617]
+  type: hysteria2
+  server: vpn-tw-002.fastervpn.world
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇹🇼 TW 32 [623]
+  type: hysteria2
+  server: 103.115.109.49
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fwangcai2
+  skip-cert-verify: true
+- name: 🇹🇼 TW 33 [626]
+  type: hysteria2
+  server: 103.115.109.49
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https
+  skip-cert-verify: true
+- name: 🇹🇼 TW 34 [627]
+  type: hysteria2
+  server: vpn-tw-002.fastervpn.world
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-tw-002.fastervpn.world%255cu0026insecure%253d1%255cu0026allowinsecure%253d1
+  skip-cert-verify: true
+- name: 🇹🇼 TW 35 [627]
+  type: hysteria2
+  server: 103.115.109.49
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%253a
+  skip-cert-verify: true
+- name: 🇹🇼 TW 36 [632]
+  type: hysteria2
+  server: vpn-tw-002.fastervpn.world
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: speedtest.tinkoff.ru
+  skip-cert-verify: true
+- name: 🇹🇼 TW 37 [633]
+  type: hysteria2
+  server: vpn-tw-002.fastervpn.world
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  skip-cert-verify: true
+- name: 🇹🇼 TW 38 [635]
+  type: hysteria2
+  server: 160.187.100.109
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  skip-cert-verify: true
+- name: 🇹🇼 TW 39 [638]
+  type: hysteria2
+  server: vpn-tw-002.fastervpn.world
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vk.com
+  skip-cert-verify: true
+- name: 🇹🇼 TW 40 [575]
+  type: vless
+  server: 103.246.219.152
+  port: '443'
+  udp: true
+  uuid: 6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35
+  flow: xtls-rprx-vision
+  servername: www.apple.com
+  tls: true
+  reality-opts:
+    public-key: QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg
+    short-id: 5524f861c3b5d537
+  client-fingerprint: firefox
+- name: 🇹🇼 TW 41 [700]
+  type: vless
+  server: sky1.tw.fastline0927.com
+  port: '443'
+  uuid: 6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35
+  flow: xtls-rprx-vision
+  servername: www.apple.com
+  tls: true
+  reality-opts:
+    public-key: QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg
+    short-id: 5524f861c3b5d537
+  client-fingerprint: chrome
+- name: 🇳🇱 NL 02 [529]
+  type: hysteria2
+  server: 171.22.183.158
+  port: '42848'
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  sni: 171.22.183.158
+- name: 🇫🇷 FR 01 [550]
+  type: hysteria2
+  server: 13.36.234.11
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: 'off'
+  skip-cert-verify: true
+- name: 🇫🇷 FR 02 [551]
+  type: hysteria2
+  server: 62.210.7.139
+  port: '60111'
+  password: github.com/Alvin9999-newpac/fanqiang
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇫🇷 FR 03 [578]
+  type: hysteria2
+  server: vpn-fr-001.fastervpn.world
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-fr-001.fastervpn.world
+  skip-cert-verify: true
+- name: 🇩🇪 DE 07 [603]
+  type: hysteria2
+  server: 179.61.138.145
+  port: '36264'
+  password: vPNJey
+  sni: de2.jey.cc.cd
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+- name: 🇦🇪 AE 04 [617]
+  type: hysteria2
+  server: 128.254.186.163
+  port: '13337'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  sni: mother-earth.fyi
+  skip-cert-verify: true
+- name: 🇨🇭 CH 01 [626]
+  type: hysteria2
+  server: 140.238.213.114
+  port: '50160'
+  password: 84a506ca5aca505696a454d828420b3f
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇨🇭 CH 02 [629]
+  type: hysteria2
+  server: 152.67.75.161
+  port: '443'
+  password: 3a702d4d1de4949005d8431220e040fb
+  sni: www.bing.com
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: c13f29db6a638ad2b211b9ce2669ef27
+- name: 🇬🇧 GB 03 [657]
+  type: hysteria2
+  server: 132.243.167.204
+  port: '443'
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  sni: ch.alderfield.apruxdomain.xyz
+- name: 🇦🇪 AE 05 [659]
+  type: hysteria2
+  server: 128.254.186.38
+  port: '13337'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  sni: mother-earth.fyi
+- name: 🇸🇪 SE 03 [698]
+  type: hysteria2
+  server: promo.betust.net
+  port: '443'
+  password: d4ca9415f0eac7897472e1e5b86d2e96
+  skip-cert-verify: true
+- name: 🇦🇪 AE 06 [700]
+  type: hysteria2
+  server: uk-tube-01.stre4m.net
+  port: '13337'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  sni: mother-earth.fyi
+  skip-cert-verify: true
+  alpn:
+  - h3
+- name: 🇦🇺 AU 01 [743]
+  type: hysteria2
+  server: 152.67.115.203
+  port: '443'
+  password: 633bc3be486b646190661ac2387c150a
+  sni: www.bing.com
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: 850a3fb1cd33a28f12d837578ae1a2e7
+- name: 🇵🇱 PL 01 [746]
+  type: hysteria2
+  server: 91.211.27.231
+  port: '42848'
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+- name: 🇮🇱 IL 01 [803]
+  type: hysteria2
+  server: 129.159.156.109
+  port: '50160'
+  password: f25f19f29ce3fb53a35bf1b35b452a43
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇦🇪 AE 07 [871]
+  type: hysteria2
+  server: 128.254.186.146
+  port: '13337'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  sni: 'off'
+  skip-cert-verify: true
+- name: 🇲🇾 MY 01 [1430]
+  type: trojan
+  server: 47.250.84.25
+  port: '443'
+  password: 5931134d1cde66bf83a54acdfebe7ab2
+  sni: moltbot.doctoroyy.net
+  skip-cert-verify: true
+- name: 🇩🇪 DE 08 [417]
+  type: vless
+  server: 169.40.42.168
+  port: '443'
+  udp: true
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  flow: xtls-rprx-vision
+  servername: yahoo.com
+  tls: true
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  client-fingerprint: chrome
+- name: 🇩🇪 DE 09 [422]
+  type: vless
+  server: 169.40.42.229
+  port: '443'
+  udp: true
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  flow: xtls-rprx-vision
+  servername: yahoo.com
+  tls: true
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  client-fingerprint: chrome
+- name: 🇵🇱 PL 02 [570]
+  type: vless
+  server: 191.44.118.152
+  port: '443'
+  udp: true
+  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
+  flow: xtls-rprx-vision
+  servername: node-de.webstealing.cc
+  tls: true
+  reality-opts:
+    public-key: 9-1h5QIACA5yQlzJDGh5ag_n4cvNhH4n6Ca2y3HDBjc
+    short-id: b07db271aacb7c23
+  client-fingerprint: firefox
+- name: 🇩🇪 DE 10 [577]
+  type: vless
+  server: 45.90.99.161
+  port: '443'
+  udp: true
+  uuid: e5827b6d-aa77-4ab8-a670-24193cfd1ec5
+  servername: de-modx.nodexphere.net
+  tls: true
+  reality-opts:
+    public-key: mvftK1HPHzpwowTw8ElAwf-GEECYx38GCTq4ihhEmAY
+    short-id: ''
+  client-fingerprint: firefox
+- name: 🇪🇸 ES 01 [582]
+  type: vless
+  server: 212.227.235.66
+  port: '2053'
+  udp: true
+  uuid: 06b21aa9-65fe-4896-b0b6-a72182e1ed8a
+  servername: www.apple.com
+  tls: true
+  reality-opts:
+    public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
+    short-id: 385366c80310403d
+  client-fingerprint: safari
+- name: 🇫🇷 FR 04 [589]
+  type: vless
+  server: 167.17.64.42
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: edge
+- name: 🇦🇪 AE 08 [598]
+  type: vless
+  server: 217.60.56.76
+  port: '8443'
+  udp: true
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  flow: xtls-rprx-vision
+  servername: maps.larchstatic.com
+  tls: true
+  reality-opts:
+    public-key: Z7M--MGYTA0aCYFr7hLafPyDxpNCagrCUh5Ra6ywHCI
+    short-id: 3fe053968bc3e763
+  client-fingerprint: firefox
+- name: 🇳🇱 NL 03 [600]
+  type: vless
+  server: 94.228.222.89
+  port: '443'
+  udp: true
+  uuid: 792adb6f-cf3d-0001-92a7-018295ec24e6
+  flow: xtls-rprx-vision
+  servername: key-master-saver.com
+  tls: true
+  reality-opts:
+    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+    short-id: 1c3e8241a8743df9
+  client-fingerprint: chrome
+- name: 🇩🇪 DE 11 [600]
+  type: vless
+  server: 163.245.42.56
+  port: '443'
+  udp: true
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  flow: xtls-rprx-vision
+  servername: mother-earth.fyi
+  tls: true
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: ''
+  client-fingerprint: chrome
+- name: 🇮🇹 IT 01 [604]
+  type: vless
+  server: 217.60.56.76
+  port: '8443'
+  udp: true
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  flow: xtls-rprx-vision
+  servername: maps.larchstatic.com
+  tls: true
+  reality-opts:
+    public-key: Z7M--MGYTA0aCYFr7hLafPyDxpNCagrCUh5Ra6ywHCI
+    short-id: 3fe053968bc3e763
+  client-fingerprint: firefox
+- name: 🇨🇭 CH 03 [617]
+  type: vless
+  server: 134.195.199.16
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇨🇭 CH 04 [617]
+  type: vless
+  server: 186.190.215.12
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: firefox
+- name: 🇨🇭 CH 05 [617]
+  type: vless
+  server: 23.166.88.229
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: ios
+- name: 🇸🇪 SE 04 [648]
+  type: vless
+  server: 62.93.166.155
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: firefox
+- name: 🇨🇭 CH 06 [656]
+  type: vless
+  server: 208.69.78.217
+  port: '2053'
+  udp: true
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
+  servername: www.apple.com
+  tls: true
+  reality-opts:
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+    short-id: e5bf7369f94cab43
+  client-fingerprint: edge
+- name: 🇵🇱 PL 03 [667]
+  type: vless
+  server: 153.56.231.249
+  port: '443'
+  udp: true
+  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+  servername: b1fca7g.pl11.hopnode.icu
+  tls: true
+  reality-opts:
+    public-key: IbrCHP5QoxtZUsiQ52wbZ2HRJqDLD5WErUHSFzCNWAQ
+    short-id: 761e084bfa7e0c78
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: 9de69a52a650
+- name: 🇩🇪 DE 12 [716]
+  type: vless
+  server: vde.b.qaz.it.com
+  port: '9543'
+  udp: true
+  uuid: 54b7761a-113d-4f4c-8552-95cf3e314f15
+  flow: xtls-rprx-vision
+  servername: storage.yandexcloud.net
+  tls: true
+  reality-opts:
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf
+  client-fingerprint: firefox
+- name: 🇩🇪 DE 13 [729]
+  type: vless
+  server: vde.b.qaz.it.com
+  port: '9543'
+  udp: true
+  uuid: a9b542bb-38ef-4cb4-9bba-0741f84222af
+  flow: xtls-rprx-vision
+  servername: storage.yandexcloud.net
+  tls: true
+  reality-opts:
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf
+  client-fingerprint: firefox
+- name: 🇬🇧 GB 04 [733]
+  type: vless
+  server: 46.250.250.149
+  port: '2053'
+  udp: true
+  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
+  servername: www.cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
+    short-id: 1ae3e2a180b2e0f8
+  client-fingerprint: edge
+- name: 🇨🇱 CL 01 [764]
+  type: vless
+  server: 155.181.43.62
+  port: '60702'
+  udp: true
+  uuid: 4193ba00-4edd-4d44-a36d-def1ef0b5b47
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU
+    short-id: 1f2519bb96e5589c
+  client-fingerprint: firefox
+- name: 🇬🇧 GB 05 [825]
+  type: vless
+  server: 46.250.240.80
+  port: '2053'
+  udp: true
+  uuid: f7fa5a16-1279-46ba-ac18-001b41884080
+  servername: www.cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
+    short-id: 3611e663b53177f2
+  client-fingerprint: edge
+- name: 🇸🇪 SE 05 [845]
+  type: vless
+  server: 6d0d3ct.se5.h1clayd.shop
+  port: '443'
+  udp: true
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  servername: 6d0d3ct.se5.h1clayd.shop
+  tls: true
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+  client-fingerprint: firefox
+- name: 🇮🇳 IN 01 [974]
+  type: vless
+  server: 194.61.31.126
+  port: '2053'
+  udp: true
+  uuid: 5417d0d9-ba23-42a1-9425-bba5567a85e3
+  servername: www.apple.com
+  tls: true
+  reality-opts:
+    public-key: 5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI
+    short-id: 83877c9bc8b1934e
+  client-fingerprint: random
+- name: 🇵🇱 PL 04 [999]
+  type: vless
+  server: d6ae3ft.pl4.nodegate.club
+  port: '443'
+  udp: true
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  flow: xtls-rprx-vision
+  servername: d6ae3ft.pl4.nodegate.club
+  tls: true
+  reality-opts:
+    public-key: Q5IWzeQE1M2PctmDG25MT_De3eMjeSryfUQR4mtsgw0
+    short-id: 187fa174c9540a27
+  client-fingerprint: firefox
+- name: 🇮🇳 IN 02 [1010]
+  type: vless
+  server: in.smrtai.top
+  port: '443'
+  udp: true
+  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
+  servername: www.cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
+    short-id: 6bdc8320
+  client-fingerprint: firefox
+- name: 🇮🇳 IN 03 [1042]
+  type: vless
+  server: in.smrtai.top
+  port: '443'
+  udp: true
+  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
+  servername: www.cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
+    short-id: 6bdc8320
+  client-fingerprint: chrome
+- name: 🇪🇸 ES 02 [1104]
+  type: vless
+  server: 145.249.109.248
+  port: '443'
+  udp: true
+  uuid: 85efb161-05b3-4329-a061-4a9acf11cd0c
+  flow: xtls-rprx-vision
+  servername: mcsp.67resserv67.info
+  tls: true
+  reality-opts:
+    public-key: gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4
+    short-id: 29455a3a790acbd0
+  client-fingerprint: firefox
+- name: 🇮🇳 IN 04 [1271]
+  type: vless
+  server: 178.212.35.198
+  port: '443'
+  udp: true
+  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
+  servername: www.cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
+    short-id: 6bdc8320
+  client-fingerprint: chrome
+- name: 🇫🇷 FR 05 [86]
+  type: vless
+  server: icook.tw
+  port: '8080'
+  uuid: f8f5d3a5-54bd-4f52-9759-137bdbf950db
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 23g-lively-resonance-96b9hsf.msc633k2.workers.dev
+- name: 🇫🇷 FR 06 [101]
+  type: vless
+  server: 188.114.98.0
+  port: '443'
+  uuid: 22424ee2-6fe3-42ca-9749-6d4c5a8acc82
+  servername: tn1r.eu.cc
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /id-pusat
+    headers:
+      Host: tn1r.eu.cc
+- name: 🇫🇷 FR 07 [105]
+  type: vless
+  server: 172.67.160.192
+  port: '443'
+  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
+  servername: nuclear.us.kg
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /free/103.101.153.32:443
+    headers:
+      Host: nuclear.us.kg
+- name: 🇫🇷 FR 08 [108]
+  type: vless
+  server: wangcai.cf.877774.xyz
+  port: '443'
+  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
+  servername: ex3r.qzz.io
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /sg-orcl
+    headers:
+      Host: ex3r.qzz.io
+- name: 🇫🇷 FR 09 [109]
+  type: vless
+  server: 104.21.14.232
+  port: '443'
+  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
+  servername: nuclear.us.kg
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /free/1.226.227.169:50001
+    headers:
+      Host: nuclear.us.kg
+- name: 🇫🇷 FR 10 [141]
+  type: vless
+  server: ld.235231.xyz
+  port: '443'
+  uuid: 65d3f9b3-d289-4a8e-9c87-90bba156de30
+  servername: ld.235231.xyz
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇫🇷 FR 11 [145]
+  type: vless
+  server: nuclear.us.kg
+  port: '443'
+  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
+  servername: nuclear.us.kg
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /free/1.226.227.169:50001
+    headers:
+      Host: nuclear.us.kg
+- name: 🇫🇷 FR 12 [211]
+  type: vless
+  server: 162.159.152.4
+  port: '443'
+  uuid: 8d42d29a-ed53-4684-a9ff-6b33826149de
+  servername: aio.eth0.dpdns.org
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /aioproxybot/94.23.144.99-2053
+    headers:
+      Host: aio.eth0.dpdns.org
+- name: 🇨🇦 CA 01 [302]
+  type: vless
+  server: 66.163.113.197
+  port: '443'
+  udp: true
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  servername: kuruish.org
+  tls: true
+  skip-cert-verify: true
+- name: 🇬🇧 GB 06 [408]
+  type: vless
+  server: 57.129.131.200
+  port: '4443'
+  udp: true
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+- name: 🇩🇪 DE 14 [441]
+  type: vless
+  server: 159.195.207.238
+  port: '49313'
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+- name: 🇳🇱 NL 04 [588]
+  type: vless
+  server: sc-thenetherlands2.09vpn.com
+  port: '80'
+  uuid: e73df646-1f62-41bf-8c50-653497d603d0
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: SC-TheNetherlands2.09vpn.com
+- name: 🇫🇮 FI 01 [656]
+  type: vless
+  server: 45.144.234.157
+  port: '14430'
+  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
+  network: ws
+  ws-opts:
+    headers:
+      Host: 45.144.234.157
+    path: /vless
+- name: 🇦🇺 AU 02 [672]
+  type: vless
+  server: 82.117.225.12
+  port: '443'
+  udp: true
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  servername: kuruish.org
+  tls: true
+  skip-cert-verify: true
+- name: 🇬🇧 GB 07 [706]
+  type: vless
+  server: 57.129.130.57
+  port: '52014'
+  uuid: 47ba5dc6-8961-48a0-8b54-f57ec524627a
+  servername: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
+- name: 🇨🇭 CH 07 [725]
+  type: vless
+  server: 138.124.86.230
+  port: '48115'
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  servername: 138-124-86-230.sslip.io
+  tls: true
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 138-124-86-230-sslip-io
+- name: 🇻🇳 VN 01 [735]
+  type: vless
+  server: 150.95.109.109
+  port: '2086'
+  uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
+- name: 🇨🇱 CL 02 [751]
+  type: vless
+  server: platform109.golnamakcert.top
+  port: '80'
+  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /platform109
+    headers:
+      Host: platform109.halalkhor.info
+- name: LK 01 [791]
+  type: vless
+  server: 8.6.112.86
+  port: '8080'
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: XX 01 [853]
+  type: vless
+  server: 104.18.37.228
+  port: '8080'
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    headers:
+      Host: free.nadun.store
+    path: /
+- name: 🇮🇳 IN 05 [981]
+  type: vless
+  server: 13.140.56.100
+  port: '14430'
+  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
+  network: ws
+  ws-opts:
+    headers:
+      Host: 13.140.56.100
+    path: /vless
+- name: 🇦🇪 AE 09 [1012]
+  type: vless
+  server: 84.235.244.108
+  port: '22573'
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  servername: uae.unixzone.us
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: uae.unixzone.us
+- name: 🇦🇪 AE 10 [1013]
+  type: vless
+  server: 95.174.68.188
+  port: '14430'
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  servername: 95.174.68.188
+  network: ws
+  ws-opts:
+    headers:
+      Host: 95.174.68.188
+    path: /vless
+- name: CY 02 [1091]
+  type: vless
+  server: 213.111.177.107
+  port: '443'
+  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
+  servername: vlso5.1d.mom
+  tls: true
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: vlso5.1d.mom
+    path: /fp=chrome
+- name: BY 01 [1368]
+  type: vless
+  server: 178.172.227.124
+  port: '10443'
+  uuid: 1af36694-b548-4b18-89a0-bc076eab4ed7
+- name: 🇨🇦 CA 02 [210]
+  type: vmess
+  server: 23.162.200.198
+  port: '18000'
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇨🇦 CA 03 [213]
+  type: vmess
+  server: 23.162.200.198
+  port: '18000'
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇨🇦 CA 04 [219]
+  type: vmess
+  server: 134.195.196.211
+  port: '18000'
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇨🇦 CA 05 [227]
+  type: vmess
+  server: 134.195.196.211
+  port: '18000'
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇨🇭 CH 08 [618]
+  type: vmess
+  server: 186.190.215.4
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 CA 06 [235]
+  type: ss
+  server: 51.222.141.125
+  port: '445'
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+- name: 🇨🇦 CA 07 [240]
+  type: ss
+  server: 134.195.198.163
+  port: '443'
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: PmCqK98WqhSC
+- name: 🇨🇦 CA 08 [269]
+  type: ss
+  server: 51.222.136.236
+  port: '8882'
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+- name: 🇨🇦 CA 09 [325]
+  type: ss
+  server: 137.184.174.93
+  port: '8080'
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇳🇱 NL 05 [402]
+  type: ss
+  server: 109.201.152.181
+  port: '443'
+  cipher: aes-128-cfb
+  password: shadowsocks
+- name: 🇳🇱 NL 06 [403]
+  type: ss
+  server: 151.241.19.29
+  port: '19999'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧 GB 08 [405]
+  type: ss
+  server: 66.163.117.245
+  port: '443'
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: n87cM0Lv7Y3T
+- name: 🇪🇸 ES 03 [406]
+  type: ss
+  server: 5.188.181.201
+  port: '9054'
+  cipher: aes-256-cfb
+  password: VcFuyXvND2yQWSFY
+- name: 🇬🇧 GB 09 [408]
+  type: ss
+  server: 198.244.202.215
+  port: '19999'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧 GB 10 [410]
+  type: ss
+  server: 185.176.206.9
+  port: '19999'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱 NL 07 [410]
+  type: ss
+  server: 151.241.19.36
+  port: '19999'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧 GB 11 [415]
+  type: ss
+  server: 142.202.51.22
+  port: '19999'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧 GB 12 [417]
+  type: ss
+  server: 38.114.120.221
+  port: '19999'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧 GB 13 [421]
+  type: ss
+  server: 141.98.101.178
+  port: '443'
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: 🇫🇷 FR 13 [427]
+  type: ss
+  server: 62.210.101.87
+  port: '19327'
+  udp: true
+  cipher: aes-128-gcm
+  password: RA8GRAWvNldIys+CmDluhEdSZKSFk0IQ
+- name: 🇩🇪 DE 15 [429]
+  type: ss
+  server: 47.254.175.2
+  port: '443'
+  udp: true
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇳🇱 NL 08 [431]
+  type: ss
+  server: 82.38.31.199
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 NL 09 [433]
+  type: ss
+  server: 82.38.31.217
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 NL 10 [433]
+  type: ss
+  server: 82.38.31.193
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇫🇷 FR 14 [433]
+  type: ss
+  server: 167.17.64.22
+  port: '19999'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧 GB 14 [433]
+  type: ss
+  server: 82.38.31.157
+  port: '8080'
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇳🇱 NL 11 [434]
+  type: ss
+  server: 82.38.31.215
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧 GB 15 [434]
+  type: ss
+  server: 82.38.31.48
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇩🇪 DE 16 [434]
+  type: ss
+  server: 35.158.143.139
+  port: '443'
+  udp: true
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇳🇱 NL 12 [435]
+  type: ss
+  server: 193.29.139.235
+  port: '443'
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇳🇱 NL 13 [435]
+  type: ss
+  server: 82.38.31.210
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇩🇪 DE 17 [435]
+  type: ss
+  server: 185.226.172.8
+  port: '8008'
+  cipher: aes-256-gcm
+  password: XKFKl2rULjIp74
+- name: 🇳🇱 NL 14 [436]
+  type: ss
+  server: 82.38.31.216
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇩🇪 DE 18 [436]
+  type: ss
+  server: 47.254.143.169
+  port: '443'
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇩🇪 DE 19 [436]
+  type: ss
+  server: 47.245.173.25
+  port: '443'
+  udp: true
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇳🇱 NL 15 [438]
+  type: ss
+  server: 82.38.31.203
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 NL 16 [440]
+  type: ss
+  server: 82.38.31.205
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 NL 17 [441]
+  type: ss
+  server: 193.29.139.132
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 NL 18 [441]
+  type: ss
+  server: 82.38.31.39
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇳🇱 NL 19 [442]
+  type: ss
+  server: 82.38.31.183
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 NL 20 [442]
+  type: ss
+  server: 82.38.31.202
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 NL 21 [442]
+  type: ss
+  server: 193.29.139.198
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 NL 22 [442]
+  type: ss
+  server: 193.29.139.223
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 NL 23 [443]
+  type: ss
+  server: 82.38.31.156
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇳🇱 NL 24 [443]
+  type: ss
+  server: 82.38.31.192
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 NL 25 [443]
+  type: ss
+  server: 82.38.31.185
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇫🇷 FR 15 [443]
+  type: ss
+  server: 167.17.64.175
+  port: '19999'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱 NL 26 [446]
+  type: ss
+  server: 82.38.31.201
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 NL 27 [446]
+  type: ss
+  server: 82.38.31.66
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇫🇷 FR 16 [446]
+  type: ss
+  server: 38.109.228.110
+  port: '19999'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱 NL 28 [447]
+  type: ss
+  server: 82.38.31.207
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 NL 29 [447]
+  type: ss
+  server: 82.38.31.204
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇫🇷 FR 17 [447]
+  type: ss
+  server: 23.162.152.245
+  port: '443'
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: ySGkGhr2sKHV
+- name: 🇳🇱 NL 30 [448]
+  type: ss
+  server: 82.38.31.190
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 NL 31 [448]
+  type: ss
+  server: 82.38.31.179
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 NL 32 [448]
+  type: ss
+  server: 82.38.31.62
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇫🇷 FR 18 [449]
+  type: ss
+  server: 23.162.152.22
+  port: '19999'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷 FR 19 [449]
+  type: ss
+  server: 167.17.64.27
+  port: '19999'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱 NL 33 [450]
+  type: ss
+  server: 82.38.31.191
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 NL 34 [450]
+  type: ss
+  server: 82.38.31.49
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇳🇱 NL 35 [451]
+  type: ss
+  server: 82.38.31.46
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇳🇱 NL 36 [451]
+  type: ss
+  server: 82.38.31.184
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 NL 37 [452]
+  type: ss
+  server: 82.38.31.182
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇫🇷 FR 20 [453]
+  type: ss
+  server: 79.137.99.183
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱 NL 38 [454]
+  type: ss
+  server: 82.38.31.194
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 NL 39 [455]
+  type: ss
+  server: 82.38.31.189
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 NL 40 [456]
+  type: ss
+  server: 82.38.31.213
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 NL 41 [456]
+  type: ss
+  server: 193.29.139.168
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: QCXDxuDlTTMD7jtgHUjIoj
+- name: 🇳🇱 NL 42 [456]
+  type: ss
+  server: 82.38.31.61
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇬🇧 GB 16 [456]
+  type: ss
+  server: 91.208.92.90
+  port: '15343'
+  udp: true
+  cipher: aes-128-gcm
+  password: yqWPkuDaKytvuT0OgJ7LxJemuc3KaEdS
+- name: 🇳🇱 NL 43 [457]
+  type: ss
+  server: 82.38.31.214
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 NL 44 [457]
+  type: ss
+  server: 82.38.31.195
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 NL 45 [457]
+  type: ss
+  server: 82.38.31.162
+  port: '443'
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇳🇱 NL 46 [457]
+  type: ss
+  server: 82.38.31.211
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 NL 47 [457]
+  type: ss
+  server: 193.29.139.234
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: 4a2rfixophdjffa8KVA4Aa
+- name: 🇳🇱 NL 48 [458]
+  type: ss
+  server: 82.38.31.35
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇳🇱 NL 49 [458]
+  type: ss
+  server: 82.38.31.200
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 NL 50 [458]
+  type: ss
+  server: 82.38.31.181
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 NL 51 [461]
+  type: ss
+  server: 82.38.31.208
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇫🇷 FR 21 [462]
+  type: ss
+  server: 172.99.189.142
+  port: '19999'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇭 CH 09 [462]
+  type: ss
+  server: 79.127.184.75
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇭 CH 10 [463]
+  type: ss
+  server: 23.166.88.189
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 IT 02 [468]
+  type: ss
+  server: 202.50.253.72
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 IT 03 [468]
+  type: ss
+  server: 202.50.253.63
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱 NL 52 [470]
+  type: ss
+  server: 82.38.31.206
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇮🇹 IT 04 [473]
+  type: ss
+  server: 202.50.253.54
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇭 CH 11 [473]
+  type: ss
+  server: 186.190.215.251
+  port: '19999'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇭 CH 12 [474]
+  type: ss
+  server: 23.166.88.127
+  port: '19999'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 IT 05 [474]
+  type: ss
+  server: 202.50.253.36
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 IT 06 [475]
+  type: ss
+  server: 202.50.253.99
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 IT 07 [476]
+  type: ss
+  server: 202.50.253.90
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 IT 08 [477]
+  type: ss
+  server: 202.50.253.27
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱 NL 53 [477]
+  type: ss
+  server: 82.38.31.47
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇸🇪 SE 06 [477]
+  type: ss
+  server: 138.199.55.243
+  port: '19999'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 IT 09 [479]
+  type: ss
+  server: 202.50.253.45
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇵🇱 PL 05 [480]
+  type: ss
+  server: 217.30.10.44
+  port: '9063'
+  cipher: aes-256-cfb
+  password: aQqJbtwFGcCCaeL3
+- name: 🇵🇱 PL 06 [480]
+  type: ss
+  server: 217.30.10.44
+  port: '9006'
+  cipher: aes-256-cfb
+  password: FAdUvMJUq5vDgKEq
+- name: 🇵🇱 PL 07 [482]
+  type: ss
+  server: 217.30.10.44
+  port: '9062'
+  cipher: aes-256-cfb
+  password: tkhHVxxfM2QErBWe
+- name: 🇵🇱 PL 08 [482]
+  type: ss
+  server: 217.30.10.44
+  port: '9071'
+  cipher: aes-256-cfb
+  password: mENfxTFQpRKKh4As
+- name: 🇵🇱 PL 09 [482]
+  type: ss
+  server: 217.30.10.44
+  port: '9099'
+  cipher: aes-256-cfb
+  password: 7heRqkPG3hg4UnRm
+- name: 🇮🇹 IT 10 [483]
+  type: ss
+  server: 202.50.253.81
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇵🇱 PL 10 [483]
+  type: ss
+  server: 217.30.10.44
+  port: '9076'
+  cipher: aes-256-cfb
+  password: S2zDyyPcmZN2h8EC
+- name: 🇳🇱 NL 54 [484]
+  type: ss
+  server: 82.38.31.212
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇦🇹 AT 01 [484]
+  type: ss
+  server: 152.53.1.57
+  port: '8388'
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+- name: 🇳🇱 NL 55 [490]
+  type: ss
+  server: 82.38.31.187
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇪🇸 ES 04 [498]
+  type: ss
+  server: 108.181.121.170
+  port: '443'
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
+- name: 🇦🇹 AT 02 [502]
+  type: ss
+  server: 82.110.60.9
+  port: '19999'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱 NL 56 [503]
+  type: ss
+  server: 82.38.31.186
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇨🇦 CA 10 [503]
+  type: ss
+  server: 51.222.155.32
+  port: '5003'
+  cipher: aes-256-gcm
+  password: g5MeD6Ft3CWlJId
+- name: 🇮🇹 IT 11 [510]
+  type: ss
+  server: 185.164.175.81
+  port: '19999'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇭 CH 13 [516]
+  type: ss
+  server: 79.127.184.104
+  port: '19999'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇬 BG 01 [527]
+  type: ss
+  server: 213.183.63.60
+  port: '9054'
+  cipher: aes-256-cfb
+  password: VcFuyXvND2yQWSFY
+- name: 🇳🇱 NL 57 [528]
+  type: ss
+  server: 193.29.139.147
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 NL 58 [541]
+  type: ss
+  server: 82.38.31.180
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: LT 01 [544]
+  type: ss
+  server: 195.238.126.20
+  port: '9086'
+  cipher: aes-256-cfb
+  password: 37Z4TFCYhfxcpc9Q
+- name: LT 02 [546]
+  type: ss
+  server: 195.238.126.20
+  port: '9045'
+  cipher: aes-256-cfb
+  password: Lp27rqyJq72bZsqX
+- name: LT 03 [548]
+  type: ss
+  server: 195.238.126.20
+  port: '9002'
+  cipher: aes-256-cfb
+  password: b8KkNDjEd5QqFyRm
+- name: LT 04 [550]
+  type: ss
+  server: 195.238.126.20
+  port: '9008'
+  cipher: aes-256-cfb
+  password: y9VURyNzJWNRYEGQ
+- name: LT 05 [550]
+  type: ss
+  server: 195.238.126.20
+  port: '9011'
+  cipher: aes-256-cfb
+  password: M3t2ZEQcMGRWBjRa
+- name: 🇧🇬 BG 02 [555]
+  type: ss
+  server: 213.183.63.60
+  port: '9061'
+  cipher: aes-256-cfb
+  password: 4R3hUfZ2FHhDmNcP
+- name: 🇵🇱 PL 11 [559]
+  type: ss
+  server: 217.30.10.44
+  port: '9042'
+  cipher: aes-256-cfb
+  password: S7KwUu7yBy58S3Ga
+- name: 🇨🇭 CH 14 [575]
+  type: ss
+  server: leviko-ch5435.shopingggg.ir
+  port: '443'
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: ncIkubmoDGslAA
+- name: 🇬🇧 GB 17 [595]
+  type: ss
+  server: 141.98.101.181
+  port: '443'
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: LV 01 [597]
+  type: ss
+  server: 185.135.86.175
+  port: '9017'
+  cipher: aes-256-cfb
+  password: HAVAdE3nXhqA5nHp
+- name: LV 02 [598]
+  type: ss
+  server: 185.135.86.175
+  port: '9094'
+  cipher: aes-256-cfb
+  password: rpgbNnU9rDDU4aWZ
+- name: LV 03 [600]
+  type: ss
+  server: 185.135.86.175
+  port: '9082'
+  cipher: aes-256-cfb
+  password: 45xgMgm386pjWjTx
+- name: LV 04 [602]
+  type: ss
+  server: 185.135.86.175
+  port: '9033'
+  cipher: aes-256-cfb
+  password: UTJA57ypk2XKQpnm
+- name: 🇬🇧 GB 18 [602]
+  type: ss
+  server: 146.70.61.18
+  port: '8080'
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: LV 05 [603]
+  type: ss
+  server: 185.135.86.175
+  port: '9007'
+  cipher: aes-256-cfb
+  password: kSPmvwdFzGMMW5pY
+- name: LV 06 [603]
+  type: ss
+  server: 185.135.86.175
+  port: '9034'
+  cipher: aes-256-cfb
+  password: Yg4MbdXFQ9HFFVY6
+- name: 🇧🇬 BG 03 [605]
+  type: ss
+  server: 213.183.63.60
+  port: '9085'
+  cipher: aes-256-cfb
+  password: 9ej82EKe2gq7gLAM
+- name: 🇬🇧 GB 19 [606]
+  type: ss
+  server: 146.70.61.37
+  port: '8080'
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: LV 07 [609]
+  type: ss
+  server: 185.135.86.175
+  port: '9086'
+  cipher: aes-256-cfb
+  password: 37Z4TFCYhfxcpc9Q
+- name: 🇩🇪 DE 20 [611]
+  type: ss
+  server: 47.254.171.1
+  port: '443'
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: LV 08 [616]
+  type: ss
+  server: 185.135.86.175
+  port: '9068'
+  cipher: aes-256-cfb
+  password: mwgRg9hRq3b4Qnwb
+- name: 🇨🇦 CA 11 [657]
+  type: ss
+  server: 138.197.141.58
+  port: '8080'
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇮🇹 IT 12 [684]
+  type: ss
+  server: 91.201.65.122
+  port: '9065'
+  cipher: aes-256-cfb
+  password: PeHSHm5SqEjBuEXE
+- name: 🇮🇹 IT 13 [685]
+  type: ss
+  server: 91.201.65.122
+  port: '9039'
+  cipher: aes-256-cfb
+  password: qYEN5HX4JKeVCdEC
+- name: 🇮🇹 IT 14 [708]
+  type: ss
+  server: 91.201.65.122
+  port: '9053'
+  cipher: aes-256-cfb
+  password: SBM7R883jBmnqe6C
+- name: 🇮🇹 IT 15 [713]
+  type: ss
+  server: 91.201.65.122
+  port: '9092'
+  cipher: aes-256-cfb
+  password: TyNkGmp9hs6eGpDK
+- name: 🇮🇹 IT 16 [716]
+  type: ss
+  server: 91.201.65.122
+  port: '9070'
+  cipher: aes-256-cfb
+  password: bf7v334KKDV3YDhH
+- name: 🇮🇹 IT 17 [742]
+  type: ss
+  server: 91.201.65.122
+  port: '9059'
+  cipher: aes-256-cfb
+  password: 9XwYyZsK8SNzQDtY
+- name: 🇳🇱 NL 59 [773]
+  type: ss
+  server: 82.38.31.219
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇩🇪 DE 21 [843]
+  type: ss
+  server: 57.129.113.16
+  port: '8388'
+  cipher: chacha20-ietf-poly1305
+  password: NcAXc0UZI6yQJE1p8QmOv8
+- name: 🇿🇦 ZA 01 [931]
+  type: ss
+  server: 102.37.156.224
+  port: '443'
+  cipher: chacha20-ietf-poly1305
+  password: aduB9HGxQHjA2SBMRjkHX6
+- name: 🇿🇦 ZA 02 [934]
+  type: ss
+  server: 139.84.247.164
+  port: '8388'
+  cipher: chacha20-ietf-poly1305
+  password: tfAcRikawhNoZAhu
+- name: 🇿🇦 ZA 03 [950]
+  type: ss
+  server: 102.133.165.160
+  port: '16233'
+  cipher: chacha20-ietf-poly1305
+  password: Xsy8Ox4yOV3xLlpxtjzs3X
+- name: 🇳🇱 NL 60 [953]
+  type: ss
+  server: 82.38.31.218
+  port: '8080'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇨🇦 CA 12 [955]
+  type: ss
+  server: 51.222.12.127
+  port: '445'
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+- name: 🇩🇪 DE 22 [1001]
+  type: ss
+  server: 47.254.183.65
+  port: '443'
+  udp: true
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇩🇪 DE 23 [1150]
+  type: ss
+  server: 47.254.170.95
+  port: '443'
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇨🇦 CA 13 [1204]
+  type: ss
+  server: 51.79.64.198
+  port: '8119'
+  cipher: aes-256-gcm
+  password: cdBIDV42DCwnfIN
+- name: 🇲🇽 MX 01 [372]
+  type: socks5
+  server: 94.194.165.32
+  port: '62000'
+  username: QyVdo5ks
+  password: lcFa8dTH
+  skip-cert-verify: true
+- name: 🇲🇽 MX 02 [396]
+  type: socks5
+  server: 72.57.228.87
+  port: '62000'
+  username: UBXich0K
+  password: VvUAFi2E
+  skip-cert-verify: true
+- name: 🇲🇽 MX 03 [409]
+  type: socks5
+  server: 72.57.228.30
+  port: '62000'
+  username: UBXich0K
+  password: VvUAFi2E
+  skip-cert-verify: true
+- name: 🇮🇩 ID 01 [1192]
+  type: socks5
+  server: 202.155.99.212
+  port: '62000'
+  username: gebHTLF6
+  password: APJ7RmY9
+  skip-cert-verify: true
+- name: 🇹🇭 TH 01 [1327]
+  type: socks5
+  server: 103.14.164.202
+  port: '42000'
+  username: route164JIa2CBPxfy
+  password: VAwyJQX0iKMJiyCw5UVK9wGH
+  skip-cert-verify: true
+- name: 🇳🇱 NL 61 [690]
+  type: http
+  server: 84.17.47.148
+  port: '9002'
+  udp: true
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: 🇳🇱 NL 62 [708]
+  type: http
+  server: 84.17.47.147
+  port: '9002'
+  udp: true
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: 🇳🇱 NL 63 [711]
+  type: http
+  server: 84.17.47.125
+  port: '9002'
+  udp: true
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: 🇳🇱 NL 64 [795]
+  type: http
+  server: 82.196.9.7
+  port: '443'
+  username: testuser1
+  password: e4b72b531a2d10900519
+  tls: true
+  skip-cert-verify: true
+- name: 🇷🇴 RO 01 [960]
+  type: http
+  server: 193.176.84.26
+  port: '9002'
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: 🇷🇴 RO 02 [967]
+  type: http
+  server: 193.176.84.23
+  port: '9002'
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: 🇷🇴 RO 03 [976]
+  type: http
+  server: 193.176.84.19
+  port: '9002'
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - 🇺🇸 US 01 [703]
+  - 🇺🇸 US 02 [1010]
+  - 🇰🇷 KR 01 [660]
+  - 🇰🇷 KR 02 [707]
+  - 🇯🇵 JP 01 [541]
+  - 🇯🇵 JP 02 [524]
+  - 🇸🇬 SG 01 [713]
+  - 🇸🇬 SG 02 [1034]
+  - 🇹🇼 TW 01 [598]
+  - 🇩🇪 DE 01 [615]
+  - 🇦🇪 AE 01 [673]
+  - 🇩🇪 DE 02 [779]
+  - 🇬🇧 GB 01 [597]
+  - 🇦🇪 AE 02 [625]
+  - 🇷🇺 RU 01 [629]
+  - 🇦🇪 AE 03 [640]
+  - 🇸🇪 SE 01 [727]
+  - 🇸🇪 SE 02 [752]
+  - 🇳🇱 NL 01 [762]
+  - 🇬🇧 GB 02 [889]
+  - IE 01 [900]
+  - 🇹🇷 TR 01 [991]
+  - 🇩🇪 DE 03 [1151]
+  - SC 01 [1209]
+  - 🇩🇪 DE 04 [1263]
+  - CY 01 [1342]
+  - SC 02 [626]
+  - 🇩🇪 DE 05 [436]
+  - 🇩🇪 DE 06 [1153]
+  - 🇺🇸 US 03 [60]
+  - 🇺🇸 US 04 [64]
+  - 🇺🇸 US 05 [65]
+  - 🇺🇸 US 06 [67]
+  - 🇺🇸 US 07 [97]
+  - 🇺🇸 US 08 [98]
+  - 🇺🇸 US 09 [102]
+  - 🇺🇸 US 10 [234]
+  - 🇺🇸 US 11 [331]
+  - 🇺🇸 US 12 [1130]
+  - 🇺🇸 US 13 [54]
+  - 🇺🇸 US 14 [62]
+  - 🇺🇸 US 15 [84]
+  - 🇺🇸 US 16 [100]
+  - 🇺🇸 US 17 [52]
+  - 🇺🇸 US 18 [53]
+  - 🇺🇸 US 19 [54]
+  - 🇺🇸 US 20 [56]
+  - 🇺🇸 US 21 [58]
+  - 🇺🇸 US 22 [63]
+  - 🇺🇸 US 23 [67]
+  - 🇺🇸 US 24 [74]
+  - 🇺🇸 US 25 [104]
+  - 🇺🇸 US 26 [119]
+  - 🇺🇸 US 27 [225]
+  - 🇺🇸 US 28 [227]
+  - 🇺🇸 US 29 [239]
+  - 🇺🇸 US 30 [249]
+  - 🇺🇸 US 31 [250]
+  - 🇺🇸 US 32 [265]
+  - 🇺🇸 US 33 [266]
+  - 🇺🇸 US 34 [272]
+  - 🇺🇸 US 35 [274]
+  - 🇺🇸 US 36 [276]
+  - 🇺🇸 US 37 [291]
+  - 🇺🇸 US 38 [347]
+  - 🇺🇸 US 39 [361]
+  - 🇺🇸 US 40 [369]
+  - 🇺🇸 US 41 [373]
+  - 🇺🇸 US 42 [588]
+  - 🇺🇸 US 43 [72]
+  - 🇺🇸 US 44 [110]
+  - 🇺🇸 US 45 [131]
+  - 🇺🇸 US 46 [134]
+  - 🇺🇸 US 47 [139]
+  - 🇺🇸 US 48 [97]
+  - 🇺🇸 US 49 [98]
+  - 🇺🇸 US 50 [100]
+  - 🇺🇸 US 51 [102]
+  - 🇺🇸 US 52 [102]
+  - 🇺🇸 US 53 [112]
+  - 🇺🇸 US 54 [116]
+  - 🇺🇸 US 55 [116]
+  - 🇺🇸 US 56 [143]
+  - 🇺🇸 US 57 [146]
+  - 🇺🇸 US 58 [148]
+  - 🇺🇸 US 59 [166]
+  - 🇺🇸 US 60 [168]
+  - 🇺🇸 US 61 [169]
+  - 🇺🇸 US 62 [169]
+  - 🇺🇸 US 63 [171]
+  - 🇺🇸 US 64 [180]
+  - 🇺🇸 US 65 [186]
+  - 🇺🇸 US 66 [186]
+  - 🇺🇸 US 67 [186]
+  - 🇺🇸 US 68 [187]
+  - 🇺🇸 US 69 [187]
+  - 🇺🇸 US 70 [187]
+  - 🇺🇸 US 71 [191]
+  - 🇺🇸 US 72 [192]
+  - 🇺🇸 US 73 [192]
+  - 🇺🇸 US 74 [192]
+  - 🇺🇸 US 75 [192]
+  - 🇺🇸 US 76 [192]
+  - 🇺🇸 US 77 [193]
+  - 🇺🇸 US 78 [193]
+  - 🇺🇸 US 79 [193]
+  - 🇺🇸 US 80 [193]
+  - 🇺🇸 US 81 [194]
+  - 🇺🇸 US 82 [194]
+  - 🇺🇸 US 83 [194]
+  - 🇺🇸 US 84 [194]
+  - 🇺🇸 US 85 [195]
+  - 🇺🇸 US 86 [195]
+  - 🇺🇸 US 87 [196]
+  - 🇺🇸 US 88 [196]
+  - 🇺🇸 US 89 [198]
+  - 🇺🇸 US 90 [198]
+  - 🇺🇸 US 91 [198]
+  - 🇺🇸 US 92 [199]
+  - 🇺🇸 US 93 [199]
+  - 🇺🇸 US 94 [200]
+  - 🇺🇸 US 95 [206]
+  - 🇺🇸 US 96 [207]
+  - 🇺🇸 US 97 [207]
+  - 🇺🇸 US 98 [208]
+  - 🇺🇸 US 99 [210]
+  - 🇺🇸 US 100 [210]
+  - 🇺🇸 US 101 [210]
+  - 🇺🇸 US 102 [211]
+  - 🇺🇸 US 103 [211]
+  - 🇺🇸 US 104 [212]
+  - 🇺🇸 US 105 [213]
+  - 🇺🇸 US 106 [213]
+  - 🇺🇸 US 107 [213]
+  - 🇺🇸 US 108 [214]
+  - 🇺🇸 US 109 [214]
+  - 🇺🇸 US 110 [214]
+  - 🇺🇸 US 111 [215]
+  - 🇺🇸 US 112 [216]
+  - 🇺🇸 US 113 [217]
+  - 🇺🇸 US 114 [217]
+  - 🇺🇸 US 115 [217]
+  - 🇺🇸 US 116 [217]
+  - 🇺🇸 US 117 [218]
+  - 🇺🇸 US 118 [219]
+  - 🇺🇸 US 119 [220]
+  - 🇺🇸 US 120 [220]
+  - 🇺🇸 US 121 [221]
+  - 🇺🇸 US 122 [221]
+  - 🇺🇸 US 123 [221]
+  - 🇺🇸 US 124 [222]
+  - 🇺🇸 US 125 [222]
+  - 🇺🇸 US 126 [222]
+  - 🇺🇸 US 127 [222]
+  - 🇺🇸 US 128 [222]
+  - 🇺🇸 US 129 [223]
+  - 🇺🇸 US 130 [223]
+  - 🇺🇸 US 131 [224]
+  - 🇺🇸 US 132 [225]
+  - 🇺🇸 US 133 [225]
+  - 🇺🇸 US 134 [225]
+  - 🇺🇸 US 135 [225]
+  - 🇺🇸 US 136 [226]
+  - 🇺🇸 US 137 [228]
+  - 🇺🇸 US 138 [229]
+  - 🇺🇸 US 139 [231]
+  - 🇺🇸 US 140 [232]
+  - 🇺🇸 US 141 [232]
+  - 🇺🇸 US 142 [234]
+  - 🇺🇸 US 143 [234]
+  - 🇺🇸 US 144 [236]
+  - 🇺🇸 US 145 [236]
+  - 🇺🇸 US 146 [236]
+  - 🇺🇸 US 147 [239]
+  - 🇺🇸 US 148 [243]
+  - 🇺🇸 US 149 [244]
+  - 🇺🇸 US 150 [246]
+  - 🇺🇸 US 151 [249]
+  - 🇺🇸 US 152 [249]
+  - 🇺🇸 US 153 [981]
+  - 🇺🇸 US 154 [1129]
+  - 🇺🇸 US 155 [1168]
+  - 🇺🇸 US 156 [42]
+  - 🇺🇸 US 157 [48]
+  - 🇺🇸 US 158 [48]
+  - 🇺🇸 US 159 [49]
+  - 🇺🇸 US 160 [50]
+  - 🇺🇸 US 161 [51]
+  - 🇺🇸 US 162 [55]
+  - 🇺🇸 US 163 [72]
+  - 🇺🇸 US 164 [77]
+  - 🇺🇸 US 165 [80]
+  - 🇺🇸 US 166 [89]
+  - 🇺🇸 US 167 [93]
+  - 🇺🇸 US 168 [95]
+  - 🇺🇸 US 169 [115]
+  - 🇺🇸 US 170 [137]
+  - 🇺🇸 US 171 [139]
+  - 🇺🇸 US 172 [139]
+  - 🇺🇸 US 173 [139]
+  - 🇺🇸 US 174 [141]
+  - 🇺🇸 US 175 [144]
+  - 🇺🇸 US 176 [144]
+  - 🇺🇸 US 177 [145]
+  - 🇺🇸 US 178 [145]
+  - 🇺🇸 US 179 [147]
+  - 🇺🇸 US 180 [147]
+  - 🇺🇸 US 181 [148]
+  - 🇺🇸 US 182 [161]
+  - 🇺🇸 US 183 [162]
+  - 🇺🇸 US 184 [164]
+  - 🇺🇸 US 185 [165]
+  - 🇺🇸 US 186 [166]
+  - 🇺🇸 US 187 [167]
+  - 🇺🇸 US 188 [168]
+  - 🇺🇸 US 189 [168]
+  - 🇺🇸 US 190 [169]
+  - 🇺🇸 US 191 [169]
+  - 🇺🇸 US 192 [170]
+  - 🇺🇸 US 193 [171]
+  - 🇺🇸 US 194 [173]
+  - 🇺🇸 US 195 [176]
+  - 🇺🇸 US 196 [178]
+  - 🇺🇸 US 197 [178]
+  - 🇺🇸 US 198 [182]
+  - 🇺🇸 US 199 [182]
+  - 🇺🇸 US 200 [185]
+  - 🇺🇸 US 201 [187]
+  - 🇺🇸 US 202 [191]
+  - 🇺🇸 US 203 [194]
+  - 🇺🇸 US 204 [197]
+  - 🇺🇸 US 205 [200]
+  - 🇺🇸 US 206 [202]
+  - 🇺🇸 US 207 [203]
+  - 🇺🇸 US 208 [205]
+  - 🇺🇸 US 209 [210]
+  - 🇺🇸 US 210 [211]
+  - 🇺🇸 US 211 [222]
+  - 🇺🇸 US 212 [250]
+  - 🇺🇸 US 213 [251]
+  - 🇺🇸 US 214 [265]
+  - 🇺🇸 US 215 [265]
+  - 🇺🇸 US 216 [273]
+  - 🇺🇸 US 217 [342]
+  - 🇺🇸 US 218 [423]
+  - 🇺🇸 US 219 [469]
+  - 🇺🇸 US 220 [601]
+  - 🇺🇸 US 221 [1182]
+  - 🇺🇸 US 222 [178]
+  - 🇺🇸 US 223 [425]
+  - 🇺🇸 US 224 [58]
+  - 🇺🇸 US 225 [59]
+  - 🇺🇸 US 226 [67]
+  - 🇺🇸 US 227 [75]
+  - 🇺🇸 US 228 [439]
+  - 🇰🇷 KR 03 [602]
+  - 🇰🇷 KR 04 [620]
+  - 🇰🇷 KR 05 [628]
+  - 🇰🇷 KR 06 [633]
+  - 🇰🇷 KR 07 [634]
+  - 🇰🇷 KR 08 [634]
+  - 🇰🇷 KR 09 [638]
+  - 🇰🇷 KR 10 [638]
+  - 🇰🇷 KR 11 [639]
+  - 🇰🇷 KR 12 [672]
+  - 🇰🇷 KR 13 [681]
+  - 🇰🇷 KR 14 [717]
+  - 🇰🇷 KR 15 [749]
+  - 🇰🇷 KR 16 [836]
+  - 🇰🇷 KR 17 [1028]
+  - 🇰🇷 KR 18 [1095]
+  - 🇰🇷 KR 19 [1267]
+  - 🇰🇷 KR 20 [1359]
+  - 🇰🇷 KR 21 [638]
+  - 🇰🇷 KR 22 [723]
+  - 🇰🇷 KR 23 [509]
+  - 🇰🇷 KR 24 [522]
+  - 🇰🇷 KR 25 [632]
+  - 🇰🇷 KR 26 [551]
+  - 🇰🇷 KR 27 [951]
+  - 🇯🇵 JP 03 [451]
+  - 🇯🇵 JP 04 [454]
+  - 🇯🇵 JP 05 [454]
+  - 🇯🇵 JP 06 [529]
+  - 🇯🇵 JP 07 [653]
+  - 🇯🇵 JP 08 [707]
+  - 🇯🇵 JP 09 [723]
+  - 🇯🇵 JP 10 [490]
+  - 🇯🇵 JP 11 [585]
+  - 🇯🇵 JP 12 [453]
+  - 🇯🇵 JP 13 [453]
+  - 🇯🇵 JP 14 [762]
+  - 🇯🇵 JP 15 [1301]
+  - 🇯🇵 JP 16 [341]
+  - 🇯🇵 JP 17 [341]
+  - 🇯🇵 JP 18 [342]
+  - 🇯🇵 JP 19 [342]
+  - 🇯🇵 JP 20 [343]
+  - 🇯🇵 JP 21 [343]
+  - 🇯🇵 JP 22 [343]
+  - 🇯🇵 JP 23 [344]
+  - 🇯🇵 JP 24 [344]
+  - 🇯🇵 JP 25 [345]
+  - 🇯🇵 JP 26 [345]
+  - 🇯🇵 JP 27 [346]
+  - 🇯🇵 JP 28 [347]
+  - 🇯🇵 JP 29 [348]
+  - 🇯🇵 JP 30 [352]
+  - 🇯🇵 JP 31 [360]
+  - 🇯🇵 JP 32 [363]
+  - 🇯🇵 JP 33 [548]
+  - 🇯🇵 JP 34 [558]
+  - 🇯🇵 JP 35 [559]
+  - 🇯🇵 JP 36 [559]
+  - 🇯🇵 JP 37 [562]
+  - 🇯🇵 JP 38 [562]
+  - 🇯🇵 JP 39 [757]
+  - 🇯🇵 JP 40 [763]
+  - 🇯🇵 JP 41 [764]
+  - 🇯🇵 JP 42 [768]
+  - 🇯🇵 JP 43 [833]
+  - 🇯🇵 JP 44 [962]
+  - 🇯🇵 JP 45 [970]
+  - 🇯🇵 JP 46 [971]
+  - 🇯🇵 JP 47 [993]
+  - 🇯🇵 JP 48 [1000]
+  - 🇯🇵 JP 49 [1002]
+  - 🇯🇵 JP 50 [1009]
+  - 🇯🇵 JP 51 [1107]
+  - 🇯🇵 JP 52 [847]
+  - 🇸🇬 SG 03 [720]
+  - 🇸🇬 SG 04 [750]
+  - 🇸🇬 SG 05 [753]
+  - 🇸🇬 SG 06 [755]
+  - 🇸🇬 SG 07 [784]
+  - 🇸🇬 SG 08 [793]
+  - 🇸🇬 SG 09 [803]
+  - 🇸🇬 SG 10 [832]
+  - 🇸🇬 SG 11 [731]
+  - 🇸🇬 SG 12 [719]
+  - 🇸🇬 SG 13 [720]
+  - 🇸🇬 SG 14 [721]
+  - 🇸🇬 SG 15 [730]
+  - 🇸🇬 SG 16 [731]
+  - 🇸🇬 SG 17 [732]
+  - 🇸🇬 SG 18 [739]
+  - 🇸🇬 SG 19 [759]
+  - 🇸🇬 SG 20 [807]
+  - 🇸🇬 SG 21 [855]
+  - 🇸🇬 SG 22 [1021]
+  - 🇸🇬 SG 23 [1023]
+  - 🇸🇬 SG 24 [1026]
+  - 🇸🇬 SG 25 [1029]
+  - 🇸🇬 SG 26 [1033]
+  - 🇸🇬 SG 27 [1047]
+  - 🇸🇬 SG 28 [1116]
+  - 🇸🇬 SG 29 [1120]
+  - 🇸🇬 SG 30 [1131]
+  - 🇸🇬 SG 31 [1133]
+  - 🇸🇬 SG 32 [1135]
+  - 🇸🇬 SG 33 [967]
+  - 🇸🇬 SG 34 [1308]
+  - 🇸🇬 SG 35 [537]
+  - 🇸🇬 SG 36 [540]
+  - 🇸🇬 SG 37 [544]
+  - 🇸🇬 SG 38 [548]
+  - 🇸🇬 SG 39 [710]
+  - 🇸🇬 SG 40 [715]
+  - 🇸🇬 SG 41 [718]
+  - 🇸🇬 SG 42 [742]
+  - 🇸🇬 SG 43 [545]
+  - 🇸🇬 SG 44 [555]
+  - 🇸🇬 SG 45 [559]
+  - 🇸🇬 SG 46 [572]
+  - 🇸🇬 SG 47 [717]
+  - 🇸🇬 SG 48 [718]
+  - 🇸🇬 SG 49 [720]
+  - 🇸🇬 SG 50 [723]
+  - 🇸🇬 SG 51 [724]
+  - 🇸🇬 SG 52 [727]
+  - 🇸🇬 SG 53 [728]
+  - 🇸🇬 SG 54 [734]
+  - 🇭🇰 HK 01 [645]
+  - 🇭🇰 HK 02 [646]
+  - 🇭🇰 HK 03 [647]
+  - 🇭🇰 HK 04 [648]
+  - 🇭🇰 HK 05 [648]
+  - 🇭🇰 HK 06 [648]
+  - 🇭🇰 HK 07 [648]
+  - 🇭🇰 HK 08 [648]
+  - 🇭🇰 HK 09 [649]
+  - 🇭🇰 HK 10 [649]
+  - 🇭🇰 HK 11 [649]
+  - 🇭🇰 HK 12 [649]
+  - 🇭🇰 HK 13 [649]
+  - 🇭🇰 HK 14 [649]
+  - 🇭🇰 HK 15 [651]
+  - 🇭🇰 HK 16 [651]
+  - 🇭🇰 HK 17 [652]
+  - 🇭🇰 HK 18 [652]
+  - 🇭🇰 HK 19 [653]
+  - 🇭🇰 HK 20 [654]
+  - 🇭🇰 HK 21 [654]
+  - 🇭🇰 HK 22 [655]
+  - 🇭🇰 HK 23 [656]
+  - 🇭🇰 HK 24 [657]
+  - 🇭🇰 HK 25 [658]
+  - 🇭🇰 HK 26 [659]
+  - 🇭🇰 HK 27 [660]
+  - 🇭🇰 HK 28 [661]
+  - 🇭🇰 HK 29 [661]
+  - 🇭🇰 HK 30 [664]
+  - 🇭🇰 HK 31 [665]
+  - 🇭🇰 HK 32 [665]
+  - 🇭🇰 HK 33 [665]
+  - 🇭🇰 HK 34 [666]
+  - 🇭🇰 HK 35 [667]
+  - 🇭🇰 HK 36 [667]
+  - 🇭🇰 HK 37 [667]
+  - 🇭🇰 HK 38 [667]
+  - 🇭🇰 HK 39 [668]
+  - 🇭🇰 HK 40 [669]
+  - 🇭🇰 HK 41 [669]
+  - 🇭🇰 HK 42 [669]
+  - 🇭🇰 HK 43 [671]
+  - 🇭🇰 HK 44 [671]
+  - 🇭🇰 HK 45 [672]
+  - 🇭🇰 HK 46 [672]
+  - 🇭🇰 HK 47 [673]
+  - 🇭🇰 HK 48 [673]
+  - 🇭🇰 HK 49 [673]
+  - 🇭🇰 HK 50 [673]
+  - 🇭🇰 HK 51 [673]
+  - 🇭🇰 HK 52 [673]
+  - 🇭🇰 HK 53 [675]
+  - 🇭🇰 HK 54 [677]
+  - 🇭🇰 HK 55 [677]
+  - 🇭🇰 HK 56 [678]
+  - 🇭🇰 HK 57 [678]
+  - 🇭🇰 HK 58 [678]
+  - 🇭🇰 HK 59 [678]
+  - 🇭🇰 HK 60 [679]
+  - 🇭🇰 HK 61 [679]
+  - 🇭🇰 HK 62 [681]
+  - 🇭🇰 HK 63 [683]
+  - 🇭🇰 HK 64 [683]
+  - 🇭🇰 HK 65 [683]
+  - 🇭🇰 HK 66 [685]
+  - 🇭🇰 HK 67 [685]
+  - 🇭🇰 HK 68 [685]
+  - 🇭🇰 HK 69 [685]
+  - 🇭🇰 HK 70 [686]
+  - 🇭🇰 HK 71 [686]
+  - 🇭🇰 HK 72 [688]
+  - 🇭🇰 HK 73 [688]
+  - 🇭🇰 HK 74 [688]
+  - 🇭🇰 HK 75 [688]
+  - 🇭🇰 HK 76 [689]
+  - 🇭🇰 HK 77 [689]
+  - 🇭🇰 HK 78 [689]
+  - 🇭🇰 HK 79 [691]
+  - 🇭🇰 HK 80 [692]
+  - 🇭🇰 HK 81 [693]
+  - 🇭🇰 HK 82 [696]
+  - 🇭🇰 HK 83 [698]
+  - 🇭🇰 HK 84 [698]
+  - 🇭🇰 HK 85 [700]
+  - 🇭🇰 HK 86 [707]
+  - 🇭🇰 HK 87 [711]
+  - 🇭🇰 HK 88 [716]
+  - 🇭🇰 HK 89 [723]
+  - 🇭🇰 HK 90 [723]
+  - 🇭🇰 HK 91 [736]
+  - 🇭🇰 HK 92 [739]
+  - 🇭🇰 HK 93 [747]
+  - 🇭🇰 HK 94 [781]
+  - 🇭🇰 HK 95 [782]
+  - 🇭🇰 HK 96 [797]
+  - 🇭🇰 HK 97 [805]
+  - 🇭🇰 HK 98 [858]
+  - 🇭🇰 HK 99 [873]
+  - 🇭🇰 HK 100 [935]
+  - 🇭🇰 HK 101 [651]
+  - 🇭🇰 HK 102 [658]
+  - 🇭🇰 HK 103 [1014]
+  - 🇭🇰 HK 104 [1022]
+  - 🇭🇰 HK 105 [1026]
+  - 🇭🇰 HK 106 [1064]
+  - 🇭🇰 HK 107 [928]
+  - 🇹🇼 TW 02 [574]
+  - 🇹🇼 TW 03 [575]
+  - 🇹🇼 TW 04 [576]
+  - 🇹🇼 TW 05 [578]
+  - 🇹🇼 TW 06 [579]
+  - 🇹🇼 TW 07 [579]
+  - 🇹🇼 TW 08 [580]
+  - 🇹🇼 TW 09 [580]
+  - 🇹🇼 TW 10 [581]
+  - 🇹🇼 TW 11 [582]
+  - 🇹🇼 TW 12 [582]
+  - 🇹🇼 TW 13 [584]
+  - 🇹🇼 TW 14 [584]
+  - 🇹🇼 TW 15 [587]
+  - 🇹🇼 TW 16 [588]
+  - 🇹🇼 TW 17 [589]
+  - 🇹🇼 TW 18 [596]
+  - 🇹🇼 TW 19 [597]
+  - 🇹🇼 TW 20 [597]
+  - 🇹🇼 TW 21 [601]
+  - 🇹🇼 TW 22 [604]
+  - 🇹🇼 TW 23 [604]
+  - 🇹🇼 TW 24 [605]
+  - 🇹🇼 TW 25 [605]
+  - 🇹🇼 TW 26 [606]
+  - 🇹🇼 TW 27 [607]
+  - 🇹🇼 TW 28 [608]
+  - 🇹🇼 TW 29 [609]
+  - 🇹🇼 TW 30 [615]
+  - 🇹🇼 TW 31 [617]
+  - 🇹🇼 TW 32 [623]
+  - 🇹🇼 TW 33 [626]
+  - 🇹🇼 TW 34 [627]
+  - 🇹🇼 TW 35 [627]
+  - 🇹🇼 TW 36 [632]
+  - 🇹🇼 TW 37 [633]
+  - 🇹🇼 TW 38 [635]
+  - 🇹🇼 TW 39 [638]
+  - 🇹🇼 TW 40 [575]
+  - 🇹🇼 TW 41 [700]
+  - 🇳🇱 NL 02 [529]
+  - 🇫🇷 FR 01 [550]
+  - 🇫🇷 FR 02 [551]
+  - 🇫🇷 FR 03 [578]
+  - 🇩🇪 DE 07 [603]
+  - 🇦🇪 AE 04 [617]
+  - 🇨🇭 CH 01 [626]
+  - 🇨🇭 CH 02 [629]
+  - 🇬🇧 GB 03 [657]
+  - 🇦🇪 AE 05 [659]
+  - 🇸🇪 SE 03 [698]
+  - 🇦🇪 AE 06 [700]
+  - 🇦🇺 AU 01 [743]
+  - 🇵🇱 PL 01 [746]
+  - 🇮🇱 IL 01 [803]
+  - 🇦🇪 AE 07 [871]
+  - 🇲🇾 MY 01 [1430]
+  - 🇩🇪 DE 08 [417]
+  - 🇩🇪 DE 09 [422]
+  - 🇵🇱 PL 02 [570]
+  - 🇩🇪 DE 10 [577]
+  - 🇪🇸 ES 01 [582]
+  - 🇫🇷 FR 04 [589]
+  - 🇦🇪 AE 08 [598]
+  - 🇳🇱 NL 03 [600]
+  - 🇩🇪 DE 11 [600]
+  - 🇮🇹 IT 01 [604]
+  - 🇨🇭 CH 03 [617]
+  - 🇨🇭 CH 04 [617]
+  - 🇨🇭 CH 05 [617]
+  - 🇸🇪 SE 04 [648]
+  - 🇨🇭 CH 06 [656]
+  - 🇵🇱 PL 03 [667]
+  - 🇩🇪 DE 12 [716]
+  - 🇩🇪 DE 13 [729]
+  - 🇬🇧 GB 04 [733]
+  - 🇨🇱 CL 01 [764]
+  - 🇬🇧 GB 05 [825]
+  - 🇸🇪 SE 05 [845]
+  - 🇮🇳 IN 01 [974]
+  - 🇵🇱 PL 04 [999]
+  - 🇮🇳 IN 02 [1010]
+  - 🇮🇳 IN 03 [1042]
+  - 🇪🇸 ES 02 [1104]
+  - 🇮🇳 IN 04 [1271]
+  - 🇫🇷 FR 05 [86]
+  - 🇫🇷 FR 06 [101]
+  - 🇫🇷 FR 07 [105]
+  - 🇫🇷 FR 08 [108]
+  - 🇫🇷 FR 09 [109]
+  - 🇫🇷 FR 10 [141]
+  - 🇫🇷 FR 11 [145]
+  - 🇫🇷 FR 12 [211]
+  - 🇨🇦 CA 01 [302]
+  - 🇬🇧 GB 06 [408]
+  - 🇩🇪 DE 14 [441]
+  - 🇳🇱 NL 04 [588]
+  - 🇫🇮 FI 01 [656]
+  - 🇦🇺 AU 02 [672]
+  - 🇬🇧 GB 07 [706]
+  - 🇨🇭 CH 07 [725]
+  - 🇻🇳 VN 01 [735]
+  - 🇨🇱 CL 02 [751]
+  - LK 01 [791]
+  - XX 01 [853]
+  - 🇮🇳 IN 05 [981]
+  - 🇦🇪 AE 09 [1012]
+  - 🇦🇪 AE 10 [1013]
+  - CY 02 [1091]
+  - BY 01 [1368]
+  - 🇨🇦 CA 02 [210]
+  - 🇨🇦 CA 03 [213]
+  - 🇨🇦 CA 04 [219]
+  - 🇨🇦 CA 05 [227]
+  - 🇨🇭 CH 08 [618]
+  - 🇨🇦 CA 06 [235]
+  - 🇨🇦 CA 07 [240]
+  - 🇨🇦 CA 08 [269]
+  - 🇨🇦 CA 09 [325]
+  - 🇳🇱 NL 05 [402]
+  - 🇳🇱 NL 06 [403]
+  - 🇬🇧 GB 08 [405]
+  - 🇪🇸 ES 03 [406]
+  - 🇬🇧 GB 09 [408]
+  - 🇬🇧 GB 10 [410]
+  - 🇳🇱 NL 07 [410]
+  - 🇬🇧 GB 11 [415]
+  - 🇬🇧 GB 12 [417]
+  - 🇬🇧 GB 13 [421]
+  - 🇫🇷 FR 13 [427]
+  - 🇩🇪 DE 15 [429]
+  - 🇳🇱 NL 08 [431]
+  - 🇳🇱 NL 09 [433]
+  - 🇳🇱 NL 10 [433]
+  - 🇫🇷 FR 14 [433]
+  - 🇬🇧 GB 14 [433]
+  - 🇳🇱 NL 11 [434]
+  - 🇬🇧 GB 15 [434]
+  - 🇩🇪 DE 16 [434]
+  - 🇳🇱 NL 12 [435]
+  - 🇳🇱 NL 13 [435]
+  - 🇩🇪 DE 17 [435]
+  - 🇳🇱 NL 14 [436]
+  - 🇩🇪 DE 18 [436]
+  - 🇩🇪 DE 19 [436]
+  - 🇳🇱 NL 15 [438]
+  - 🇳🇱 NL 16 [440]
+  - 🇳🇱 NL 17 [441]
+  - 🇳🇱 NL 18 [441]
+  - 🇳🇱 NL 19 [442]
+  - 🇳🇱 NL 20 [442]
+  - 🇳🇱 NL 21 [442]
+  - 🇳🇱 NL 22 [442]
+  - 🇳🇱 NL 23 [443]
+  - 🇳🇱 NL 24 [443]
+  - 🇳🇱 NL 25 [443]
+  - 🇫🇷 FR 15 [443]
+  - 🇳🇱 NL 26 [446]
+  - 🇳🇱 NL 27 [446]
+  - 🇫🇷 FR 16 [446]
+  - 🇳🇱 NL 28 [447]
+  - 🇳🇱 NL 29 [447]
+  - 🇫🇷 FR 17 [447]
+  - 🇳🇱 NL 30 [448]
+  - 🇳🇱 NL 31 [448]
+  - 🇳🇱 NL 32 [448]
+  - 🇫🇷 FR 18 [449]
+  - 🇫🇷 FR 19 [449]
+  - 🇳🇱 NL 33 [450]
+  - 🇳🇱 NL 34 [450]
+  - 🇳🇱 NL 35 [451]
+  - 🇳🇱 NL 36 [451]
+  - 🇳🇱 NL 37 [452]
+  - 🇫🇷 FR 20 [453]
+  - 🇳🇱 NL 38 [454]
+  - 🇳🇱 NL 39 [455]
+  - 🇳🇱 NL 40 [456]
+  - 🇳🇱 NL 41 [456]
+  - 🇳🇱 NL 42 [456]
+  - 🇬🇧 GB 16 [456]
+  - 🇳🇱 NL 43 [457]
+  - 🇳🇱 NL 44 [457]
+  - 🇳🇱 NL 45 [457]
+  - 🇳🇱 NL 46 [457]
+  - 🇳🇱 NL 47 [457]
+  - 🇳🇱 NL 48 [458]
+  - 🇳🇱 NL 49 [458]
+  - 🇳🇱 NL 50 [458]
+  - 🇳🇱 NL 51 [461]
+  - 🇫🇷 FR 21 [462]
+  - 🇨🇭 CH 09 [462]
+  - 🇨🇭 CH 10 [463]
+  - 🇮🇹 IT 02 [468]
+  - 🇮🇹 IT 03 [468]
+  - 🇳🇱 NL 52 [470]
+  - 🇮🇹 IT 04 [473]
+  - 🇨🇭 CH 11 [473]
+  - 🇨🇭 CH 12 [474]
+  - 🇮🇹 IT 05 [474]
+  - 🇮🇹 IT 06 [475]
+  - 🇮🇹 IT 07 [476]
+  - 🇮🇹 IT 08 [477]
+  - 🇳🇱 NL 53 [477]
+  - 🇸🇪 SE 06 [477]
+  - 🇮🇹 IT 09 [479]
+  - 🇵🇱 PL 05 [480]
+  - 🇵🇱 PL 06 [480]
+  - 🇵🇱 PL 07 [482]
+  - 🇵🇱 PL 08 [482]
+  - 🇵🇱 PL 09 [482]
+  - 🇮🇹 IT 10 [483]
+  - 🇵🇱 PL 10 [483]
+  - 🇳🇱 NL 54 [484]
+  - 🇦🇹 AT 01 [484]
+  - 🇳🇱 NL 55 [490]
+  - 🇪🇸 ES 04 [498]
+  - 🇦🇹 AT 02 [502]
+  - 🇳🇱 NL 56 [503]
+  - 🇨🇦 CA 10 [503]
+  - 🇮🇹 IT 11 [510]
+  - 🇨🇭 CH 13 [516]
+  - 🇧🇬 BG 01 [527]
+  - 🇳🇱 NL 57 [528]
+  - 🇳🇱 NL 58 [541]
+  - LT 01 [544]
+  - LT 02 [546]
+  - LT 03 [548]
+  - LT 04 [550]
+  - LT 05 [550]
+  - 🇧🇬 BG 02 [555]
+  - 🇵🇱 PL 11 [559]
+  - 🇨🇭 CH 14 [575]
+  - 🇬🇧 GB 17 [595]
+  - LV 01 [597]
+  - LV 02 [598]
+  - LV 03 [600]
+  - LV 04 [602]
+  - 🇬🇧 GB 18 [602]
+  - LV 05 [603]
+  - LV 06 [603]
+  - 🇧🇬 BG 03 [605]
+  - 🇬🇧 GB 19 [606]
+  - LV 07 [609]
+  - 🇩🇪 DE 20 [611]
+  - LV 08 [616]
+  - 🇨🇦 CA 11 [657]
+  - 🇮🇹 IT 12 [684]
+  - 🇮🇹 IT 13 [685]
+  - 🇮🇹 IT 14 [708]
+  - 🇮🇹 IT 15 [713]
+  - 🇮🇹 IT 16 [716]
+  - 🇮🇹 IT 17 [742]
+  - 🇳🇱 NL 59 [773]
+  - 🇩🇪 DE 21 [843]
+  - 🇿🇦 ZA 01 [931]
+  - 🇿🇦 ZA 02 [934]
+  - 🇿🇦 ZA 03 [950]
+  - 🇳🇱 NL 60 [953]
+  - 🇨🇦 CA 12 [955]
+  - 🇩🇪 DE 22 [1001]
+  - 🇩🇪 DE 23 [1150]
+  - 🇨🇦 CA 13 [1204]
+  - 🇲🇽 MX 01 [372]
+  - 🇲🇽 MX 02 [396]
+  - 🇲🇽 MX 03 [409]
+  - 🇮🇩 ID 01 [1192]
+  - 🇹🇭 TH 01 [1327]
+  - 🇳🇱 NL 61 [690]
+  - 🇳🇱 NL 62 [708]
+  - 🇳🇱 NL 63 [711]
+  - 🇳🇱 NL 64 [795]
+  - 🇷🇴 RO 01 [960]
+  - 🇷🇴 RO 02 [967]
+  - 🇷🇴 RO 03 [976]
+rules:
+- MATCH,Proxy
