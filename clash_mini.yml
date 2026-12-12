@@ -1,0 +1,1291 @@
+---
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: warning
+proxies:
+- name: 🇺🇸 US 01 [558]
+  type: trojan
+  server: nltrj2.cryposikel.ru
+  port: '443'
+  udp: true
+  password: AQnjHrSSU8Lrc1pXsydoVRKAo-fp_04j
+  sni: nltrj2.cryposikel.ru
+  network: ws
+  ws-opts:
+    path: /trojan
+    headers:
+      Host: nltrj2.cryposikel.ru
+- name: 🇺🇸 US 02 [869]
+  type: trojan
+  server: 157.254.38.210
+  port: '20003'
+  udp: true
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  sni: hk.catxstar.com
+- name: 🇺🇸 US 03 [173]
+  type: vless
+  server: 172.66.3.197
+  port: '2087'
+  udp: true
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  servername: io2.nnnr.me
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /content/wiki/img/proxyip=proxyip.sg.cmliussss.net
+    headers:
+      Host: io2.nnnr.me
+- name: 🇺🇸 US 04 [547]
+  type: vless
+  server: shnele1vk.cryposikel.ru
+  port: '443'
+  udp: true
+  uuid: ef091b20-e38b-43c7-90ef-18f242fb6aca
+  flow: xtls-rprx-vision
+  servername: shnele1vk.cryposikel.ru
+  tls: true
+  skip-cert-verify: false
+- name: 🇺🇸 US 05 [549]
+  type: vless
+  server: de132.tcpnet.fun
+  port: '443'
+  udp: true
+  uuid: a8f26491-1297-40b8-bbec-8d2213fca049
+  servername: de132.tcpnet.fun
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /shop/checkout/merge
+    headers:
+      Host: de132.tcpnet.fun
+- name: 🇺🇸 US 06 [751]
+  type: vless
+  server: scoremaple.ratethatrestaurant.org
+  port: '443'
+  udp: true
+  uuid: bb58b86a-3769-40a8-a478-56692ec808d8
+  servername: scoremaple.ratethatrestaurant.org
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /media/ws/
+    headers:
+      Host: scoremaple.ratethatrestaurant.org
+- name: 🇺🇸 US 07 [552]
+  type: vmess
+  server: 204.12.225.226
+  port: '443'
+  udp: true
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: avgobeat.org
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /linkvws
+    headers:
+      Host: avgobeat.org
+- name: 🇯🇵 JP 01 [628]
+  type: vless
+  server: 116.206.93.33
+  port: '443'
+  udp: true
+  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
+  flow: xtls-rprx-vision
+  servername: www.apple.com
+  tls: true
+  reality-opts:
+    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
+    short-id: 9b395e284c122848
+  client-fingerprint: safari
+  skip-cert-verify: false
+- name: 🇸🇬 SG 01 [889]
+  type: trojan
+  server: 91.243.81.119
+  port: '443'
+  udp: true
+  password: UX82473651
+  sni: keen-mammal.otter826.click
+- name: 🇸🇬 SG 02 [914]
+  type: trojan
+  server: 81.28.13.180
+  port: '443'
+  udp: true
+  password: UX82473651
+  sni: precise-bream.otter826.click
+- name: 🇦🇪 AE 01 [369]
+  type: hysteria2
+  server: 128.254.186.57
+  port: '13337'
+  udp: true
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  sni: mother-earth.fyi
+- name: 🇳🇱 NL 01 [373]
+  type: hysteria2
+  server: 171.22.183.158
+  port: '42848'
+  udp: true
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  sni: 171.22.183.158
+- name: 🇦🇪 AE 02 [379]
+  type: hysteria2
+  server: 128.254.186.113
+  port: '13337'
+  udp: true
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  sni: mother-earth.fyi
+- name: 🇫🇷 FR 01 [381]
+  type: hysteria2
+  server: 62.210.124.146
+  port: '22000'
+  password: dongtaiwang.com
+  sni: www.microsoft.com
+  skip-cert-verify: true
+- name: 🇦🇪 AE 03 [382]
+  type: hysteria2
+  server: 128.254.186.222
+  port: '13337'
+  udp: true
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  sni: mother-earth.fyi
+- name: 🇩🇪 DE 01 [412]
+  type: hysteria2
+  server: 217.60.94.247
+  port: '443'
+  udp: true
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  sni: dc1.evilnet.lat
+- name: 🇩🇪 DE 02 [436]
+  type: hysteria2
+  server: dc1.evilnet.lat
+  port: '443'
+  udp: true
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  sni: dc1.evilnet.lat
+- name: 🇵🇱 PL 01 [534]
+  type: hysteria2
+  server: 91.211.27.231
+  port: '42848'
+  udp: true
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  sni: 171.22.183.158
+- name: 🇧🇷 BR 01 [544]
+  type: hysteria2
+  server: 137.131.177.121
+  port: '20000'
+  udp: true
+  password: z/yIxn3sBV03PkAxbnX8rg==
+  sni: hy2-br.whuiy.xyz
+  obfs: salamander
+  obfs-password: z/yIxn3sBV03PkAxbnX8rg==
+- name: 🇵🇱 PL 02 [553]
+  type: hysteria2
+  server: 91.211.27.231
+  port: '42848'
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+- name: 🇷🇺 RU 01 [619]
+  type: hysteria2
+  server: 103.88.243.142
+  port: '11592'
+  password: 41edb44c8e
+  sni: srv-17e124.21freedom.net
+  skip-cert-verify: true
+- name: 🇷🇺 RU 02 [711]
+  type: hysteria2
+  server: 168.113.142.28
+  port: '443'
+  udp: true
+  password: fe46a700-2331-4940-9b05-21c9d5ae87b1
+  sni: nl.chick-chirik.com
+- name: 🇷🇺 RU 03 [736]
+  type: hysteria2
+  server: ee.chick-chirik.com
+  port: '443'
+  udp: true
+  password: fe46a700-2331-4940-9b05-21c9d5ae87b1
+  sni: nl.chick-chirik.com
+- name: 🇷🇺 RU 04 [813]
+  type: hysteria2
+  server: 201.24.112.77
+  port: '500'
+  udp: true
+  password: 1028c3c4285a.ba256f2ad3bf32bb
+  sni: hy2.milyvpn.com
+  obfs: salamander
+  obfs-password: 03746726cde807abcdd8a9ec7865afab
+- name: 🇷🇺 RU 05 [1040]
+  type: hysteria2
+  server: hy2.u-xo.ru
+  port: '25443'
+  udp: true
+  password: BAB6yev8LDJAh6sRhyjSsAT5eXMt_bfsZ6CAM_bHTxPhLXnZRIYIGaq3RLHA9yOceCA
+  sni: hy2.u-xo.ru
+- name: 🇵🇱 PL 03 [570]
+  type: trojan
+  server: nownl.cishosts.org
+  port: '8443'
+  udp: true
+  password: 0v41fgEvvR4pCDBpV2-yhBHYh7BdMHKA
+  sni: nownl.cishosts.org
+  alpn:
+  - h2
+  - http/1.1
+- name: 🇸🇪 SE 01 [852]
+  type: trojan
+  server: main.rf-video.shop
+  port: '443'
+  udp: true
+  password: Y5_fErurskT3YJfadgoznTR3nYfmMzam
+  sni: main.rf-video.shop
+  network: grpc
+  grpc-opts:
+    grpc-service-name: trgrpc
+  alpn:
+  - h2
+- name: 🇩🇪 DE 03 [372]
+  type: vless
+  server: 177.202.74.227
+  port: '443'
+  udp: true
+  uuid: 4bb44798-b7a3-4f82-92ad-8ac811dc7f7e
+  flow: xtls-rprx-vision
+  servername: qwert.pashalloh.org
+  tls: true
+  reality-opts:
+    public-key: sQf2ZDIfDlHdWgcmnw6Xbc5jolvhfM1eTsrgpWXaG10
+    short-id: da4d87fa
+  client-fingerprint: firefox
+  skip-cert-verify: false
+- name: 🇩🇪 DE 04 [384]
+  type: vless
+  server: 82.139.242.104
+  port: '35738'
+  udp: true
+  uuid: 399c9cc0-6b40-4e09-a1c6-be1aaecedbfe
+  flow: xtls-rprx-vision
+  servername: www.ebay.com
+  tls: true
+  reality-opts:
+    public-key: CM0vAEuuLqfexrGRaaVquGcGU2udn4Y8FbmWVxlYVAo
+  client-fingerprint: chrome
+  skip-cert-verify: false
+- name: 🇳🇱 NL 02 [411]
+  type: vless
+  server: nl7.tutu4ka.online
+  port: '65483'
+  udp: true
+  uuid: 6d5275b1-eced-4b3c-9f67-cf2e1eefc6e4
+  flow: xtls-rprx-vision
+  servername: greenwillow.cyou
+  tls: true
+  reality-opts:
+    public-key: zk5YbLp3ndwv55xgzwciqyi84mCDr0rMYYdoJ_wxsmA
+    short-id: ac2602c824f2b11d
+  client-fingerprint: firefox
+  skip-cert-verify: false
+- name: 🇩🇪 DE 05 [439]
+  type: vless
+  server: onyx.corgitster.online
+  port: '443'
+  udp: true
+  uuid: c9480d8b-c843-4e70-8369-0d3385e1dab0
+  flow: xtls-rprx-vision
+  servername: onyx.corgitster.online
+  tls: true
+  reality-opts:
+    public-key: -u-p47L5mhflMs5y8hjB5p7Q978BE8JkC_ALyZzek2I
+  client-fingerprint: safari
+  skip-cert-verify: false
+- name: 🇩🇪 DE 06 [482]
+  type: vless
+  server: 178.214.125.6
+  port: '443'
+  udp: true
+  uuid: bf225196-3a09-4611-ac57-195e4aeb5804
+  flow: xtls-rprx-vision
+  servername: 7k2mx9qvwp.mail.ru
+  tls: true
+  reality-opts:
+    public-key: ZxCwJxbsZWJYYCPzeWj7_fxJMVhwh4XGfpvjmEIQjHY
+    short-id: 6172ba9cffe9c22f
+  client-fingerprint: firefox
+  skip-cert-verify: false
+- name: 🇨🇿 CZ 01 [544]
+  type: vless
+  server: 103.200.28.8
+  port: '25812'
+  udp: true
+  uuid: 893fdb90-b1a1-4235-8f0d-56aac1cfde9e
+  servername: cz2.jetstoreapp.ru
+  tls: true
+  reality-opts:
+    public-key: 3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU
+    short-id: 8643513c64b7f35e
+  client-fingerprint: firefox
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 7acacc2cc9d3
+- name: 🇷🇺 RU 06 [597]
+  type: vless
+  server: 45.132.178.181
+  port: '443'
+  udp: true
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  flow: xtls-rprx-vision
+  servername: user-ru24.nfnpx.online
+  tls: true
+  reality-opts:
+    public-key: CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30
+    short-id: ce4cd8d433634055
+  client-fingerprint: firefox
+  skip-cert-verify: false
+- name: 🇷🇺 RU 07 [713]
+  type: vless
+  server: 46.254.19.39
+  port: '443'
+  udp: true
+  uuid: ef091b20-e38b-43c7-90ef-18f242fb6aca
+  flow: xtls-rprx-vision
+  servername: smartcaptcha.yandexcloud.net
+  tls: true
+  reality-opts:
+    public-key: maEcFG2CQupwOGLZQfCreUqukBqbcvog67-zVx9exB0
+  client-fingerprint: firefox
+  skip-cert-verify: false
+- name: 🇷🇺 RU 08 [737]
+  type: vless
+  server: 201.24.125.191
+  port: '25570'
+  udp: true
+  uuid: 740b9c33-3f1a-4269-bd09-a9fa7e4a80c1
+  flow: xtls-rprx-vision
+  servername: kookas.fi
+  tls: true
+  reality-opts:
+    public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
+    short-id: 43dcff53849b81e6
+  client-fingerprint: firefox
+  skip-cert-verify: false
+- name: 🇷🇺 RU 09 [745]
+  type: vless
+  server: 9a7c6ct.msk5.hopnode.icu
+  port: '443'
+  udp: true
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  flow: xtls-rprx-vision
+  servername: 9a7c6ct.msk5.hopnode.icu
+  tls: true
+  reality-opts:
+    public-key: lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4
+    short-id: 2c88f347d4db6b6c
+  client-fingerprint: chrome
+  skip-cert-verify: false
+- name: 🇷🇺 RU 10 [753]
+  type: vless
+  server: 3ac64dg.msk5.hopnode.icu
+  port: '443'
+  udp: true
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  servername: 3ac64dg.msk5.hopnode.icu
+  tls: true
+  reality-opts:
+    public-key: 4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0
+    short-id: 36042356472229fd
+  client-fingerprint: chrome
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: df15f9ab7ee1
+- name: 🇨🇭 CH 01 [779]
+  type: vless
+  server: 153.56.229.45
+  port: '443'
+  udp: true
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  servername: db66aft.ch1.h1clayd.click
+  tls: true
+  reality-opts:
+    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
+    short-id: 8e80a263986b5eac
+  client-fingerprint: firefox
+- name: 🇸🇪 SE 02 [873]
+  type: vless
+  server: 185.134.201.226
+  port: '443'
+  udp: true
+  uuid: 98ada23a-633f-4a27-a138-989915c3d130
+  flow: xtls-rprx-vision
+  servername: voidbytes.dev
+  tls: true
+  reality-opts:
+    public-key: 1V__35VyFTXeyxkk0_IyLXJxDPv7KeRs44Nr1_SLZ18
+    short-id: 59eee550a1014198
+  client-fingerprint: firefox
+  skip-cert-verify: false
+- name: EE 01 [881]
+  type: vless
+  server: 212.2.36.103
+  port: '443'
+  udp: true
+  uuid: 6b15d456-3843-411d-9812-da7a57df4e0a
+  flow: xtls-rprx-vision
+  servername: e9cc2et.se-p1.hopnode.icu
+  tls: true
+  reality-opts:
+    public-key: UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8
+    short-id: a712c20c9ae9fc24
+  client-fingerprint: firefox
+  skip-cert-verify: false
+- name: 🇷🇺 RU 11 [894]
+  type: vless
+  server: 45.132.178.173
+  port: '443'
+  udp: true
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  flow: xtls-rprx-vision
+  servername: ger10.starmy.store
+  tls: true
+  reality-opts:
+    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
+    short-id: 3e8477a53e7269ba
+  client-fingerprint: edge
+  skip-cert-verify: false
+- name: SC 01 [900]
+  type: vless
+  server: 196.196.148.227
+  port: '443'
+  udp: true
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  servername: 6d0d3ct.se5.h1clayd.shop
+  tls: true
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+  client-fingerprint: firefox
+  skip-cert-verify: false
+- name: SC 02 [944]
+  type: vless
+  server: 196.242.10.27
+  port: '443'
+  udp: true
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  servername: 8d3887t.nl25.h1clayd.shop
+  tls: true
+  reality-opts:
+    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+    short-id: 3c32e1d148f1b29c
+  client-fingerprint: chrome
+  skip-cert-verify: false
+- name: EE 02 [1006]
+  type: vless
+  server: 6eceedt.tr2.safetunn.shop
+  port: '443'
+  udp: true
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  flow: xtls-rprx-vision
+  servername: 6eceedt.tr2.safetunn.shop
+  tls: true
+  reality-opts:
+    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+    short-id: 35743ad235e9b7aa
+  client-fingerprint: firefox
+  skip-cert-verify: false
+- name: 🇷🇺 RU 12 [1071]
+  type: vless
+  server: 45.92.143.22
+  port: '443'
+  udp: true
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  servername: 95e489t.pl17.hopnode.icu
+  tls: true
+  reality-opts:
+    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
+    short-id: 1463e3da6fb051f8
+  client-fingerprint: chrome
+  skip-cert-verify: false
+- name: 🇩🇪 DE 07 [1081]
+  type: vless
+  server: 35752dr.es1.hopnode.icu
+  port: '25330'
+  udp: true
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  flow: xtls-rprx-vision
+  servername: 35752dr.es1.hopnode.icu
+  tls: true
+  reality-opts:
+    public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
+    short-id: d5ecb7f638c7d229
+  client-fingerprint: firefox
+  skip-cert-verify: false
+- name: 🇷🇺 RU 13 [1083]
+  type: vless
+  server: 176.108.255.7
+  port: '443'
+  udp: true
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  flow: xtls-rprx-vision
+  servername: kz2.nfnpx.online
+  tls: true
+  reality-opts:
+    public-key: if1tUCGOslh60ZU0LF1OxjdcN-PzifjL0AIg2DwA7WQ
+    short-id: c47eebaddf019503
+  client-fingerprint: firefox
+  skip-cert-verify: false
+- name: 🇷🇺 RU 14 [1085]
+  type: vless
+  server: kz-ru.luma-node.com
+  port: '443'
+  udp: true
+  uuid: 01df221c-7388-4c3c-b82f-3e885a00db7f
+  flow: xtls-rprx-vision
+  servername: kz.luma-node.com
+  tls: true
+  reality-opts:
+    public-key: jwcL3BKPzpqMNh2NlzveL6eHztmlaOUDzZcLvbiI7U8
+    short-id: 019615fbd35ce7f5
+  client-fingerprint: firefox
+  skip-cert-verify: false
+- name: 🇷🇺 RU 15 [1139]
+  type: vless
+  server: 176.109.108.223
+  port: '443'
+  udp: true
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  flow: xtls-rprx-vision
+  servername: user-ru24.nfnpx.online
+  tls: true
+  reality-opts:
+    public-key: CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30
+    short-id: ce4cd8d433634055
+  client-fingerprint: firefox
+  skip-cert-verify: false
+- name: EE 03 [1151]
+  type: vless
+  server: 79.182.72.1
+  port: '443'
+  udp: true
+  uuid: 63752397-93b6-4508-960e-d02af372e220
+  servername: 4d4f0et.ee5.safetunn.shop
+  tls: true
+  reality-opts:
+    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
+    short-id: e8295d03424ff37a
+  client-fingerprint: firefox
+  skip-cert-verify: false
+- name: 🇩🇪 DE 08 [1221]
+  type: vless
+  server: 153.56.230.6
+  port: '443'
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  servername: 0592efg.us8.h1clayd.click
+  tls: true
+  reality-opts:
+    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
+    short-id: bd8f712209a9c283
+  client-fingerprint: edge
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 99f2107b03f8
+- name: 🇩🇪 DE 09 [1260]
+  type: vless
+  server: 169.40.37.218
+  port: '25330'
+  udp: true
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  flow: xtls-rprx-vision
+  servername: 35752dr.es1.hopnode.icu
+  tls: true
+  reality-opts:
+    public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
+    short-id: d5ecb7f638c7d229
+  client-fingerprint: firefox
+  skip-cert-verify: false
+- name: 🇷🇺 RU 16 [1487]
+  type: vless
+  server: 80.66.79.158
+  port: '443'
+  udp: true
+  uuid: 70dbe40d-1974-49ab-a293-cf6063298321
+  servername: 90ac46t.msk1.safetunn.shop
+  tls: true
+  reality-opts:
+    public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
+    short-id: ec25ece1e3a2ca63
+  client-fingerprint: firefox
+  skip-cert-verify: false
+- name: 🇬🇧 GB 01 [352]
+  type: vless
+  server: 50.7.211.244
+  port: '443'
+  udp: true
+  uuid: 25541ed5-85d9-4b63-a434-ddb95df8c083
+  flow: xtls-rprx-vision
+  servername: ozqlfmrivm.psiswldqkbkd.bid
+  tls: true
+  skip-cert-verify: false
+  alpn:
+  - h2
+  - http/1.1
+- name: 🇳🇱 NL 03 [376]
+  type: vless
+  server: 165.231.104.218
+  port: '8443'
+  udp: true
+  uuid: 5524a128-0265-49bb-9e9f-98d2b226b7bb
+  flow: xtls-rprx-vision
+  servername: api-v2.adhara.gripe
+  tls: true
+  skip-cert-verify: false
+  alpn:
+  - h2
+- name: 🇳🇱 NL 04 [507]
+  type: vless
+  server: nl17b.yndx-game.com
+  port: '443'
+  udp: true
+  uuid: cb04595a-ca2d-4414-a137-70c8d001c87a
+  flow: xtls-rprx-vision
+  servername: nl17b.yndx-game.com
+  tls: true
+  skip-cert-verify: false
+  alpn:
+  - h2
+  - http/1.1
+- name: 🇷🇺 RU 17 [652]
+  type: vless
+  server: 168.113.187.116
+  port: '443'
+  udp: true
+  uuid: ecf65acd-ea72-0002-be5f-cd23afb2722f
+  flow: xtls-rprx-vision
+  servername: files.vpvi.store
+  tls: true
+  skip-cert-verify: false
+  alpn:
+  - http/1.1
+- name: 🇷🇺 RU 18 [688]
+  type: vless
+  server: brookhaven.moltex.click
+  port: '443'
+  udp: true
+  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
+  servername: brookhaven.moltex.click
+  tls: true
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: glush.wifi.v1
+  alpn:
+  - h2
+- name: 🇸🇪 SE 03 [741]
+  type: vless
+  server: priceedge.cleanfoodshop.org
+  port: '443'
+  udp: true
+  uuid: bb58b86a-3769-40a8-a478-56692ec808d8
+  servername: priceedge.cleanfoodshop.org
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /media/ws/
+    headers:
+      Host: priceedge.cleanfoodshop.org
+- name: 🇷🇺 RU 19 [792]
+  type: vless
+  server: copperleaf.gerqix.online
+  port: '443'
+  udp: true
+  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
+  servername: copperleaf.gerqix.online
+  tls: true
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: glush.de4.v1
+  alpn:
+  - h2
+- name: 🇷🇺 RU 20 [815]
+  type: vless
+  server: cobblestone.merlano.monster
+  port: '443'
+  udp: true
+  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
+  servername: cobblestone.merlano.monster
+  tls: true
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: glush.de5.v1
+  alpn:
+  - h2
+- name: 🇷🇺 RU 21 [874]
+  type: vless
+  server: mintleaf.moltex.click
+  port: '443'
+  udp: true
+  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
+  servername: mintleaf.moltex.click
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /api/de4/stream
+    headers:
+      Host: mintleaf.moltex.click
+  alpn:
+  - http/1.1
+- name: 🇷🇺 RU 22 [967]
+  type: vless
+  server: 168.113.128.68
+  port: '20107'
+  udp: true
+  uuid: 5f706982-432e-4f24-b2a9-0c25cd70a231
+  flow: xtls-rprx-vision
+  servername: giantbarrel.net
+  tls: true
+  skip-cert-verify: false
+  alpn:
+  - h2
+  - http/1.1
+- name: 🇷🇺 RU 23 [981]
+  type: vless
+  server: sienna.merlano.monster
+  port: '443'
+  udp: true
+  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
+  servername: sienna.merlano.monster
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /api/de4/stream
+    headers:
+      Host: sienna.merlano.monster
+  alpn:
+  - http/1.1
+- name: 🇷🇺 RU 24 [994]
+  type: vless
+  server: spindle.filnex.baby
+  port: '443'
+  udp: true
+  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
+  servername: elderglade.elvano.website
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /api/de5/stream
+    headers:
+      Host: elderglade.elvano.website
+  alpn:
+  - http/1.1
+- name: 🇮🇳 IN 01 [1428]
+  type: vless
+  server: xray-dmr3b3hy-calm-maple-7.cloady.io
+  port: '443'
+  udp: true
+  uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
+  servername: xray-dmr3b3hy-calm-maple-7.cloady.io
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /0175469f14317d82
+- name: 🇮🇹 IT 01 [331]
+  type: ss
+  server: 202.50.253.18
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US 08 [251]
+  type: hysteria2
+  server: 172.87.24.53
+  port: '8443'
+  password: fce629d692a7b1ad71a17dae29d8b3c6
+  sni: 172.87.24.53,us
+  skip-cert-verify: true
+- name: 🇺🇸 US 09 [294]
+  type: hysteria2
+  server: 47.89.232.46
+  port: '8443'
+  password: 4afd4e1b1b0edd429b10d800a1cf64a7
+  sni: hysteria2.local
+  skip-cert-verify: true
+- name: 🇺🇸 US 10 [304]
+  type: hysteria2
+  server: 172.87.24.53
+  port: '8443'
+  password: fce629d692a7b1ad71a17dae29d8b3c6
+  sni: hy2k2p.local
+  skip-cert-verify: true
+- name: 🇺🇸 US 11 [385]
+  type: hysteria2
+  server: 64.83.0.161
+  port: '443'
+  password: rwVO2tnpoCt2wi77kOxpQdMa/nr/3/qy
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇺🇸 US 12 [706]
+  type: hysteria2
+  server: 48.102.130.17
+  port: '443'
+  password: PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4
+  sni: de2.substituteme.space
+- name: 🇺🇸 US 13 [310]
+  type: trojan
+  server: 31.57.47.120
+  port: '24421'
+  udp: true
+  password: 1faf4714-e935-4277-911e-89cae6786f63
+  sni: v1us9.stablenode.cloud
+- name: 🇺🇸 US 14 [867]
+  type: trojan
+  server: sclass-c2.catcat321.com
+  port: '20003'
+  udp: true
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  sni: sclass-c2.catcat321.com
+  skip-cert-verify: true
+- name: 🇺🇸 US 15 [40]
+  type: vless
+  server: 47.253.226.114
+  port: '443'
+  udp: true
+  uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc
+    short-id: ''
+  client-fingerprint: chrome
+- name: 🇺🇸 US 16 [41]
+  type: vless
+  server: 178.156.135.223
+  port: '443'
+  udp: true
+  uuid: dbe33bee-649e-4796-936c-1669e9f7ecda
+  flow: xtls-rprx-vision
+  servername: www.apple.com
+  tls: true
+  reality-opts:
+    public-key: s3-wZLokgVei44YRjp4I7Bh85jYAIFmAqdHFfkjf3WY
+    short-id: e912c09a
+  client-fingerprint: firefox
+- name: 🇺🇸 US 17 [69]
+  type: vless
+  server: 159.89.87.21
+  port: '28190'
+  udp: true
+  uuid: 14c80e0e-f7ce-4991-94fc-99a1db4a9b1e
+  flow: xtls-rprx-vision
+  servername: aws.amazon.com
+  tls: true
+  reality-opts:
+    public-key: ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno
+    short-id: ''
+  client-fingerprint: chrome
+- name: 🇺🇸 US 18 [92]
+  type: vless
+  server: 38.91.101.135
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: firefox
+- name: 🇺🇸 US 19 [98]
+  type: vless
+  server: 38.91.101.196
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+- name: 🇺🇸 US 20 [100]
+  type: vless
+  server: leviko-us9606.shopingggg.ir
+  port: '443'
+  udp: true
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  flow: xtls-rprx-vision
+  servername: yahoo.com
+  tls: true
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  client-fingerprint: chrome
+- name: 🇺🇸 US 21 [109]
+  type: vless
+  server: 38.125.120.177
+  port: '443'
+  udp: true
+  uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
+  flow: xtls-rprx-vision
+  servername: www.apple.com
+  tls: true
+  reality-opts:
+    public-key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
+    short-id: 472c65f5eb2cec18
+  client-fingerprint: chrome
+- name: 🇺🇸 US 22 [124]
+  type: vless
+  server: 38.128.66.32
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+- name: 🇺🇸 US 23 [132]
+  type: vless
+  server: 5.34.178.120
+  port: '443'
+  udp: true
+  uuid: 23b848b7-93e5-4d96-b36d-ed704912e5b7
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: 4RaNuv9yehmcfpdzvRxCWWzEWERWzZSIHqcgg3l35Cw
+    short-id: e16bbf1a5bee2321
+  client-fingerprint: chrome
+- name: 🇺🇸 US 24 [135]
+  type: vless
+  server: 38.91.106.247
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: firefox
+- name: 🇺🇸 US 25 [136]
+  type: vless
+  server: 149.40.57.135
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 26 [146]
+  type: vless
+  server: 159.89.87.21
+  port: '28190'
+  udp: true
+  uuid: 14c80e0e-f7ce-4991-94fc-99a1db4a9b1e
+  flow: xtls-rprx-vision
+  servername: aws.amazon.com
+  tls: true
+  reality-opts:
+    public-key: ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno
+    short-id: ''
+  client-fingerprint: chrome
+- name: 🇺🇸 US 27 [149]
+  type: vless
+  server: 67.220.73.204
+  port: '18662'
+  udp: true
+  uuid: 814bd064-544d-4255-a070-5705c03f6da9
+  flow: xtls-rprx-vision
+  servername: www.apple.com
+  tls: true
+  reality-opts:
+    public-key: k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0
+    short-id: 48050fab
+  client-fingerprint: chrome
+- name: 🇺🇸 US 28 [197]
+  type: vless
+  server: 38.83.114.83
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 29 [198]
+  type: vless
+  server: 38.121.43.108
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 30 [204]
+  type: vless
+  server: 38.121.43.102
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 31 [217]
+  type: vless
+  server: leviko-us6964.shopingggg.ir
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 32 [221]
+  type: vless
+  server: 45.144.112.55
+  port: '443'
+  udp: true
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  flow: xtls-rprx-vision
+  servername: yahoo.com
+  tls: true
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  client-fingerprint: chrome
+- name: 🇺🇸 US 33 [224]
+  type: vless
+  server: 38.145.220.193
+  port: '443'
+  udp: true
+  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
+    short-id: 446efed1ff571486
+  client-fingerprint: firefox
+- name: 🇺🇸 US 34 [227]
+  type: vless
+  server: 38.145.220.193
+  port: '443'
+  udp: true
+  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
+    short-id: 446efed1ff571486
+  client-fingerprint: firefox
+- name: 🇺🇸 US 35 [244]
+  type: vless
+  server: 154.40.137.87
+  port: '443'
+  udp: true
+  uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
+  flow: xtls-rprx-vision
+  servername: www.apple.com
+  tls: true
+  reality-opts:
+    public-key: 6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng
+    short-id: 93923204863bd5bd
+  client-fingerprint: chrome
+- name: 🇺🇸 US 36 [302]
+  type: vless
+  server: 18.144.176.31
+  port: '443'
+  udp: true
+  uuid: 8251213a-d8d8-4386-990e-eb278943292d
+  flow: xtls-rprx-vision
+  servername: www.amd.com
+  tls: true
+  reality-opts:
+    public-key: fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o
+    short-id: 99d2b87fbd
+  client-fingerprint: firefox
+- name: 🇺🇸 US 37 [306]
+  type: vless
+  server: 15.204.97.216
+  port: '23576'
+  udp: true
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  flow: xtls-rprx-vision
+  servername: fuck.rkn
+  tls: true
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: ''
+  client-fingerprint: firefox
+- name: 🇺🇸 US 38 [309]
+  type: vless
+  server: 15.204.97.219
+  port: '23576'
+  udp: true
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  flow: xtls-rprx-vision
+  servername: fuck.rkn
+  tls: true
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  client-fingerprint: chrome
+- name: 🇺🇸 US 39 [314]
+  type: vless
+  server: 195.123.240.65
+  port: '443'
+  udp: true
+  uuid: ce18d0eb-5c71-41f9-96e5-1632e22456e4
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: StPbcmBuzpuYUfa4oZ5SI3Bq1OSF_-oU1vp2AcyvQVE
+    short-id: 19296c9f1bf9c7b1
+  client-fingerprint: chrome
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - 🇺🇸 US 01 [558]
+  - 🇺🇸 US 02 [869]
+  - 🇺🇸 US 03 [173]
+  - 🇺🇸 US 04 [547]
+  - 🇺🇸 US 05 [549]
+  - 🇺🇸 US 06 [751]
+  - 🇺🇸 US 07 [552]
+  - 🇯🇵 JP 01 [628]
+  - 🇸🇬 SG 01 [889]
+  - 🇸🇬 SG 02 [914]
+  - 🇦🇪 AE 01 [369]
+  - 🇳🇱 NL 01 [373]
+  - 🇦🇪 AE 02 [379]
+  - 🇫🇷 FR 01 [381]
+  - 🇦🇪 AE 03 [382]
+  - 🇩🇪 DE 01 [412]
+  - 🇩🇪 DE 02 [436]
+  - 🇵🇱 PL 01 [534]
+  - 🇧🇷 BR 01 [544]
+  - 🇵🇱 PL 02 [553]
+  - 🇷🇺 RU 01 [619]
+  - 🇷🇺 RU 02 [711]
+  - 🇷🇺 RU 03 [736]
+  - 🇷🇺 RU 04 [813]
+  - 🇷🇺 RU 05 [1040]
+  - 🇵🇱 PL 03 [570]
+  - 🇸🇪 SE 01 [852]
+  - 🇩🇪 DE 03 [372]
+  - 🇩🇪 DE 04 [384]
+  - 🇳🇱 NL 02 [411]
+  - 🇩🇪 DE 05 [439]
+  - 🇩🇪 DE 06 [482]
+  - 🇨🇿 CZ 01 [544]
+  - 🇷🇺 RU 06 [597]
+  - 🇷🇺 RU 07 [713]
+  - 🇷🇺 RU 08 [737]
+  - 🇷🇺 RU 09 [745]
+  - 🇷🇺 RU 10 [753]
+  - 🇨🇭 CH 01 [779]
+  - 🇸🇪 SE 02 [873]
+  - EE 01 [881]
+  - 🇷🇺 RU 11 [894]
+  - SC 01 [900]
+  - SC 02 [944]
+  - EE 02 [1006]
+  - 🇷🇺 RU 12 [1071]
+  - 🇩🇪 DE 07 [1081]
+  - 🇷🇺 RU 13 [1083]
+  - 🇷🇺 RU 14 [1085]
+  - 🇷🇺 RU 15 [1139]
+  - EE 03 [1151]
+  - 🇩🇪 DE 08 [1221]
+  - 🇩🇪 DE 09 [1260]
+  - 🇷🇺 RU 16 [1487]
+  - 🇬🇧 GB 01 [352]
+  - 🇳🇱 NL 03 [376]
+  - 🇳🇱 NL 04 [507]
+  - 🇷🇺 RU 17 [652]
+  - 🇷🇺 RU 18 [688]
+  - 🇸🇪 SE 03 [741]
+  - 🇷🇺 RU 19 [792]
+  - 🇷🇺 RU 20 [815]
+  - 🇷🇺 RU 21 [874]
+  - 🇷🇺 RU 22 [967]
+  - 🇷🇺 RU 23 [981]
+  - 🇷🇺 RU 24 [994]
+  - 🇮🇳 IN 01 [1428]
+  - 🇮🇹 IT 01 [331]
+  - 🇺🇸 US 08 [251]
+  - 🇺🇸 US 09 [294]
+  - 🇺🇸 US 10 [304]
+  - 🇺🇸 US 11 [385]
+  - 🇺🇸 US 12 [706]
+  - 🇺🇸 US 13 [310]
+  - 🇺🇸 US 14 [867]
+  - 🇺🇸 US 15 [40]
+  - 🇺🇸 US 16 [41]
+  - 🇺🇸 US 17 [69]
+  - 🇺🇸 US 18 [92]
+  - 🇺🇸 US 19 [98]
+  - 🇺🇸 US 20 [100]
+  - 🇺🇸 US 21 [109]
+  - 🇺🇸 US 22 [124]
+  - 🇺🇸 US 23 [132]
+  - 🇺🇸 US 24 [135]
+  - 🇺🇸 US 25 [136]
+  - 🇺🇸 US 26 [146]
+  - 🇺🇸 US 27 [149]
+  - 🇺🇸 US 28 [197]
+  - 🇺🇸 US 29 [198]
+  - 🇺🇸 US 30 [204]
+  - 🇺🇸 US 31 [217]
+  - 🇺🇸 US 32 [221]
+  - 🇺🇸 US 33 [224]
+  - 🇺🇸 US 34 [227]
+  - 🇺🇸 US 35 [244]
+  - 🇺🇸 US 36 [302]
+  - 🇺🇸 US 37 [306]
+  - 🇺🇸 US 38 [309]
+  - 🇺🇸 US 39 [314]
+rules:
+- MATCH,Proxy
