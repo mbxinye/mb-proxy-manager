@@ -1,0 +1,1333 @@
+---
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: warning
+proxies:
+- name: 🇺🇸 US 01 [256]
+  type: vless
+  server: piracy-android.video-streams.org
+  port: '443'
+  udp: true
+  uuid: 90e2a611-00c9-48b5-b101-7e0fc7a77438
+  servername: piracy-android.video-streams.org
+  tls: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: piracy-android.video-streams.org
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/68.0.3440.106 Safari/537.36
+    path: /ws
+  alpn:
+  - http/1.1
+- name: 🇺🇸 US 02 [612]
+  type: vless
+  server: 146.75.41.242
+  port: '443'
+  udp: true
+  uuid: 90e2a611-00c9-48b5-b101-7e0fc7a77438
+  servername: anecdotal-part.video-streams.org
+  tls: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: anecdotal-part.video-streams.org
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/37.0.2062.120 Safari/537.36
+    path: /ws
+- name: 🇺🇸 US 03 [986]
+  type: http
+  server: 3a34a055-te8ao0-telzv3-4550.fmtdc1.sghuawei.com
+  port: '5443'
+  username: 6286105c-fb6d-11ef-be96-f23c93136cb3
+  password: 6286105c-fb6d-11ef-be96-f23c93136cb3
+  tls: true
+  skip-cert-verify: true
+- name: 🇯🇵 JP 01 [632]
+  type: hysteria2
+  server: 13.159.19.63
+  port: '49307'
+  password: q2gz76wp7x967wzh
+  sni: 3x-iu.huanghaha.ccwu.cc
+  obfs: salamander
+  obfs-password: 9mckbgfr60oe8ff5
+- name: 🇹🇼 TW 01 [925]
+  type: http
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  port: '1443'
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
+  tls: true
+  skip-cert-verify: true
+- name: 🇳🇴 NO 01 [552]
+  type: vless
+  server: 84.75.165.25
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: firefox
+- name: 🇸🇪 SE 01 [556]
+  type: vless
+  server: 62.93.166.144
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇳🇱 NL 01 [453]
+  type: vless
+  server: 153.70.230.18
+  port: '443'
+  udp: true
+  uuid: ad2a3c5f-689a-437a-beae-768e96757c3f
+  servername: media11139cff.juivert.ir
+  tls: true
+- name: 🇩🇪 DE 01 [665]
+  type: vless
+  server: sos.v4.rnpteam.com
+  port: '443'
+  udp: true
+  uuid: 55952c88-c044-4775-a20b-b50ef86b13f2
+  servername: force2-xn.lorqina.ir
+  tls: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: force2-xn.lorqina.ir
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/50.0.2661.102 Safari/537.36
+    path: /
+- name: 🇷🇴 RO 01 [932]
+  type: vless
+  server: 82.148.239.211
+  port: '443'
+  udp: true
+  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
+  servername: de10-ru.node.aleque-cdn.net
+  tls: true
+  network: ws
+  ws-opts:
+    path: /entry/aleque/de10
+- name: 🇳🇱 NL 02 [404]
+  type: vmess
+  server: 95.155.131.78
+  port: '11371'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇵🇹 PT 01 [802]
+  type: vmess
+  server: 185.222.203.17
+  port: '1270'
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇩🇪 DE 02 [339]
+  type: ss
+  server: 47.245.174.186
+  port: '443'
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇫🇷 FR 01 [404]
+  type: ss
+  server: 57.128.117.185
+  port: '19999'
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱 NL 03 [524]
+  type: http
+  server: 5.255.118.82
+  port: '443'
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 US 04 [134]
+  type: hysteria2
+  server: 209.50.228.248
+  port: '2443'
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  sni: ma2.freeguard.org
+  skip-cert-verify: true
+- name: 🇺🇸 US 05 [208]
+  type: hysteria2
+  server: 198.44.19.125
+  port: '8444'
+  password: 9180a5d0c6d210deafd3
+  sni: 198-44-19-125.sslip.io
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: f8ceea3b22c936043d4e
+- name: 🇺🇸 US 06 [234]
+  type: hysteria2
+  server: 179.254.94.184
+  port: '8443'
+  password: 0b396097d052915ef304b40d2bda6a2d
+  skip-cert-verify: true
+- name: 🇺🇸 US 07 [237]
+  type: hysteria2
+  server: 23.82.99.162
+  port: '2443'
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  sni: dal3.freeguard.org
+  skip-cert-verify: true
+- name: 🇺🇸 US 08 [293]
+  type: hysteria2
+  server: 179.254.94.184
+  port: '8443'
+  password: 0b396097d052915ef304b40d2bda6a2d
+  sni: maps.google.com
+  skip-cert-verify: true
+- name: 🇺🇸 US 09 [326]
+  type: hysteria2
+  server: 16.216.65.131
+  port: '8443'
+  password: 2EeD-bWmZtzgHNfxBnUGWwwBOhPym0NjGkYVqOn8dvEIuTy6
+  sni: 'off'
+  skip-cert-verify: true
+- name: 🇺🇸 US 10 [876]
+  type: hysteria2
+  server: 192.253.229.199
+  port: '443'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: maps.google.com
+  skip-cert-verify: true
+- name: 🇺🇸 US 11 [27]
+  type: vless
+  server: 38.114.121.171
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+- name: 🇺🇸 US 12 [28]
+  type: vless
+  server: 38.64.138.51
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+- name: 🇺🇸 US 13 [29]
+  type: vless
+  server: 162.251.60.16
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 14 [30]
+  type: vless
+  server: 216.152.155.209
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 15 [30]
+  type: vless
+  server: 38.128.66.160
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+- name: 🇺🇸 US 16 [30]
+  type: vless
+  server: 216.106.178.140
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+- name: 🇺🇸 US 17 [31]
+  type: vless
+  server: 67.220.73.147
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 18 [32]
+  type: vless
+  server: 162.251.61.205
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 19 [33]
+  type: vless
+  server: 162.251.61.199
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 20 [40]
+  type: vless
+  server: 38.64.138.108
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+- name: 🇺🇸 US 21 [40]
+  type: vless
+  server: 67.220.73.115
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 22 [44]
+  type: vless
+  server: 38.64.138.146
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 23 [46]
+  type: vless
+  server: 162.251.61.47
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 24 [48]
+  type: vless
+  server: 67.220.73.35
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+- name: 🇺🇸 US 25 [51]
+  type: vless
+  server: 154.40.137.87
+  port: '443'
+  udp: true
+  uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
+  flow: xtls-rprx-vision
+  servername: www.apple.com
+  tls: true
+  reality-opts:
+    public-key: 6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng
+    short-id: 93923204863bd5bd
+  client-fingerprint: safari
+- name: 🇺🇸 US 26 [52]
+  type: vless
+  server: 67.220.73.139
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+- name: 🇺🇸 US 27 [64]
+  type: vless
+  server: 38.128.66.63
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 28 [70]
+  type: vless
+  server: 67.220.73.251
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 29 [71]
+  type: vless
+  server: 142.214.215.218
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 30 [77]
+  type: vless
+  server: 5.161.16.83
+  port: '443'
+  udp: true
+  uuid: d2147855-9cea-445e-9e04-16e29f5cdbdb
+  servername: www.oracle.com
+  tls: true
+  reality-opts:
+    public-key: LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4
+    short-id: bec997b2f7
+  client-fingerprint: firefox
+- name: 🇺🇸 US 31 [81]
+  type: vless
+  server: 34.31.250.243
+  port: '49202'
+  udp: true
+  uuid: 65cce62b-c419-4c6b-9471-7f909217ac49
+  flow: xtls-rprx-vision
+  servername: apple.com
+  tls: true
+  reality-opts:
+    public-key: 2oShGm2uYyfEGfUYqWTrtH8XFVga6Q5K2COdR0GyXWI
+    short-id: 404101ae
+  client-fingerprint: firefox
+- name: 🇺🇸 US 32 [84]
+  type: vless
+  server: 67.220.95.143
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+- name: 🇺🇸 US 33 [84]
+  type: vless
+  server: 67.220.95.70
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+- name: 🇺🇸 US 34 [85]
+  type: vless
+  server: 216.106.176.180
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: firefox
+- name: 🇺🇸 US 35 [95]
+  type: vless
+  server: 216.106.176.109
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 36 [96]
+  type: vless
+  server: 142.202.49.93
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+- name: 🇺🇸 US 37 [97]
+  type: vless
+  server: 173.232.182.178
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 38 [97]
+  type: vless
+  server: 140.174.186.5
+  port: '443'
+  udp: true
+  uuid: 80183e62-bbbf-44bc-bf61-b668f0e4bbb4
+  servername: www.cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: q02Pca5OGdTkcpCAKds1EjHX49pnnDABufY5vbdRJ2U
+    short-id: f26d7bf37d722479
+  client-fingerprint: firefox
+- name: 🇺🇸 US 39 [99]
+  type: vless
+  server: 67.220.95.197
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 40 [99]
+  type: vless
+  server: 38.107.226.140
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+- name: 🇺🇸 US 41 [101]
+  type: vless
+  server: 173.232.182.106
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+- name: 🇺🇸 US 42 [101]
+  type: vless
+  server: 173.232.182.79
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 43 [102]
+  type: vless
+  server: 173.232.182.115
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+- name: 🇺🇸 US 44 [102]
+  type: vless
+  server: 173.232.182.160
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+- name: 🇺🇸 US 45 [102]
+  type: vless
+  server: 157.254.25.25
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 46 [102]
+  type: vless
+  server: 38.86.135.143
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+- name: 🇺🇸 US 47 [102]
+  type: vless
+  server: 172.111.38.169
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 48 [103]
+  type: vless
+  server: 173.232.182.52
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+- name: 🇺🇸 US 49 [103]
+  type: vless
+  server: 173.232.182.70
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 50 [104]
+  type: vless
+  server: 157.254.25.25
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 51 [105]
+  type: vless
+  server: 173.232.182.160
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+- name: 🇺🇸 US 52 [105]
+  type: vless
+  server: 173.232.182.97
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 53 [105]
+  type: vless
+  server: 5.161.29.23
+  port: '443'
+  udp: true
+  uuid: cdb5ab76-8610-45d9-b22d-dbb351e2b135
+  flow: xtls-rprx-vision
+  servername: www.python.org
+  tls: true
+  reality-opts:
+    public-key: IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk
+    short-id: f79125b987dc2e81
+  client-fingerprint: firefox
+- name: 🇺🇸 US 54 [107]
+  type: vless
+  server: 173.232.182.43
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+- name: 🇺🇸 US 55 [107]
+  type: vless
+  server: 173.232.182.151
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 56 [107]
+  type: vless
+  server: 188.208.48.16
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 57 [107]
+  type: vless
+  server: 173.232.182.169
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+- name: 🇺🇸 US 58 [107]
+  type: vless
+  server: 173.232.186.7
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 59 [107]
+  type: vless
+  server: 207.210.125.25
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 60 [107]
+  type: vless
+  server: 157.254.251.7
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: firefox
+- name: 🇺🇸 US 61 [108]
+  type: vless
+  server: 176.116.33.16
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 62 [108]
+  type: vless
+  server: 188.208.48.16
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 63 [108]
+  type: vless
+  server: 185.155.103.7
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: firefox
+- name: 🇺🇸 US 64 [109]
+  type: vless
+  server: 173.232.182.133
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+- name: 🇺🇸 US 65 [109]
+  type: vless
+  server: 173.232.182.169
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 66 [109]
+  type: vless
+  server: 173.232.182.142
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 67 [110]
+  type: vless
+  server: 173.232.182.43
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+- name: 🇺🇸 US 68 [110]
+  type: vless
+  server: 173.232.186.16
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 69 [112]
+  type: vless
+  server: 173.232.182.16
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+- name: 🇺🇸 US 70 [112]
+  type: vless
+  server: 142.202.49.79
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+- name: 🇺🇸 US 71 [113]
+  type: vless
+  server: 173.232.182.115
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 72 [113]
+  type: vless
+  server: 173.232.182.25
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 73 [114]
+  type: vless
+  server: 173.232.182.79
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 74 [115]
+  type: vless
+  server: 173.232.182.61
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 75 [115]
+  type: vless
+  server: 173.232.182.133
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 76 [115]
+  type: vless
+  server: 173.232.182.34
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: firefox
+- name: 🇺🇸 US 77 [116]
+  type: vless
+  server: 173.232.182.88
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 78 [116]
+  type: vless
+  server: 176.116.33.7
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 79 [117]
+  type: vless
+  server: 173.232.182.97
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 80 [117]
+  type: vless
+  server: 151.245.168.2
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 81 [118]
+  type: vless
+  server: 207.210.125.34
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 82 [121]
+  type: vless
+  server: 173.232.182.124
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 83 [121]
+  type: vless
+  server: 159.89.87.21
+  port: '28190'
+  udp: true
+  uuid: 14c80e0e-f7ce-4991-94fc-99a1db4a9b1e
+  flow: xtls-rprx-vision
+  servername: aws.amazon.com
+  tls: true
+  reality-opts:
+    public-key: ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno
+    short-id: ''
+  client-fingerprint: chrome
+- name: 🇺🇸 US 84 [127]
+  type: vless
+  server: 169.197.141.214
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 85 [132]
+  type: vless
+  server: 45.144.112.55
+  port: '443'
+  udp: true
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  flow: xtls-rprx-vision
+  servername: yahoo.com
+  tls: true
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  client-fingerprint: firefox
+- name: 🇺🇸 US 86 [132]
+  type: vless
+  server: 38.91.100.235
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US 87 [135]
+  type: vless
+  server: 38.91.101.135
+  port: '52014'
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+- name: 🇺🇸 US 88 [144]
+  type: vless
+  server: 159.89.87.21
+  port: '28190'
+  udp: true
+  uuid: 14c80e0e-f7ce-4991-94fc-99a1db4a9b1e
+  flow: xtls-rprx-vision
+  servername: aws.amazon.com
+  tls: true
+  reality-opts:
+    public-key: ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno
+    short-id: ''
+  client-fingerprint: chrome
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - 🇺🇸 US 01 [256]
+  - 🇺🇸 US 02 [612]
+  - 🇺🇸 US 03 [986]
+  - 🇯🇵 JP 01 [632]
+  - 🇹🇼 TW 01 [925]
+  - 🇳🇴 NO 01 [552]
+  - 🇸🇪 SE 01 [556]
+  - 🇳🇱 NL 01 [453]
+  - 🇩🇪 DE 01 [665]
+  - 🇷🇴 RO 01 [932]
+  - 🇳🇱 NL 02 [404]
+  - 🇵🇹 PT 01 [802]
+  - 🇩🇪 DE 02 [339]
+  - 🇫🇷 FR 01 [404]
+  - 🇳🇱 NL 03 [524]
+  - 🇺🇸 US 04 [134]
+  - 🇺🇸 US 05 [208]
+  - 🇺🇸 US 06 [234]
+  - 🇺🇸 US 07 [237]
+  - 🇺🇸 US 08 [293]
+  - 🇺🇸 US 09 [326]
+  - 🇺🇸 US 10 [876]
+  - 🇺🇸 US 11 [27]
+  - 🇺🇸 US 12 [28]
+  - 🇺🇸 US 13 [29]
+  - 🇺🇸 US 14 [30]
+  - 🇺🇸 US 15 [30]
+  - 🇺🇸 US 16 [30]
+  - 🇺🇸 US 17 [31]
+  - 🇺🇸 US 18 [32]
+  - 🇺🇸 US 19 [33]
+  - 🇺🇸 US 20 [40]
+  - 🇺🇸 US 21 [40]
+  - 🇺🇸 US 22 [44]
+  - 🇺🇸 US 23 [46]
+  - 🇺🇸 US 24 [48]
+  - 🇺🇸 US 25 [51]
+  - 🇺🇸 US 26 [52]
+  - 🇺🇸 US 27 [64]
+  - 🇺🇸 US 28 [70]
+  - 🇺🇸 US 29 [71]
+  - 🇺🇸 US 30 [77]
+  - 🇺🇸 US 31 [81]
+  - 🇺🇸 US 32 [84]
+  - 🇺🇸 US 33 [84]
+  - 🇺🇸 US 34 [85]
+  - 🇺🇸 US 35 [95]
+  - 🇺🇸 US 36 [96]
+  - 🇺🇸 US 37 [97]
+  - 🇺🇸 US 38 [97]
+  - 🇺🇸 US 39 [99]
+  - 🇺🇸 US 40 [99]
+  - 🇺🇸 US 41 [101]
+  - 🇺🇸 US 42 [101]
+  - 🇺🇸 US 43 [102]
+  - 🇺🇸 US 44 [102]
+  - 🇺🇸 US 45 [102]
+  - 🇺🇸 US 46 [102]
+  - 🇺🇸 US 47 [102]
+  - 🇺🇸 US 48 [103]
+  - 🇺🇸 US 49 [103]
+  - 🇺🇸 US 50 [104]
+  - 🇺🇸 US 51 [105]
+  - 🇺🇸 US 52 [105]
+  - 🇺🇸 US 53 [105]
+  - 🇺🇸 US 54 [107]
+  - 🇺🇸 US 55 [107]
+  - 🇺🇸 US 56 [107]
+  - 🇺🇸 US 57 [107]
+  - 🇺🇸 US 58 [107]
+  - 🇺🇸 US 59 [107]
+  - 🇺🇸 US 60 [107]
+  - 🇺🇸 US 61 [108]
+  - 🇺🇸 US 62 [108]
+  - 🇺🇸 US 63 [108]
+  - 🇺🇸 US 64 [109]
+  - 🇺🇸 US 65 [109]
+  - 🇺🇸 US 66 [109]
+  - 🇺🇸 US 67 [110]
+  - 🇺🇸 US 68 [110]
+  - 🇺🇸 US 69 [112]
+  - 🇺🇸 US 70 [112]
+  - 🇺🇸 US 71 [113]
+  - 🇺🇸 US 72 [113]
+  - 🇺🇸 US 73 [114]
+  - 🇺🇸 US 74 [115]
+  - 🇺🇸 US 75 [115]
+  - 🇺🇸 US 76 [115]
+  - 🇺🇸 US 77 [116]
+  - 🇺🇸 US 78 [116]
+  - 🇺🇸 US 79 [117]
+  - 🇺🇸 US 80 [117]
+  - 🇺🇸 US 81 [118]
+  - 🇺🇸 US 82 [121]
+  - 🇺🇸 US 83 [121]
+  - 🇺🇸 US 84 [127]
+  - 🇺🇸 US 85 [132]
+  - 🇺🇸 US 86 [132]
+  - 🇺🇸 US 87 [135]
+  - 🇺🇸 US 88 [144]
+rules:
+- MATCH,Proxy

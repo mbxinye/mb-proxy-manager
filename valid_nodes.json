@@ -1,0 +1,3903 @@
+[
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 01 [256]",
+    "server": "piracy-android.video-streams.org",
+    "port": 443,
+    "uuid": "90e2a611-00c9-48b5-b101-7e0fc7a77438",
+    "network": "ws",
+    "tls": true,
+    "udp": true,
+    "ws-opts": {
+      "headers": {
+        "Host": "piracy-android.video-streams.org",
+        "User-Agent": "Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.106 Safari/537.36"
+      },
+      "path": "/ws"
+    },
+    "servername": "piracy-android.video-streams.org",
+    "client-fingerprint": "chrome",
+    "alpn": [
+      "http/1.1"
+    ],
+    "_sub_url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.meta.yml",
+    "latency": 256,
+    "_sub_priority": 100
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 02 [612]",
+    "server": "146.75.41.242",
+    "port": 443,
+    "uuid": "90e2a611-00c9-48b5-b101-7e0fc7a77438",
+    "network": "ws",
+    "tls": true,
+    "udp": true,
+    "ws-opts": {
+      "headers": {
+        "Host": "anecdotal-part.video-streams.org",
+        "User-Agent": "Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/37.0.2062.120 Safari/537.36"
+      },
+      "path": "/ws"
+    },
+    "servername": "anecdotal-part.video-streams.org",
+    "client-fingerprint": "chrome",
+    "_sub_url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.meta.yml",
+    "latency": 612,
+    "_sub_priority": 100
+  },
+  {
+    "type": "http",
+    "name": "🇺🇸 US 03 [986]",
+    "server": "3a34a055-te8ao0-telzv3-4550.fmtdc1.sghuawei.com",
+    "port": 5443,
+    "password": "6286105c-fb6d-11ef-be96-f23c93136cb3",
+    "tls": true,
+    "skip-cert-verify": true,
+    "username": "6286105c-fb6d-11ef-be96-f23c93136cb3",
+    "_sub_url": "https://raw.githubusercontent.com/shaoyouvip/free/refs/heads/main/all.yaml",
+    "latency": 986,
+    "_sub_priority": 100
+  },
+  {
+    "type": "hysteria2",
+    "name": "🇯🇵 JP 01 [632]",
+    "server": "13.159.19.63",
+    "port": 49307,
+    "password": "q2gz76wp7x967wzh",
+    "sni": "3x-iu.huanghaha.ccwu.cc",
+    "skip-cert-verify": false,
+    "obfs": "salamander",
+    "obfs-password": "9mckbgfr60oe8ff5",
+    "up": "",
+    "down": "",
+    "_sub_url": "https://raw.githubusercontent.com/shaoyouvip/free/refs/heads/main/all.yaml",
+    "latency": 632,
+    "_sub_priority": 100
+  },
+  {
+    "type": "http",
+    "name": "🇹🇼 TW 01 [925]",
+    "server": "twmoon1-cdn-route.couldflare-cdn.com",
+    "port": 1443,
+    "password": "exaxgqkKkd0TAMrCxeonWg==",
+    "tls": true,
+    "sni": "twmoon1-cdn-route.couldflare-cdn.com",
+    "skip-cert-verify": true,
+    "username": "mrwdfNTD8M79LCukCieldrqZWqs=",
+    "_sub_url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.meta.yml",
+    "latency": 925,
+    "_sub_priority": 100
+  },
+  {
+    "type": "vless",
+    "name": "🇳🇴 NO 01 [552]",
+    "server": "84.75.165.25",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "firefox",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/shaoyouvip/free/refs/heads/main/all.yaml",
+    "latency": 552,
+    "_sub_priority": 100
+  },
+  {
+    "type": "vless",
+    "name": "🇸🇪 SE 01 [556]",
+    "server": "62.93.166.144",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/shaoyouvip/free/refs/heads/main/all.yaml",
+    "latency": 556,
+    "_sub_priority": 100
+  },
+  {
+    "type": "vless",
+    "name": "🇳🇱 NL 01 [453]",
+    "server": "153.70.230.18",
+    "port": 443,
+    "uuid": "ad2a3c5f-689a-437a-beae-768e96757c3f",
+    "network": "tcp",
+    "tls": true,
+    "udp": true,
+    "servername": "media11139cff.juivert.ir",
+    "client-fingerprint": "firefox",
+    "_sub_url": "https://raw.githubusercontent.com/shaoyouvip/free/refs/heads/main/all.yaml",
+    "latency": 453,
+    "_sub_priority": 100
+  },
+  {
+    "type": "vless",
+    "name": "🇩🇪 DE 01 [665]",
+    "server": "sos.v4.rnpteam.com",
+    "port": 443,
+    "uuid": "55952c88-c044-4775-a20b-b50ef86b13f2",
+    "network": "ws",
+    "tls": true,
+    "udp": true,
+    "ws-opts": {
+      "headers": {
+        "Host": "force2-xn.lorqina.ir",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/50.0.2661.102 Safari/537.36"
+      },
+      "path": "/"
+    },
+    "servername": "force2-xn.lorqina.ir",
+    "client-fingerprint": "chrome",
+    "_sub_url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.meta.yml",
+    "latency": 665,
+    "_sub_priority": 100
+  },
+  {
+    "type": "vless",
+    "name": "🇷🇴 RO 01 [932]",
+    "server": "82.148.239.211",
+    "port": 443,
+    "uuid": "bbc9327b-666a-42c2-b6df-0e41f4ca2322",
+    "network": "ws",
+    "tls": true,
+    "udp": true,
+    "ws-opts": {
+      "path": "/entry/aleque/de10"
+    },
+    "servername": "de10-ru.node.aleque-cdn.net",
+    "client-fingerprint": "firefox",
+    "_sub_url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.meta.yml",
+    "latency": 932,
+    "_sub_priority": 100
+  },
+  {
+    "type": "vmess",
+    "name": "🇳🇱 NL 02 [404]",
+    "server": "95.155.131.78",
+    "port": 11371,
+    "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+    "cipher": "auto",
+    "alterId": "0",
+    "network": "tcp",
+    "tls": true,
+    "udp": true,
+    "servername": "xmfhlpy.com",
+    "skip-cert-verify": false,
+    "security": "auto",
+    "_sub_url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.meta.yml",
+    "latency": 404,
+    "_sub_priority": 100
+  },
+  {
+    "type": "vmess",
+    "name": "🇵🇹 PT 01 [802]",
+    "server": "185.222.203.17",
+    "port": 1270,
+    "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+    "cipher": "auto",
+    "alterId": 0,
+    "tls": true,
+    "udp": true,
+    "servername": "xmfhlpy.com",
+    "security": "auto",
+    "_sub_url": "https://raw.githubusercontent.com/shaoyouvip/free/refs/heads/main/all.yaml",
+    "latency": 802,
+    "_sub_priority": 100
+  },
+  {
+    "type": "ss",
+    "name": "🇩🇪 DE 02 [339]",
+    "server": "47.245.174.186",
+    "port": 443,
+    "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
+    "cipher": "2022-blake3-chacha20-poly1305",
+    "_sub_url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.meta.yml",
+    "latency": 339,
+    "_sub_priority": 100
+  },
+  {
+    "type": "ss",
+    "name": "🇫🇷 FR 01 [404]",
+    "server": "57.128.117.185",
+    "port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "cipher": "aes-256-gcm",
+    "udp": true,
+    "_sub_url": "https://raw.githubusercontent.com/shaoyouvip/free/refs/heads/main/all.yaml",
+    "latency": 404,
+    "_sub_priority": 100
+  },
+  {
+    "type": "http",
+    "name": "🇳🇱 NL 03 [524]",
+    "server": "5.255.118.82",
+    "port": 443,
+    "password": "null",
+    "tls": true,
+    "skip-cert-verify": true,
+    "username": "null",
+    "_sub_url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.meta.yml",
+    "latency": 524,
+    "_sub_priority": 100
+  },
+  {
+    "type": "hysteria2",
+    "name": "🇺🇸 US 04 [134]",
+    "server": "209.50.228.248",
+    "port": 2443,
+    "password": "b652305a-0c63-4527-8cb3-0ea582076124",
+    "tls": false,
+    "sni": "ma2.freeguard.org",
+    "skip-cert-verify": true,
+    "_sub_url": "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.meta.yml",
+    "latency": 134,
+    "_sub_priority": 0
+  },
+  {
+    "type": "hysteria2",
+    "name": "🇺🇸 US 05 [208]",
+    "server": "198.44.19.125",
+    "port": 8444,
+    "password": "9180a5d0c6d210deafd3",
+    "sni": "198-44-19-125.sslip.io",
+    "skip-cert-verify": true,
+    "obfs": "salamander",
+    "obfs-password": "f8ceea3b22c936043d4e",
+    "_sub_url": "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.meta.yml",
+    "latency": 208,
+    "_sub_priority": 0
+  },
+  {
+    "type": "hysteria2",
+    "name": "🇺🇸 US 06 [234]",
+    "server": "179.254.94.184",
+    "port": 8443,
+    "password": "0b396097d052915ef304b40d2bda6a2d",
+    "sni": "",
+    "skip-cert-verify": true,
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 234,
+    "_sub_priority": 0
+  },
+  {
+    "type": "hysteria2",
+    "name": "🇺🇸 US 07 [237]",
+    "server": "23.82.99.162",
+    "port": 2443,
+    "password": "b652305a-0c63-4527-8cb3-0ea582076124",
+    "tls": false,
+    "sni": "dal3.freeguard.org",
+    "skip-cert-verify": true,
+    "_sub_url": "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.meta.yml",
+    "latency": 237,
+    "_sub_priority": 0
+  },
+  {
+    "type": "hysteria2",
+    "name": "🇺🇸 US 08 [293]",
+    "server": "179.254.94.184",
+    "port": 8443,
+    "password": "0b396097d052915ef304b40d2bda6a2d",
+    "sni": "maps.google.com",
+    "skip-cert-verify": true,
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 293,
+    "_sub_priority": 0
+  },
+  {
+    "type": "hysteria2",
+    "name": "🇺🇸 US 09 [326]",
+    "server": "16.216.65.131",
+    "port": 8443,
+    "password": "2EeD-bWmZtzgHNfxBnUGWwwBOhPym0NjGkYVqOn8dvEIuTy6",
+    "sni": "off",
+    "skip-cert-verify": true,
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 326,
+    "_sub_priority": 0
+  },
+  {
+    "type": "hysteria2",
+    "name": "🇺🇸 US 10 [876]",
+    "server": "192.253.229.199",
+    "port": 443,
+    "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+    "sni": "maps.google.com",
+    "skip-cert-verify": true,
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 876,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 11 [27]",
+    "server": "38.114.121.171",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 27,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 12 [28]",
+    "server": "38.64.138.51",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 28,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 13 [29]",
+    "server": "162.251.60.16",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 29,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 14 [30]",
+    "server": "216.152.155.209",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 30,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 15 [30]",
+    "server": "38.128.66.160",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 30,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 16 [30]",
+    "server": "216.106.178.140",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 30,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 17 [31]",
+    "server": "67.220.73.147",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 31,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 18 [32]",
+    "server": "162.251.61.205",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 32,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 19 [33]",
+    "server": "162.251.61.199",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 33,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 20 [40]",
+    "server": "38.64.138.108",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 40,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 21 [40]",
+    "server": "67.220.73.115",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 40,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 22 [44]",
+    "server": "38.64.138.146",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 44,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 23 [46]",
+    "server": "162.251.61.47",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 46,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 24 [48]",
+    "server": "67.220.73.35",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 48,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 25 [51]",
+    "server": "154.40.137.87",
+    "port": 443,
+    "uuid": "48b0e993-c3a4-4f7e-a771-36c64095fb0e",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "www.apple.com",
+    "client-fingerprint": "safari",
+    "reality-opts": {
+      "public-key": "6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng",
+      "short-id": "93923204863bd5bd"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 51,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 26 [52]",
+    "server": "67.220.73.139",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 52,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 27 [64]",
+    "server": "38.128.66.63",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 64,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 28 [70]",
+    "server": "67.220.73.251",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 70,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 29 [71]",
+    "server": "142.214.215.218",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 71,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 30 [77]",
+    "server": "5.161.16.83",
+    "port": 443,
+    "uuid": "d2147855-9cea-445e-9e04-16e29f5cdbdb",
+    "network": "raw",
+    "tls": true,
+    "udp": true,
+    "servername": "www.oracle.com",
+    "client-fingerprint": "firefox",
+    "reality-opts": {
+      "public-key": "LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4",
+      "short-id": "bec997b2f7"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 77,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 31 [81]",
+    "server": "34.31.250.243",
+    "port": 49202,
+    "uuid": "65cce62b-c419-4c6b-9471-7f909217ac49",
+    "network": "raw",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "apple.com",
+    "client-fingerprint": "firefox",
+    "reality-opts": {
+      "public-key": "2oShGm2uYyfEGfUYqWTrtH8XFVga6Q5K2COdR0GyXWI",
+      "short-id": "404101ae"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 81,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 32 [84]",
+    "server": "67.220.95.143",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 84,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 33 [84]",
+    "server": "67.220.95.70",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 84,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 34 [85]",
+    "server": "216.106.176.180",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "firefox",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 85,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 35 [95]",
+    "server": "216.106.176.109",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 95,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 36 [96]",
+    "server": "142.202.49.93",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 96,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 37 [97]",
+    "server": "173.232.182.178",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 97,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 38 [97]",
+    "server": "140.174.186.5",
+    "port": 443,
+    "uuid": "80183e62-bbbf-44bc-bf61-b668f0e4bbb4",
+    "network": "tcp",
+    "tls": true,
+    "udp": true,
+    "servername": "www.cloudflare.com",
+    "client-fingerprint": "firefox",
+    "reality-opts": {
+      "public-key": "q02Pca5OGdTkcpCAKds1EjHX49pnnDABufY5vbdRJ2U",
+      "short-id": "f26d7bf37d722479"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 97,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 39 [99]",
+    "server": "67.220.95.197",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 99,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 40 [99]",
+    "server": "38.107.226.140",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 99,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 41 [101]",
+    "server": "173.232.182.106",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 101,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 42 [101]",
+    "server": "173.232.182.79",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 101,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 43 [102]",
+    "server": "173.232.182.115",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 102,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 44 [102]",
+    "server": "173.232.182.160",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 102,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 45 [102]",
+    "server": "157.254.25.25",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "raw",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 102,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 46 [102]",
+    "server": "38.86.135.143",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 102,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 47 [102]",
+    "server": "172.111.38.169",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 102,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 48 [103]",
+    "server": "173.232.182.52",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 103,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 49 [103]",
+    "server": "173.232.182.70",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 103,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 50 [104]",
+    "server": "157.254.25.25",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 104,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 51 [105]",
+    "server": "173.232.182.160",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "raw",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 105,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 52 [105]",
+    "server": "173.232.182.97",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 105,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 53 [105]",
+    "server": "5.161.29.23",
+    "port": 443,
+    "uuid": "cdb5ab76-8610-45d9-b22d-dbb351e2b135",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "www.python.org",
+    "client-fingerprint": "firefox",
+    "reality-opts": {
+      "public-key": "IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk",
+      "short-id": "f79125b987dc2e81"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 105,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 54 [107]",
+    "server": "173.232.182.43",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "raw",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 107,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 55 [107]",
+    "server": "173.232.182.151",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 107,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 56 [107]",
+    "server": "188.208.48.16",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 107,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 57 [107]",
+    "server": "173.232.182.169",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "raw",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 107,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 58 [107]",
+    "server": "173.232.186.7",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 107,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 59 [107]",
+    "server": "207.210.125.25",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 107,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 60 [107]",
+    "server": "157.254.251.7",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "firefox",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 107,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 61 [108]",
+    "server": "176.116.33.16",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 108,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 62 [108]",
+    "server": "188.208.48.16",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "raw",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 108,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 63 [108]",
+    "server": "185.155.103.7",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "firefox",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 108,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 64 [109]",
+    "server": "173.232.182.133",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "raw",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 109,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 65 [109]",
+    "server": "173.232.182.169",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 109,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 66 [109]",
+    "server": "173.232.182.142",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 109,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 67 [110]",
+    "server": "173.232.182.43",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 110,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 68 [110]",
+    "server": "173.232.186.16",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 110,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 69 [112]",
+    "server": "173.232.182.16",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 112,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 70 [112]",
+    "server": "142.202.49.79",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 112,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 71 [113]",
+    "server": "173.232.182.115",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "raw",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 113,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 72 [113]",
+    "server": "173.232.182.25",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 113,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 73 [114]",
+    "server": "173.232.182.79",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "raw",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 114,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 74 [115]",
+    "server": "173.232.182.61",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 115,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 75 [115]",
+    "server": "173.232.182.133",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 115,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 76 [115]",
+    "server": "173.232.182.34",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "firefox",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 115,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 77 [116]",
+    "server": "173.232.182.88",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 116,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 78 [116]",
+    "server": "176.116.33.7",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 116,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 79 [117]",
+    "server": "173.232.182.97",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "raw",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 117,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 80 [117]",
+    "server": "151.245.168.2",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 117,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 81 [118]",
+    "server": "207.210.125.34",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 118,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 82 [121]",
+    "server": "173.232.182.124",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 121,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 83 [121]",
+    "server": "159.89.87.21",
+    "port": 28190,
+    "uuid": "14c80e0e-f7ce-4991-94fc-99a1db4a9b1e",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "aws.amazon.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno",
+      "short-id": ""
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 121,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 84 [127]",
+    "server": "169.197.141.214",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 127,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 85 [132]",
+    "server": "45.144.112.55",
+    "port": 443,
+    "uuid": "d65cc14c-f53f-4fe2-b262-97856601319c",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "yahoo.com",
+    "client-fingerprint": "firefox",
+    "reality-opts": {
+      "public-key": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
+      "short-id": "c39cc7310a"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 132,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 86 [132]",
+    "server": "38.91.100.235",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 132,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 87 [135]",
+    "server": "38.91.101.135",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 135,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 88 [144]",
+    "server": "159.89.87.21",
+    "port": 28190,
+    "uuid": "14c80e0e-f7ce-4991-94fc-99a1db4a9b1e",
+    "network": "raw",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "aws.amazon.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno",
+      "short-id": ""
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 144,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 89 [148]",
+    "server": "169.197.141.219",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 148,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 90 [150]",
+    "server": "68.67.199.187",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 150,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 91 [151]",
+    "server": "193.151.160.16",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 151,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 92 [153]",
+    "server": "173.249.164.7",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "firefox",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 153,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 93 [153]",
+    "server": "173.249.164.52",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 153,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 94 [154]",
+    "server": "76.9.109.43",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 154,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 95 [154]",
+    "server": "68.67.199.196",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "firefox",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 154,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 96 [155]",
+    "server": "76.9.109.70",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 155,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 97 [155]",
+    "server": "92.113.194.16",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 155,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 98 [155]",
+    "server": "76.9.109.7",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 155,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 99 [156]",
+    "server": "76.9.109.16",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 156,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 100 [156]",
+    "server": "193.151.160.7",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 156,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 101 [156]",
+    "server": "68.67.199.178",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 156,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 102 [156]",
+    "server": "38.91.107.244",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 156,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 103 [156]",
+    "server": "38.91.106.247",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "firefox",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 156,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 104 [157]",
+    "server": "176.116.32.16",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 157,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 105 [157]",
+    "server": "76.9.109.79",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 157,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 106 [157]",
+    "server": "64.50.179.16",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 157,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 107 [158]",
+    "server": "188.208.49.16",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 158,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 108 [158]",
+    "server": "67.220.74.45",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 158,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 109 [160]",
+    "server": "76.9.109.52",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 160,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 110 [160]",
+    "server": "40.27.216.7",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 160,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 111 [160]",
+    "server": "169.197.141.8",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 160,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 112 [161]",
+    "server": "92.113.194.7",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 161,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 113 [161]",
+    "server": "38.91.107.29",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 161,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 114 [162]",
+    "server": "40.27.216.25",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "raw",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 162,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 115 [163]",
+    "server": "40.27.216.70",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 163,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 116 [163]",
+    "server": "188.208.49.16",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "raw",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 163,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 117 [163]",
+    "server": "68.67.199.106",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 163,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 118 [164]",
+    "server": "173.249.164.34",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "firefox",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 164,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 119 [164]",
+    "server": "68.67.199.61",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 164,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 120 [164]",
+    "server": "216.122.186.7",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 164,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 121 [165]",
+    "server": "76.9.109.25",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 165,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 122 [165]",
+    "server": "149.40.57.135",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 165,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 123 [165]",
+    "server": "216.122.186.43",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 165,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 124 [166]",
+    "server": "176.116.32.7",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 166,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 125 [166]",
+    "server": "40.27.216.61",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 166,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 126 [166]",
+    "server": "68.67.199.133",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 166,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 127 [166]",
+    "server": "68.67.199.133",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "raw",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 166,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 128 [166]",
+    "server": "169.197.140.157",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 166,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 129 [167]",
+    "server": "76.9.109.34",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 167,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 130 [167]",
+    "server": "68.67.199.169",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 167,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 131 [167]",
+    "server": "185.215.132.16",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 167,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 132 [168]",
+    "server": "40.27.216.52",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "firefox",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 168,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 133 [168]",
+    "server": "40.27.216.25",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 168,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 134 [168]",
+    "server": "216.122.186.34",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 168,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 135 [169]",
+    "server": "188.208.49.7",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 169,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 136 [169]",
+    "server": "185.215.132.7",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 169,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 137 [169]",
+    "server": "68.67.199.214",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 169,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 138 [169]",
+    "server": "216.122.186.52",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 169,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 139 [171]",
+    "server": "173.249.164.25",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "firefox",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 171,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 140 [171]",
+    "server": "68.67.199.43",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 171,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 141 [172]",
+    "server": "185.215.133.16",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 172,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 142 [172]",
+    "server": "40.27.216.43",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 172,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 143 [172]",
+    "server": "149.88.105.201",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 172,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 144 [173]",
+    "server": "64.50.179.7",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 173,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 145 [173]",
+    "server": "38.91.107.9",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 173,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 146 [177]",
+    "server": "173.249.164.16",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 177,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 147 [181]",
+    "server": "40.27.216.79",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 181,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 148 [181]",
+    "server": "76.9.109.61",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 181,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 149 [181]",
+    "server": "69.33.238.34",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 181,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 150 [181]",
+    "server": "68.67.199.34",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 181,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 151 [182]",
+    "server": "68.67.199.25",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 182,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 152 [183]",
+    "server": "40.27.216.16",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 183,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 153 [184]",
+    "server": "185.215.133.7",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 184,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 154 [186]",
+    "server": "40.27.216.34",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 186,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 155 [197]",
+    "server": "23.238.110.6",
+    "port": 443,
+    "uuid": "052ff513-0ecd-42cd-b724-190fb42c67b4",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "apple.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "1_CSS7nA3U8kSSv58ByLZ00QiWviEabgHdH6KpjwBTs",
+      "short-id": "b53f8b8c"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 197,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 156 [197]",
+    "server": "69.33.238.16",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 197,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 157 [199]",
+    "server": "45.43.206.106",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 199,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 158 [201]",
+    "server": "173.232.201.16",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 201,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 159 [201]",
+    "server": "173.232.201.34",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "raw",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 201,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 160 [202]",
+    "server": "173.232.201.61",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 202,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 161 [203]",
+    "server": "45.43.206.115",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 203,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 162 [204]",
+    "server": "45.86.50.7",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 204,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 163 [204]",
+    "server": "173.232.201.52",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "firefox",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 204,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 164 [204]",
+    "server": "23.238.110.6",
+    "port": 443,
+    "uuid": "052ff513-0ecd-42cd-b724-190fb42c67b4",
+    "network": "raw",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "apple.com",
+    "client-fingerprint": "firefox",
+    "reality-opts": {
+      "public-key": "1_CSS7nA3U8kSSv58ByLZ00QiWviEabgHdH6KpjwBTs",
+      "short-id": "b53f8b8c"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 204,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 165 [205]",
+    "server": "173.232.201.52",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "raw",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 205,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 166 [205]",
+    "server": "45.43.206.169",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "raw",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 205,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 167 [206]",
+    "server": "45.43.206.61",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 206,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 168 [207]",
+    "server": "45.43.206.124",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 207,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 169 [208]",
+    "server": "45.43.206.160",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "firefox",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 208,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 170 [208]",
+    "server": "173.232.201.7",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 208,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 171 [209]",
+    "server": "45.43.206.106",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "raw",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 209,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 172 [209]",
+    "server": "45.43.206.43",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 209,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 173 [209]",
+    "server": "176.116.35.7",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 209,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 174 [210]",
+    "server": "38.145.220.193",
+    "port": 443,
+    "uuid": "07a4351f-f5c8-4739-b70a-f76c08c9c9a0",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "www.cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY",
+      "short-id": "446efed1ff571486"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 210,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 175 [212]",
+    "server": "45.43.206.133",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 212,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 176 [212]",
+    "server": "79.110.53.18",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 212,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 177 [213]",
+    "server": "173.232.201.25",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 213,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 178 [214]",
+    "server": "179.254.94.184",
+    "port": 443,
+    "uuid": "2f12e5b5-6ce7-47ab-88b9-6110c1a3fc60",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "www.bing.com",
+    "client-fingerprint": "firefox",
+    "reality-opts": {
+      "public-key": "q49v36UVMNsNION3nn-cQU6_8VwgM_psm1s5z7XVaWc",
+      "short-id": "e6052385636f0700"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 214,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 179 [215]",
+    "server": "176.116.35.16",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 215,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 180 [216]",
+    "server": "45.43.206.142",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "firefox",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 216,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 181 [217]",
+    "server": "38.65.92.161",
+    "port": 22707,
+    "uuid": "469739d2-5bac-4955-86b2-08d48b810441",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "apple.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "R_CCwN5zf2CiYJ3QvrysK8eukBNiRTTpbzw-KzPYAE4",
+      "short-id": "2bec4cf2"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 217,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 182 [218]",
+    "server": "38.145.220.193",
+    "port": 443,
+    "uuid": "07a4351f-f5c8-4739-b70a-f76c08c9c9a0",
+    "network": "raw",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "www.cloudflare.com",
+    "client-fingerprint": "firefox",
+    "reality-opts": {
+      "public-key": "vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY",
+      "short-id": "446efed1ff571486"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 218,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 183 [220]",
+    "server": "179.254.94.184",
+    "port": 443,
+    "uuid": "2f12e5b5-6ce7-47ab-88b9-6110c1a3fc60",
+    "network": "raw",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "www.bing.com",
+    "client-fingerprint": "firefox",
+    "reality-opts": {
+      "public-key": "q49v36UVMNsNION3nn-cQU6_8VwgM_psm1s5z7XVaWc",
+      "short-id": "e6052385636f0700"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 220,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 184 [224]",
+    "server": "69.33.238.25",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 224,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 185 [226]",
+    "server": "45.43.206.124",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "raw",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 226,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 186 [227]",
+    "server": "45.43.206.133",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "raw",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "chrome",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 227,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 187 [230]",
+    "server": "169.197.142.68",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 230,
+    "_sub_priority": 0
+  },
+  {
+    "type": "vless",
+    "name": "🇺🇸 US 188 [234]",
+    "server": "185.122.130.7",
+    "port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "network": "tcp",
+    "tls": true,
+    "flow": "xtls-rprx-vision",
+    "udp": true,
+    "servername": "cloudflare.com",
+    "client-fingerprint": "random",
+    "reality-opts": {
+      "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short-id": "d4b7e8c1a9f2b3e5"
+    },
+    "_sub_url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "latency": 234,
+    "_sub_priority": 0
+  }
+]
